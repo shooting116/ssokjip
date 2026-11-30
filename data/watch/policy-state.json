@@ -82,7 +82,7 @@
     0.6,
     0.6
    ],
-   "checked": "2026-11-27",
+   "checked": "2026-11-30",
    "matchNow": true,
    "matchFuture": false
   },
@@ -112,7 +112,7 @@
     0.6,
     0.6
    ],
-   "checked": "2026-11-27",
+   "checked": "2026-11-30",
    "matchNow": true,
    "matchFuture": false
   },
@@ -149,7 +149,7 @@
     0.6,
     0.6
    ],
-   "checked": "2026-11-27",
+   "checked": "2026-11-30",
    "matchNow": true,
    "matchFuture": false
   }
@@ -168,6 +168,19 @@
    "현재 유포되고 있는 부동산 대책 관련 게시글의 보도에 유의하여 주시기 바랍니다."
   ]
  },
- "lastRun": "2026-11-27",
- "fails": {}
+ "lastRun": "2026-11-30",
+ "fails": {
+  "hf_bogeumjari_rate": {
+   "n": 1,
+   "since": "2026-11-30",
+   "last": "2026-11-30",
+   "why": "응답 이상(HTTP 200, 숫자 0개)"
+  },
+  "hf_news": {
+   "n": 1,
+   "since": "2026-11-30",
+   "last": "2026-11-30",
+   "why": "응답 이상(HTTP 200, 제목 0개)"
+  }
+ }
 }
