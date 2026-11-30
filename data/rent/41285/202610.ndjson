@@ -154,7 +154,7 @@
 {"lawd":"41285","umdNm":"장항동","jibun":"1784","apt":"힐스테이트킨텍스레이크뷰","area":84.31,"floor":5,"built":2019,"date":"2026-10-12","deposit":73000,"rent":0,"term":"26.10~28.10","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"마두동","jibun":"757","apt":"강촌마을(동아)","area":84.96,"floor":5,"built":1992,"date":"2026-10-13","deposit":47000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"마두동","jibun":"757","apt":"강촌마을(동아)","area":154.02,"floor":2,"built":1992,"date":"2026-10-13","deposit":78000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
-{"lawd":"41285","umdNm":"마두동","jibun":"783","apt":"강촌마을(한신)","area":173.58,"floor":18,"built":1993,"date":"2026-10-13","deposit":55000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41285","umdNm":"마두동","jibun":"783","apt":"강촌마을(한신)","area":173.58,"floor":18,"built":1993,"date":"2026-10-13","deposit":55000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"풍동","jibun":"가-","apt":"더샵일산퍼스트월드2단지","area":65.97,"floor":14,"built":2025,"date":"2026-10-13","deposit":49000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"마두동","jibun":"717","apt":"백마마을(쌍용)","area":50.16,"floor":7,"built":1994,"date":"2026-10-13","deposit":27000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"백석동","jibun":"1186","apt":"백송마을(대림)","area":58.74,"floor":6,"built":1993,"date":"2026-10-13","deposit":3000,"rent":107,"term":"27.01~28.10","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -290,6 +290,7 @@
 {"lawd":"41285","umdNm":"식사동","jibun":"1474","apt":"SKVIEW","area":121.53,"floor":18,"built":2003,"date":"2026-10-21","deposit":3000,"rent":135,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":3000,"preRent":130}
 {"lawd":"41285","umdNm":"마두동","jibun":"789","apt":"강촌마을(라이프)","area":47.55,"floor":1,"built":1992,"date":"2026-10-22","deposit":8000,"rent":72,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":8000,"preRent":67}
 {"lawd":"41285","umdNm":"마두동","jibun":"789","apt":"강촌마을(라이프)","area":49.14,"floor":12,"built":1992,"date":"2026-10-22","deposit":26000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41285","umdNm":"백석동","jibun":"1140","apt":"백송마을(두산)","area":59.76,"floor":11,"built":1994,"date":"2026-10-22","deposit":6000,"rent":85,"term":"26.10~28.10","type":"갱신","rrr":"사용","preDeposit":6000,"preRent":80}
 {"lawd":"41285","umdNm":"백석동","jibun":"1190","apt":"백송마을(삼호)","area":59.99,"floor":2,"built":1992,"date":"2026-10-22","deposit":16000,"rent":60,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":16000,"preRent":55}
 {"lawd":"41285","umdNm":"백석동","jibun":"1183","apt":"백송마을(우성)","area":39.96,"floor":4,"built":1992,"date":"2026-10-22","deposit":17000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"식사동","jibun":"1504","apt":"위시티일산자이4단지","area":162.71,"floor":5,"built":2010,"date":"2026-10-22","deposit":65000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

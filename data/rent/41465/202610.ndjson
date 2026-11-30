@@ -536,6 +536,7 @@
 {"lawd":"41465","umdNm":"상현동","jibun":"1203","apt":"용인수지동도센트리움","area":37.34,"floor":13,"built":2017,"date":"2026-10-20","deposit":23000,"rent":40,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41465","umdNm":"죽전동","jibun":"172-1","apt":"용인죽전동부센트레빌","area":60,"floor":3,"built":1998,"date":"2026-10-20","deposit":24000,"rent":60,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41465","umdNm":"신봉동","jibun":"905","apt":"우남퍼스트빌","area":39.56,"floor":10,"built":2004,"date":"2026-10-20","deposit":10000,"rent":75,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":10000,"preRent":60}
+{"lawd":"41465","umdNm":"풍덕천동","jibun":"1183","apt":"정자뜰마을태영데시앙1차","area":84.66,"floor":18,"built":2004,"date":"2026-10-20","deposit":63000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":60000,"preRent":0}
 {"lawd":"41465","umdNm":"죽전동","jibun":"89-1","apt":"죽전현대1차","area":84.99,"floor":4,"built":1999,"date":"2026-10-20","deposit":10000,"rent":190,"term":"26.12~28.06","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41465","umdNm":"성복동","jibun":"741","apt":"푸른마을푸르지오","area":118.33,"floor":10,"built":2004,"date":"2026-10-20","deposit":68200,"rent":0,"term":"26.12~28.02","type":"갱신","rrr":"사용","preDeposit":65000,"preRent":0}
 {"lawd":"41465","umdNm":"풍덕천동","jibun":"698-2","apt":"한성","area":59.54,"floor":15,"built":1995,"date":"2026-10-20","deposit":15000,"rent":70,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":15000,"preRent":70}

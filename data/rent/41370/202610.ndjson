@@ -85,6 +85,7 @@
 {"lawd":"41370","umdNm":"서동","jibun":"643","apt":"오산세교한양수자인","area":59,"floor":1,"built":2024,"date":"2026-10-06","deposit":25000,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41370","umdNm":"원동","jibun":"901","apt":"오산원동힐스테이트","area":103.35,"floor":13,"built":2009,"date":"2026-10-06","deposit":3000,"rent":150,"term":"26.10~27.05","type":"갱신","rrr":null,"preDeposit":3000,"preRent":130}
 {"lawd":"41370","umdNm":"청학동","jibun":"271","apt":"오산청학행복주택","area":16.66,"floor":11,"built":2019,"date":"2026-10-06","deposit":292,"rent":12,"term":"26.10~28.11","type":"갱신","rrr":null,"preDeposit":1692,"preRent":8}
+{"lawd":"41370","umdNm":"원동","jibun":"815-1","apt":"운암주공5단지","area":49.95,"floor":9,"built":1999,"date":"2026-10-06","deposit":18500,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41370","umdNm":"은계동","jibun":"70","apt":"은계주공","area":38.52,"floor":3,"built":1987,"date":"2026-10-06","deposit":8000,"rent":0,"term":"26.10~28.10","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41370","umdNm":"은계동","jibun":"70","apt":"은계주공","area":47.25,"floor":3,"built":1987,"date":"2026-10-06","deposit":12000,"rent":5,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41370","umdNm":"부산동","jibun":"778-1","apt":"주공1","area":49.76,"floor":3,"built":2000,"date":"2026-10-06","deposit":17000,"rent":0,"term":"26.10~28.10","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -484,6 +485,7 @@
 {"lawd":"41370","umdNm":"가수동","jibun":"449","apt":"오산역금강펜테리움센트럴파크","area":84.68,"floor":8,"built":2026,"date":"2026-10-24","deposit":35000,"rent":0,"term":"26.12~29.08","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41370","umdNm":"가수동","jibun":"449","apt":"오산역금강펜테리움센트럴파크","area":84.68,"floor":13,"built":2026,"date":"2026-10-24","deposit":34000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41370","umdNm":"궐동","jibun":"824","apt":"중흥S-클래스에듀파크","area":59.98,"floor":25,"built":2024,"date":"2026-10-24","deposit":22050,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":21000,"preRent":0}
+{"lawd":"41370","umdNm":"원동","jibun":"552-4","apt":"한주","area":124.53,"floor":8,"built":1992,"date":"2026-10-24","deposit":2000,"rent":100,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41370","umdNm":"궐동","jibun":"776","apt":"호반써밋라포레","area":104.56,"floor":23,"built":2023,"date":"2026-10-24","deposit":5000,"rent":154,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41370","umdNm":"갈곶동","jibun":"235-3","apt":"힐스테이트오산더퍼스트","area":65,"floor":21,"built":2024,"date":"2026-10-24","deposit":26200,"rent":0,"term":"26.11~28.08","type":"갱신","rrr":"사용","preDeposit":25000,"preRent":0}
 {"lawd":"41370","umdNm":"궐동","jibun":"682-3","apt":"골드뷰","area":20.06,"floor":12,"built":2013,"date":"2026-10-25","deposit":3000,"rent":40,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
