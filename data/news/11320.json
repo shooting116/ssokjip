@@ -27,20 +27,32 @@
  "11320-20": {
   "q": "\"한양1\" 재건축",
   "why": "redev",
-  "at": "2026-11-23",
+  "at": "2026-11-30",
   "items": [
    {
-    "t": "“송파대로 가로정원 사업… 이번 임기 땐 반드시 끝낼 것”",
+    "t": "송파한양1차, 넉달만에 조합 설립",
+    "o": "매일경제",
+    "d": "2026-11-24",
+    "u": "https://www.mk.co.kr/article/12217320"
+   },
+   {
+    "t": "조합설립 3년6개월→112일…정비사업 '탄력'",
+    "o": "한국경제",
+    "d": "2026-11-24",
+    "u": "https://www.hankyung.com/article/2026112476131"
+   },
+   {
+    "t": "재개발·재건축 조합 설립 기간, 평균 3년 6개월→4개월로 줄였다",
     "o": "조선일보",
-    "d": "2026-11-12",
-    "u": "https://www.chosun.com/national/national_general/2026/11/13/PPF7V5QU4FCYRK45ZBOLM5Q4U4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
+    "d": "2026-11-24",
+    "u": "https://biz.chosun.com/real_estate/real_estate_general/2026/11/24/VL3EYHFSH5GYXFI2IWRKU5ND5A/?utm_source=naver&utm_medium=original&utm_campaign=biz"
    }
   ]
  },
  "11320-21": {
   "q": "\"한양2\" 아파트 도봉구",
   "why": "down",
-  "at": "2026-11-23",
+  "at": "2026-11-30",
   "items": [
    {
     "t": "분담금 1.7억 줄자 동의율 91%… 사업성이 가른 도봉 재건축 속도",
@@ -53,25 +65,25 @@
  "11320-3496": {
   "q": "\"방학지음재힐스\" 아파트 도봉구",
   "why": "down",
-  "at": "2026-11-23",
+  "at": "2026-11-30",
   "items": []
  },
  "11320-45": {
   "q": "\"우성아파트1\" 아파트 도봉구",
   "why": "down",
-  "at": "2026-11-23",
+  "at": "2026-11-30",
   "items": []
  },
  "11320-49": {
   "q": "\"방학동삼성래미안1\" 아파트 도봉구",
   "why": "down",
-  "at": "2026-11-23",
+  "at": "2026-11-30",
   "items": []
  },
  "11320-59": {
   "q": "\"상아1차아파트\" 재건축",
   "why": "redev",
-  "at": "2026-11-23",
+  "at": "2026-11-30",
   "items": [
    {
     "t": "호반건설, 수도권 정비사업 ‘1조 클럽’ 틈새 사업지 공략… 실속 전략...",
@@ -84,25 +96,25 @@
  "11320-80": {
   "q": "\"삼환도봉\" 재건축",
   "why": "redev",
-  "at": "2026-11-23",
+  "at": "2026-11-30",
   "items": [
    {
-    "t": "서울 재건축 단지가 3억대?…도봉구 아파트 경매 3건",
-    "o": "조선일보",
-    "d": "2026-09-29",
-    "u": "https://realty.chosun.com/site/data/html_dir/2026/09/29/2026092904481.html"
+    "t": "\"부동산PF 한파에도 코람코는 따뜻했다\"…신탁업계 '나 홀로 흑자'",
+    "o": "이데일리",
+    "d": "2026-11-25",
+    "u": "https://www.edaily.co.kr/News/Read?newsId=03627686645649328&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
    },
    {
-    "t": "주택공급 열쇠 '준공업지역'…산업시설 의무비율 풀어주나",
+    "t": "업계 불황 속 순익 490억원 낸 코람코…업계 1위",
+    "o": "파이낸셜뉴스",
+    "d": "2026-11-25",
+    "u": "https://www.fnnews.com/news/202611251109423411"
+   },
+   {
+    "t": "코람코자산신탁, 업계 불황에도 순이익 두 배…신탁사 1위",
     "o": "한국경제",
-    "d": "2026-08-06",
-    "u": "https://www.hankyung.com/article/202608068605i"
-   },
-   {
-    "t": "분담금 1.7억 줄자 동의율 91%… 사업성이 가른 도봉 재건축 속도",
-    "o": "조선일보",
-    "d": "2026-07-28",
-    "u": "https://biz.chosun.com/real_estate/real_estate_general/2026/07/29/6VDDJKNSRRE3NLN4557FWRAYSA/?utm_source=naver&utm_medium=original&utm_campaign=biz"
+    "d": "2026-11-25",
+    "u": "https://www.hankyung.com/article/202611258733r"
    }
   ]
  }
