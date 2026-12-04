@@ -8,6 +8,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 
 import { join } from 'node:path';
 import { ROOT } from './lib/regions.mjs';
 import { kakaoMemo } from './lib/kakao.mjs';
+import { serviceKey, getXml } from './lib/datago.mjs';
 
 const args = new Set(process.argv.slice(2));
 const notify = args.has('--notify'), probe = args.has('--probe');
@@ -20,15 +21,18 @@ const note = (m) => { console.log(m); notices.push(m); };
 
 // 감시 대상 — 공식 기관 페이지만
 const PAGES = [
-  { key: 'hf_bogeumjari_rate', name: '보금자리론 금리표(주금공)', url: 'https://www.hf.go.kr/ko/sub01/sub01_01_04.do', rules: (r) => [...r.policy.products.bogeumjari.rate_table.akkime, ...r.policy.products.bogeumjari.rate_table.u_t] },
+  // 주금공 누리집이 2026-11-30 무렵 바뀌어 금리표 화면(/ko/sub01/sub01_01_04.do)을 더는 읽을 수 없다(내용을 접속 뒤에 따로 불러온다)
+  // → 공공데이터포털의 주금공 공식 API로 본다. API는 u-보금자리론 10·15·20·30년만 준다 → 규칙표도 u_t의 그 네 만기와 비교한다.
+  //   아낌e(u−0.10%p)와 40·50년은 직접 보이지 않는다. src가 바뀌면 지난 기록과 비교하지 않고 기준선부터 다시 잡는다.
+  { key: 'hf_bogeumjari_rate', name: '보금자리론 금리(주금공 공공데이터 API)', url: 'https://www.data.go.kr/data/15082039/openapi.do', src: 'datago-u-loan-rate', api: hfRateApi, rules: (r) => { const t = r.policy.products.bogeumjari.rate_table; return HF_API_TERMS.map((y) => t.u_t[t.terms.indexOf(y)]).filter((v) => v != null); } },
   // 기금 소개 페이지는 표 전체가 아니라 '최저~최고'만 글자로 노출한다 → 규칙표도 최저·최고 두 값으로 비교
   { key: 'nhuf_didimdol', name: '디딤돌대출(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030101.jsp', rules: (r) => minmax(r.policy.products.didimdol.rate_table.rows.flat()) },
   { key: 'nhuf_newlywed', name: '신혼부부 전용 구입자금(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030601.jsp', rules: (r) => minmax(r.policy.products.newlywed_first.rate_table.rows.flat()) },
   { key: 'nhuf_newborn', name: '신생아 특례(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030801.jsp', rules: (r) => minmax(r.policy.products.newborn.rate_table.rows.flat()) },
 ];
 // 보도자료 — 국토부 누리집은 해외(GitHub) IP에서 리다이렉트 루프, 기금 공지는 406이라 뺐다. 국토부·금융위는 정책브리핑(korea.kr) 부처별 목록으로 본다.
+// 주금공 보도자료 목록(/ko/sub05/sub05_04_05.do)은 2026-11-30 무렵 누리집이 바뀌며 읽을 수 없게 되어 뺐다(공식 API에 보도자료는 없다). 금리 변경은 위 API로 잡는다.
 const NEWS = [
-  { key: 'hf_news', name: '주금공 보도자료', url: 'https://www.hf.go.kr/ko/sub05/sub05_04_05.do', parse: (h) => titles(h).filter((t) => /자세히 보기$/.test(t)).map((t) => t.replace(/\s*자세히 보기$/, '')) },
   { key: 'molit_news', name: '국토부 보도자료(정책브리핑)', url: 'https://www.korea.kr/briefing/pressReleaseList.do?repCodeType=A&repCode=A00006', parse: koreaKr },
   { key: 'fsc_news', name: '금융위 보도자료(정책브리핑)', url: 'https://www.korea.kr/briefing/pressReleaseList.do?repCodeType=A&repCode=C00003', parse: koreaKr },
 ];
@@ -37,6 +41,34 @@ function koreaKr(html) {
   const out = [];
   for (const m of html.matchAll(/<a href="\/briefing\/pressReleaseView\.do[^"]*">\s*<span class="text">\s*<strong>([\s\S]*?)<\/strong>/g)) out.push(stripTags(m[1]).trim());
   return [...new Set(out)];
+}
+/** 주금공 u-보금자리론 금리 API가 주는 만기(년) */
+const HF_API_TERMS = [10, 15, 20, 30];
+/**
+ * API 행들에서 '지금 적용 중인 금리'(적용일이 오늘 이전인 것 중 가장 최근)와 '적용 예정 금리'(적용일이 오늘 뒤)를 골라 한 줄 글로 만든다.
+ * 지난 금리는 넣지 않는다(넣으면 규칙표가 옛 값이어도 '포함'으로 보인다). 숫자는 소수 둘째 자리로 맞춘다.
+ */
+function hfRateText(items, todayYmd) {
+  const rows = items
+    .map((o) => ({ dy: String(o.applyDy ?? '').replace(/\D/g, '').slice(0, 8), r: HF_API_TERMS.map((y) => Number(o[`interest_${y}y`])) }))
+    .filter((x) => x.dy.length === 8 && x.r.every((v) => Number.isFinite(v) && v > 0))
+    .sort((a, b) => a.dy.localeCompare(b.dy));
+  const t = todayYmd.replace(/\D/g, '');
+  const now = rows.filter((x) => x.dy <= t).at(-1), next = rows.filter((x) => x.dy > t);
+  const line = (x) => `적용일 ${x.dy.slice(0, 4)}-${x.dy.slice(4, 6)}-${x.dy.slice(6)}: ${x.r.map((v, i) => `${HF_API_TERMS[i]}년 ${v.toFixed(2)}%`).join(' ')}`;
+  return [now, ...next].filter(Boolean).map(line).join(' / ');
+}
+/** 공공데이터포털 「한국주택금융공사_u-보금자리론대출정보」. 키는 DATA_GO_KR_KEY(환경변수), 주소·키는 로그에 찍지 않는다 */
+async function hfRateApi() {
+  const base = `https://apis.data.go.kr/B551408/u-loan-rate/uloan-info?serviceKey=${serviceKey()}&dataType=JSON&numOfRows=100`;
+  const items = [];
+  for (let page = 1; page <= 30; page++) {
+    const res = await getXml(`${base}&pageNo=${page}`);
+    items.push(...res.items);
+    if (!res.items.length || items.length >= res.totalCount) break;
+  }
+  if (probe) note(`주금공 API 행 ${items.length}개 · 필드: ${Object.keys(items[0] ?? {}).join(',')} · 적용일(최근 5개): ${items.map((o) => String(o.applyDy ?? '')).sort().slice(-5).join(' ')}`);
+  return { status: 200, html: hfRateText(items, today) };
 }
 const minmax = (a) => [Math.min(...a), Math.max(...a)];
 // 규칙표(정책대출 금리·한도, LTV·DSR, 규제지역, 취득세)에 닿을 만한 제목만 — 공급·교통 등 일반 국토부 자료는 거른다
@@ -136,11 +168,11 @@ async function main() {
 
   for (const p of PAGES) {
     try {
-      const { status, html } = await getTextRetry(p.url);
+      const { status, html } = p.api ? await p.api() : await getTextRetry(p.url);
       const text = stripTags(html);
       const nums = rateNumbers(text);
       const fp = nums.join(',');
-      const prev = state.pages[p.key];
+      const prev = state.pages[p.key]?.src === p.src ? state.pages[p.key] : undefined;   // 읽는 곳(src)이 바뀌었으면 지난 숫자와 비교하지 않는다
       const ruleNow = uniq(p.rules(current)), ruleFuture = future.map((r) => uniq(p.rules(r)));
       const has = (set) => set.every((v) => nums.includes(v));
       const matchNow = has(ruleNow), matchFuture = ruleFuture.some(has);
@@ -156,7 +188,7 @@ async function main() {
         needApply = true;
         alerts.push(`▶ ${p.name}: 규칙표 금리(${fmt(ruleNow)})가 페이지에 안 보임 → 표가 바뀌었는지 확인`);
       }
-      state.pages[p.key] = { fp, nums, checked: today, matchNow, matchFuture };
+      state.pages[p.key] = { fp, nums, checked: today, matchNow, matchFuture, ...(p.src ? { src: p.src } : {}) };
     } catch (e) { failed(p.key, p.name, String(e?.cause?.code ?? e.message).slice(0, 80)); }
   }
 
@@ -176,6 +208,11 @@ async function main() {
   }
 
   if (probe) { finish(); return; }
+  // 감시 대상에서 뺀 소스의 기록은 지운다(빠진 소스가 '못 읽음'·'보도자료 수'에 계속 잡히지 않게)
+  const pageKeys = new Set(PAGES.map((p) => p.key)), newsKeys = new Set(NEWS.map((n) => n.key));
+  for (const k of Object.keys(state.pages)) if (!pageKeys.has(k)) delete state.pages[k];
+  for (const k of Object.keys(state.news)) if (!newsKeys.has(k)) delete state.news[k];
+  for (const k of Object.keys(state.fails)) if (!pageKeys.has(k) && !newsKeys.has(k)) delete state.fails[k];
   state.lastRun = today;
   writeFileSync(STATE, JSON.stringify(state, null, 1) + '\n');
   if (Object.keys(drafts).length) writeFileSync(join(OUT, `draft-${today}.json`), JSON.stringify({ note: '감시기가 감지한 페이지 숫자. 규칙표에 넣기 전에 사람이 시행일·경과규정을 확인한다.', ...drafts }, null, 1) + '\n');
