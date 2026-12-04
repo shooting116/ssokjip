@@ -53,7 +53,7 @@
 | 2026-12-02 | 67 | 신용점수와 주담대 금리 — 가산금리·우대금리 구조 | credit-score-rate | loan | calc | 완료(credit-score-rate) |
 | 2026-12-03 | 68 | 직거래와 중개거래 — 실거래 표기 차이, 가족 간 거래 | direct-vs-brokered | price | find | 완료(direct-vs-brokered) |
 | 2026-12-04 | 69 | 주택임대소득 과세 — 연 2천만 원 기준, 월세 받을 때 | rental-income-tax | tax | none | 완료(rental-income-tax) |
-| 2026-12-05 | 70 | 청약 당첨 후 자금 흐름 — 계약금·중도금 대출·잔금 | subscription-funding | loan | calc | |
+| 2026-12-05 | 70 | 청약 당첨 후 자금 흐름 — 계약금·중도금 대출·잔금 | subscription-funding | loan | calc | 완료(subscription-funding) |
 | 2026-12-06 | 71 | 세대당 주차·초등학교 거리·역 거리 — 쏙집 필터 데이터의 출처와 한계 | filter-data-sources | price | find | |
 | 2026-12-07 | 72 | 장기수선충당금 — 세입자가 돌려받는 돈, 매도 때 정산 | long-term-repair-fund | situation | none | |
 | 2026-12-08 | 73 | 공공분양 vs 민간분양 — 나눔형·선택형·일반형 | public-vs-private-presale | future | none | |
