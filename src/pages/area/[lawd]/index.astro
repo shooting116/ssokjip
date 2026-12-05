@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import Ad from '../../../components/Ad.astro';
 import { loadSummary, loadSigungu, type Complex } from '../../../lib/data/index.ts';
 import { eok, pct } from '../../../lib/ui/format.ts';
-import { roneSigungu, roneCity, roneSido, roneText } from '../../../lib/data/rone.ts';
+import { roneSigungu, roneCity, roneSido, roneWeekHtml } from '../../../lib/data/rone.ts';
 import { linesOfLawd } from '../../../lib/data/lines.ts';
 
 export function getStaticPaths() {
@@ -21,7 +21,16 @@ const sidoChg = sm.sido[sg.sido]?.chg ?? null;
 const yoyText = (c: { yoy: number | null } | null | undefined) => (c && c.yoy != null ? pct(c.yoy) : '표본 부족');
 const yoyCls = (c: { yoy: number | null } | null | undefined) => (c && c.yoy != null ? (c.yoy > 0 ? 'up' : c.yoy < 0 ? 'down' : '') : 'na');
 const rone = roneSigungu(sg.sido, sg.sigungu);
-const roneLine = [rone && roneText(rone) ? `${sg.sigungu} ${roneText(rone)}` : '', city && roneText(roneCity(sg.sido, city.name)) ? `${city.name} ${roneText(roneCity(sg.sido, city.name))}` : '', roneText(roneSido(sg.sido)) ? `${sg.sido} 전체 ${roneText(roneSido(sg.sido))}` : ''].filter(Boolean).join(' · ');
+// 변동률 카드(첫 화면의 지역별 변동률과 같은 구성): 이 시·구 · (구가 속한 시) · 시도 전체
+const sgn = (v: number) => `${v > 0 ? '+' : ''}${v.toFixed(1)}%`;
+const numCls = (v: number | null | undefined) => (v == null ? 'na' : v > 0 ? 'up' : v < 0 ? 'down' : '');
+const cells = [
+  { name: sg.sigungu, me: true, chg, r: rone },
+  ...(city ? [{ name: city.name, me: false, chg: city.chg, r: roneCity(sg.sido, city.name) }] : []),
+  { name: `${sg.sido} 전체`, me: false, chg: sidoChg, r: roneSido(sg.sido) },
+].filter((c) => c.chg || c.r);
+const roneAsOfLabel = cells.find((c) => c.r)?.r?.asOfLabel ?? '';
+const y1Note = cells.filter((c) => c.r?.yoy != null).map((c) => `${c.name} ${sgn(c.r!.yoy!)}`).join(' · ');
 const repOf = (c: Complex) => c.types.find((t) => t.key === c.rep);
 const trades36 = cs.reduce((a, c) => a + c.n36, 0);
 const trades6 = cs.reduce((a, c) => a + c.n6, 0);
@@ -50,9 +59,23 @@ const desc = `${sg.sigungu} 아파트 ${cs.length.toLocaleString()}개 단지의
     <h1 class="big" style="margin:0;font-size:24px">{sg.sido} {sg.sigungu}</h1>
     <p class="sub2" style="margin:6px 0 0">단지 {cs.length.toLocaleString()}개 · 36개월 거래 {trades36.toLocaleString()}건 · 최근 6개월 {trades6.toLocaleString()}건{sg.regulated ? ' · 규제지역' : ''}</p>
     {med84 && <p class="sub2" style="margin:4px 0 0">84㎡ 타입 시세 중앙값 <b>{eok(med84)}</b> <span class="sub">(6개월 거래 3건 이상 {p84.length}개 단지)</span></p>}
-    {chg && <p class="sub2 chgline" style="margin:6px 0 0">실거래 1년 변동률 <b class={yoyCls(chg)}>{yoyText(chg)}</b>{chg.n ? <span class="sub"> ({chg.n}개 평형 비교)</span> : null}{city && <> · {city.name} <b class={yoyCls(city.chg)}>{yoyText(city.chg)}</b></>}{sidoChg && <> · {sg.sido} 전체 <b class={yoyCls(sidoChg)}>{yoyText(sidoChg)}</b></>}{chg.volPct != null && <span class="sub"> · 최근 6개월 거래 {chg.cur.toLocaleString()}건, 1년 전보다 {chg.volPct > 0 ? '+' : ''}{chg.volPct}%</span>}</p>}
-    {roneLine && <p class="sub" style="margin:4px 0 0">부동산원 매매가격지수(한국부동산원 주간{rone ? `, ${rone.asOfLabel} 기준 주` : ''}): {roneLine}</p>}
   </header>
+  {cells.length > 0 && (
+    <section class="card sec chgc" aria-labelledby="chg-h">
+      <h2 id="chg-h">변동률 <span class="sub">1년 · 최근 3개월 · 전주</span></h2>
+      <div class={`cgrid n${cells.length}`}>
+        {cells.map((c) => (
+          <div class={`ccell${c.me ? ' me' : ''}`}>
+            <span class="nm">{c.name}</span>
+            <span class="pr"><span class="k"><b>1년</b> 실거래</span><b class={`v ${yoyCls(c.chg)}`}>{yoyText(c.chg)}</b></span>
+            <span class="pr"><span class="k"><b>3개월</b> 지수</span><b class={`v ${numCls(c.r?.m3)}`}>{c.r && c.r.m3 != null ? sgn(c.r.m3) : '—'}</b></span>
+            {roneWeekHtml(c.r, 'stack') && <Fragment set:html={roneWeekHtml(c.r, 'stack')} />}
+          </div>
+        ))}
+      </div>
+      <p class="src"><b>1년 실거래</b> = 국토부 실거래({sg.asOf} 기준)를 같은 단지·같은 평형끼리 비교한 중앙값{chg?.yoy != null && chg.n ? `(${sg.sigungu} ${chg.n}개 평형)` : ''}. <b>3개월 지수</b>·<b>전주 대비</b> = 한국부동산원 주간 아파트 매매가격지수{roneAsOfLabel && `(${roneAsOfLabel} 기준 주)`}의 13주 전·한 주 전 대비.{y1Note && ` 같은 지수의 1년 변동률: ${y1Note}.`}{chg?.volPct != null && ` 최근 6개월 거래 ${chg.cur.toLocaleString()}건, 1년 전보다 ${chg.volPct > 0 ? '+' : ''}${chg.volPct}%.`}</p>
+    </section>
+  )}
   <a class="btn" href={`/find/#lawd=${lawd}`} style="margin-bottom:12px">내 예산으로 {sg.sigungu} 단지 찾기</a>
   <Ad pos="top" />
 
@@ -105,7 +128,22 @@ const desc = `${sg.sigungu} 아파트 ${cs.length.toLocaleString()}개 단지의
   <p class="src">출처: 국토교통부 아파트 매매 실거래가 ({sg.asOf} 기준) · K-apt. 시세는 최근 6개월 실거래 중앙값(해제·직거래 제외).</p>
 </Base>
 <style>
-  .chgline .na { color: var(--muted); font-weight: 500; }
+  /* 변동률 카드 — 첫 화면(index.astro)의 지역별 변동률 칸과 같은 모양. 이 시·구 칸(.me)만 흰 바탕+테두리로 구분 */
+  .chgc .cgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 8px; }
+  .chgc .cgrid.n1 { grid-template-columns: 1fr; }
+  .chgc .cgrid.n3 { grid-template-columns: repeat(3, 1fr); }
+  .ccell { display: flex; flex-direction: column; gap: 1px; padding: 10px 12px; border-radius: 12px; background: var(--soft); min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+  .ccell.me { background: var(--card); box-shadow: inset 0 0 0 1.5px var(--line); }
+  .ccell .nm { font-size: 13px; color: var(--fg2); font-weight: 600; margin-bottom: 2px; }
+  .ccell.me .nm { color: var(--fg); font-weight: 700; }
+  .ccell .pr { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 6px; }
+  .ccell .pr .k { font-size: 11.5px; color: var(--muted); font-weight: 500; white-space: nowrap; }
+  .ccell .pr .k b { font-size: 12.5px; color: var(--fg2); font-weight: 700; }
+  .ccell .pr .v { font-size: 17px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .ccell .pr .v.na { font-size: 12px; color: var(--muted); font-weight: 500; letter-spacing: 0; }
+  /* 세 칸(구·시·시도)일 때 폰에서는 칸이 좁다 → 숫자를 조금 줄이고 '전주 대비'와 그 숫자를 두 줄로 나눈다(한 줄이면 잘린다) */
+  @media (max-width: 479px) { .cgrid.n3 .ccell { padding: 10px 9px; } .cgrid.n3 .pr .v { font-size: 15.5px; } .cgrid.n3 :global(.wk i) { display: block; } }
+  .chgc .src { margin: 8px 0 0; }
   .sec { margin-bottom: 12px; }
   .sec h2 { font-size: 16px; margin: 0 0 6px; } .sec h2 .sub { font-weight: 500; margin-left: 6px; }
   .rank { list-style: none; margin: 0; padding: 0; counter-reset: r; }
