@@ -114,8 +114,23 @@ const volText = (c?: RegionChange | null) => (c && c.volPct != null ? `거래 ${
 </Base>
 
 <script>
-  // 홈 카드 등에서 #s-서울 같은 앵커로 들어오면 글꼴 로딩 뒤 위치가 밀리므로 한 번 더 맞춘다
-  if (location.hash) { const el = document.querySelector(decodeURIComponent(location.hash)); if (el) document.fonts.ready.then(() => el.scrollIntoView({ block: 'start' })); }
+  // 홈 카드 등에서 #s-서울 같은 앵커로 들어오면 그 칸에 바로 맞춘다.
+  // 부드럽게 내려가는 약 1.5초 사이에 광고·글꼴이 끼어들어 위 내용이 밀리면, 처음 계산한 자리에서 멈춰 목표보다 위에 서게 된다(2026-12-05 재현).
+  //  ① 움직임 없이 바로 이동하고 ② 그 뒤 6초 동안 문서 높이가 바뀔 때마다(광고가 늦게 뜰 때) 다시 맞춘다. 사용자가 직접 움직이면 그만둔다.
+  if (location.hash) {
+    const el = document.querySelector(decodeURIComponent(location.hash));
+    if (el) {
+      let on = true;
+      const snap = () => { if (on) el.scrollIntoView({ block: 'start', behavior: 'instant' }); };
+      const ro = new ResizeObserver(snap);
+      const stop = () => { on = false; ro.disconnect(); };
+      ro.observe(document.documentElement); ro.observe(document.body);
+      ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach((t) => addEventListener(t, stop, { once: true, passive: true }));
+      setTimeout(stop, 6000);
+      document.fonts.ready.then(snap);
+      snap();
+    }
+  }
   // 목록 정렬: 이름순 / 변동률 순 (표본 부족은 맨 뒤)
   const bar = document.querySelector('.sortbar');
   bar?.addEventListener('click', (e) => {
