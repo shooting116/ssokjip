@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import Ad from '../../../components/Ad.astro';
 import { LINES, loadLine, MIN_COMPLEX } from '../../../lib/data/lines.ts';
 import { eok, pct } from '../../../lib/ui/format.ts';
+import { roneSigungu, roneWeekHtml, roneAsOf } from '../../../lib/data/rone.ts';
 
 export function getStaticPaths() {
   return LINES.map((l) => ({ params: { slug: l.slug } }));
@@ -12,6 +13,9 @@ const ref = d.ref;
 const title = `${d.name} 시세분석 — 지나는 시·구별 84㎡ 시세와 흐름`;
 const desc = `${d.name}이 지나는 ${d.regions.length}개 시·구를 노선 순서대로 놓고, 지역별 84㎡ 실거래 시세·1년 변동률과 부동산원 지수 10년 흐름을 ${ref.label}과 비교합니다. ${d.asOf} 기준.`;
 const cls = (v: number | null) => (v == null ? 'na' : v > 0 ? 'up' : v < 0 ? 'down' : '');
+// 지역 카드 아래 한 줄: 부동산원 주간 지수의 전주 대비·연속 주 수(첫 화면·지역 화면과 같은 문구). 지수가 없는 지역은 줄이 없다
+const wkHtml = (r: { sido: string; sigungu: string }) => roneWeekHtml(roneSigungu(r.sido, r.sigungu), '');
+const wkAsOf = roneAsOf()?.label ?? '';
 
 // 그래프: 기준 지역 대비 상대지수(시작 주 = 100)
 const PAL = ['#3182f6', '#f04452', '#00b493', '#f59e0b', '#8b5cf6', '#ec4899', '#0ea5e9', '#84cc16'];
@@ -74,6 +78,7 @@ const toLabel = chart ? chart.labels[chart.periods[n - 1]] ?? chart.periods[n - 
             <span>실거래 1년<b class={cls(r.yoy)}>{r.yoy != null ? pct(r.yoy) : '-'}</b></span>
             <span>지수 3개월<b class={cls(r.m3)}>{r.m3 != null ? pct(r.m3) : '-'}</b></span>
           </div>
+          {wkHtml(r) && <Fragment set:html={wkHtml(r)} />}
         </a>
       </li>
     ))}
@@ -85,6 +90,7 @@ const toLabel = chart ? chart.labels[chart.periods[n - 1]] ?? chart.periods[n - 
       <li><b>시세</b> = 그 시·구 전체 단지 중 84㎡ 타입(±5㎡) 최근 6개월 실거래가 3건 이상인 단지들의 중앙값(지역별 페이지와 같은 값). 단지가 {MIN_COMPLEX}곳 미만이면 비워 둡니다.</li>
       <li><b>{ref.label} 대비</b> = 이 지역 시세 ÷ {ref.label} 시세. 가격 수준을 비교한 계산값입니다.</li>
       <li><b>실거래 1년</b> = 최근 6개월 중앙값과 1년 전 같은 6개월 비교(평형별 변동률의 중앙값). <b>지수 3개월</b> = 한국부동산원 주간 매매가격지수 13주 전 대비.</li>
+      <li><b>전주 대비</b> = 같은 지수의 한 주 전 대비 변동률{wkAsOf && `(${wkAsOf} 기준 주)`}. "N주 연속 상승·하락"은 그 변동률이 연속으로 +이거나 −인 주 수입니다(방향이 이번 주에 바뀌면 "상승 전환"·"하락 전환", 0.00% 보합이면 끊김). 부동산원이 지수를 내지 않는 지역은 이 줄이 없습니다.</li>
       <li>역이 속한 시·구는 역 주소 기준입니다(카카오 장소 정보의 역 주소, GTX는 쏙집 철도 규칙표). 구 경계에 걸친 역도 역사 주소가 있는 쪽 한 곳에만 넣었습니다.</li>
     </ul>
   </section>
@@ -117,6 +123,7 @@ const toLabel = chart ? chart.labels[chart.periods[n - 1]] ?? chart.periods[n - 
   .kv { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
   .kv span { display: flex; flex-direction: column; font-size: 11.5px; color: var(--muted); background: var(--bg, #f2f4f6); border-radius: 10px; padding: 7px 9px; }
   .kv b { font-size: 14px; color: var(--fg, #191f28); margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .rc :global(.wk) { margin-top: 8px; font-size: 12.5px; }   /* 세 칸 아래 전주 대비 한 줄 */
   .up { color: var(--red) !important; } .down { color: var(--blue) !important; } .na { color: var(--muted); }
   .how { margin: 0; padding-left: 18px; font-size: 13.5px; line-height: 1.6; color: var(--fg2); } .how li { margin: 4px 0; }
 </style>
