@@ -55,7 +55,7 @@
 | 2026-12-04 | 69 | 주택임대소득 과세 — 연 2천만 원 기준, 월세 받을 때 | rental-income-tax | tax | none | 완료(rental-income-tax) |
 | 2026-12-05 | 70 | 청약 당첨 후 자금 흐름 — 계약금·중도금 대출·잔금 | subscription-funding | loan | calc | 완료(subscription-funding) |
 | 2026-12-06 | 71 | 세대당 주차·초등학교 거리·역 거리 — 쏙집 필터 데이터의 출처와 한계 | filter-data-sources | price | find | 완료(filter-data-sources) |
-| 2026-12-07 | 72 | 장기수선충당금 — 세입자가 돌려받는 돈, 매도 때 정산 | long-term-repair-fund | situation | none | |
+| 2026-12-07 | 72 | 장기수선충당금 — 세입자가 돌려받는 돈, 매도 때 정산 | long-term-repair-fund | situation | none | 완료(long-term-repair-fund) |
 | 2026-12-08 | 73 | 공공분양 vs 민간분양 — 나눔형·선택형·일반형 | public-vs-private-presale | future | none | |
 | 2026-12-09 | 74 | 생활안정자금 주담대 — 한도와 규제지역 제한 | living-stability-loan | loan | calc | |
 | 2026-12-10 | 75 | 연말정산 주택 항목 — 주담대 이자·전세대출 원리금·청약통장 공제 | year-end-housing-deductions | tax | none | |
