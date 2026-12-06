@@ -530,6 +530,7 @@
 {"lawd":"41220","umdNm":"장당동","jibun":"628","apt":"우미이노스빌3차","area":81.49,"floor":9,"built":2006,"date":"2026-11-11","deposit":2000,"rent":110,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":21000,"preRent":0}
 {"lawd":"41220","umdNm":"장당동","jibun":"628","apt":"우미이노스빌3차","area":84.6,"floor":6,"built":2006,"date":"2026-11-11","deposit":1000,"rent":130,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41220","umdNm":"지제동","jibun":"가-","apt":"지제역더샵센트럴시티","area":64.94,"floor":18,"built":2022,"date":"2026-11-11","deposit":35000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41220","umdNm":"고덕면 궁리","jibun":"75","apt":"태평","area":59,"floor":9,"built":1994,"date":"2026-11-11","deposit":11800,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41220","umdNm":"고덕동","jibun":"1856-1","apt":"평택고덕경기행복주택","area":44.81,"floor":2,"built":2022,"date":"2026-11-11","deposit":4578,"rent":23,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":4316,"preRent":20}
 {"lawd":"41220","umdNm":"고덕동","jibun":"1856-1","apt":"평택고덕경기행복주택","area":44.81,"floor":10,"built":2022,"date":"2026-11-11","deposit":6378,"rent":13,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":3924,"preRent":9}
 {"lawd":"41220","umdNm":"고덕동","jibun":"1856-1","apt":"평택고덕경기행복주택","area":44.81,"floor":13,"built":2022,"date":"2026-11-11","deposit":7191,"rent":17,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":5101,"preRent":14}
