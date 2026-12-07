@@ -8,7 +8,7 @@
     5.25,
     5.3
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "matchNow": true,
    "matchFuture": false,
    "src": "datago-u-loan-rate"
@@ -44,7 +44,7 @@
     0.6,
     0.6
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "matchNow": true,
    "matchFuture": false
   },
@@ -74,7 +74,7 @@
     0.6,
     0.6
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "matchNow": true,
    "matchFuture": false
   },
@@ -111,7 +111,7 @@
     0.6,
     0.6
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-08",
    "matchNow": true,
    "matchFuture": false
   }
@@ -126,6 +126,6 @@
    "현재 유포되고 있는 부동산 대책 관련 게시글의 보도에 유의하여 주시기 바랍니다."
   ]
  },
- "lastRun": "2026-12-07",
+ "lastRun": "2026-12-08",
  "fails": {}
 }
