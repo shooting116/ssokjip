@@ -307,6 +307,7 @@
 {"lawd":"11500","umdNm":"방화동","jibun":"450-1","apt":"다우하임더프라임아파트","area":72,"floor":7,"built":2023,"date":"2026-11-07","deposit":8000,"rent":190,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"817","apt":"동성","area":64.65,"floor":4,"built":1993,"date":"2026-11-07","deposit":34650,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":33000,"preRent":0}
 {"lawd":"11500","umdNm":"등촌동","jibun":"687","apt":"등촌1,2단지주공아파트","area":41.85,"floor":15,"built":1994,"date":"2026-11-07","deposit":30000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11500","umdNm":"등촌동","jibun":"715","apt":"등촌동아이파크","area":84.76,"floor":15,"built":2004,"date":"2026-11-07","deposit":36500,"rent":95,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":35000,"preRent":90}
 {"lawd":"11500","umdNm":"마곡동","jibun":"748","apt":"마곡13단지힐스테이트마스터","area":59.98,"floor":5,"built":2017,"date":"2026-11-07","deposit":70350,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":67000,"preRent":0}
 {"lawd":"11500","umdNm":"마곡동","jibun":"748","apt":"마곡13단지힐스테이트마스터","area":59.99,"floor":11,"built":2017,"date":"2026-11-07","deposit":35000,"rent":150,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"내발산동","jibun":"741","apt":"마곡수명산파크2단지","area":84.53,"floor":10,"built":2007,"date":"2026-11-07","deposit":68000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":65000,"preRent":0}
@@ -322,6 +323,7 @@
 {"lawd":"11500","umdNm":"마곡동","jibun":"738","apt":"마곡엠밸리4단지","area":59.79,"floor":6,"built":2014,"date":"2026-11-07","deposit":11772,"rent":17,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":7082,"preRent":44}
 {"lawd":"11500","umdNm":"마곡동","jibun":"743","apt":"마곡엠밸리6단지","area":59.79,"floor":7,"built":2014,"date":"2026-11-07","deposit":22485,"rent":0,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":22485,"preRent":0}
 {"lawd":"11500","umdNm":"마곡동","jibun":"750","apt":"마곡엠벨리(14단지)","area":59.79,"floor":3,"built":2014,"date":"2026-11-07","deposit":21640,"rent":0,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":20610,"preRent":0}
+{"lawd":"11500","umdNm":"방화동","jibun":"546-1","apt":"방화3차우림필유","area":99.62,"floor":6,"built":2005,"date":"2026-11-07","deposit":55500,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"909","apt":"방화스카이포레","area":29.09,"floor":6,"built":2025,"date":"2026-11-07","deposit":12113,"rent":21,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":7632,"preRent":29}
 {"lawd":"11500","umdNm":"방화동","jibun":"909","apt":"방화스카이포레","area":29.09,"floor":13,"built":2025,"date":"2026-11-07","deposit":9380,"rent":13,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":7632,"preRent":29}
 {"lawd":"11500","umdNm":"방화동","jibun":"909","apt":"방화스카이포레","area":44.03,"floor":3,"built":2025,"date":"2026-11-07","deposit":16730,"rent":22,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":12320,"preRent":46}
@@ -425,6 +427,7 @@
 {"lawd":"11500","umdNm":"마곡동","jibun":"1525","apt":"마곡푸르지오","area":114.72,"floor":8,"built":2008,"date":"2026-11-09","deposit":73000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"816","apt":"방화6단지","area":24.05,"floor":1,"built":1994,"date":"2026-11-09","deposit":557,"rent":7,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"816","apt":"방화6단지","area":24.05,"floor":6,"built":1994,"date":"2026-11-09","deposit":557,"rent":8,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11500","umdNm":"방화동","jibun":"816","apt":"방화6단지","area":24.05,"floor":6,"built":1994,"date":"2026-11-09","deposit":1422,"rent":3,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"816","apt":"방화6단지","area":24.05,"floor":13,"built":1994,"date":"2026-11-09","deposit":557,"rent":7,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"816","apt":"방화6단지","area":24.05,"floor":13,"built":1994,"date":"2026-11-09","deposit":1336,"rent":3,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"839","apt":"방화그린","area":33.6,"floor":15,"built":1993,"date":"2026-11-09","deposit":2000,"rent":90,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -571,6 +574,7 @@
 {"lawd":"11500","umdNm":"방화동","jibun":"909","apt":"방화스카이포레","area":29.06,"floor":3,"built":2025,"date":"2026-11-12","deposit":10486,"rent":14,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":8056,"preRent":30}
 {"lawd":"11500","umdNm":"방화동","jibun":"909","apt":"방화스카이포레","area":29.09,"floor":7,"built":2025,"date":"2026-11-12","deposit":9932,"rent":13,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":7632,"preRent":29}
 {"lawd":"11500","umdNm":"방화동","jibun":"909","apt":"방화스카이포레","area":29.09,"floor":12,"built":2025,"date":"2026-11-12","deposit":9932,"rent":13,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":7632,"preRent":29}
+{"lawd":"11500","umdNm":"염창동","jibun":"289","apt":"신동아","area":59.82,"floor":10,"built":1995,"date":"2026-11-12","deposit":40000,"rent":40,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"등촌동","jibun":"648-5","apt":"아임2030등촌역","area":15.17,"floor":6,"built":2020,"date":"2026-11-12","deposit":9000,"rent":30,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"등촌동","jibun":"671-1","apt":"엘크루발산","area":15.33,"floor":9,"built":2022,"date":"2026-11-12","deposit":5800,"rent":33,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"1145","apt":"우장산롯데캐슬","area":85,"floor":13,"built":2003,"date":"2026-11-12","deposit":68000,"rent":0,"term":"26.12~29.12","type":"갱신","rrr":null,"preDeposit":63000,"preRent":0}
@@ -625,6 +629,7 @@
 {"lawd":"11500","umdNm":"가양동","jibun":"1475","apt":"강변","area":34.44,"floor":9,"built":1992,"date":"2026-11-14","deposit":26000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"가양동","jibun":"1475","apt":"강변","area":34.44,"floor":13,"built":1992,"date":"2026-11-14","deposit":18900,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":18000,"preRent":0}
 {"lawd":"11500","umdNm":"가양동","jibun":"1475","apt":"강변","area":39.6,"floor":15,"built":1992,"date":"2026-11-14","deposit":2000,"rent":100,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":2000,"preRent":90}
+{"lawd":"11500","umdNm":"내발산동","jibun":"659-1","apt":"강서월드메르디앙","area":84.89,"floor":5,"built":2006,"date":"2026-11-14","deposit":60000,"rent":10,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":60000,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"1095","apt":"그랜드아이파크","area":123.48,"floor":9,"built":2010,"date":"2026-11-14","deposit":59960,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":57110,"preRent":0}
 {"lawd":"11500","umdNm":"염창동","jibun":"280","apt":"극동상록수","area":84.96,"floor":4,"built":1999,"date":"2026-11-14","deposit":55000,"rent":40,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"920-15","apt":"남광아파트","area":50.88,"floor":15,"built":2017,"date":"2026-11-14","deposit":34200,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -650,6 +655,7 @@
 {"lawd":"11500","umdNm":"방화동","jibun":"814","apt":"방화5","area":49.77,"floor":2,"built":1994,"date":"2026-11-14","deposit":35000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"814","apt":"방화5","area":49.77,"floor":4,"built":1994,"date":"2026-11-14","deposit":5000,"rent":150,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"909","apt":"방화스카이포레","area":44.07,"floor":5,"built":2025,"date":"2026-11-14","deposit":16730,"rent":22,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":12320,"preRent":46}
+{"lawd":"11500","umdNm":"등촌동","jibun":"691-3","apt":"부영","area":80.64,"floor":12,"built":1994,"date":"2026-11-14","deposit":10000,"rent":110,"term":"26.12~27.04","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"내발산동","jibun":"767","apt":"센터스퀘어발산","area":19.96,"floor":4,"built":2025,"date":"2026-11-14","deposit":2000,"rent":77,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"796","apt":"신동아","area":84.81,"floor":5,"built":1995,"date":"2026-11-14","deposit":57750,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":55000,"preRent":0}
 {"lawd":"11500","umdNm":"염창동","jibun":"289","apt":"신동아","area":84.9,"floor":4,"built":1995,"date":"2026-11-14","deposit":55000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":53000,"preRent":0}
@@ -708,6 +714,7 @@
 {"lawd":"11500","umdNm":"화곡동","jibun":"1170","apt":"우장산역해링턴타워","area":23.68,"floor":9,"built":2021,"date":"2026-11-16","deposit":4112,"rent":14,"term":"26.11~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"1151","apt":"우장산한화꿈에그린","area":120.11,"floor":12,"built":2004,"date":"2026-11-16","deposit":72000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":70000,"preRent":0}
 {"lawd":"11500","umdNm":"내발산동","jibun":"657","apt":"우장산힐스테이트","area":84.98,"floor":6,"built":2005,"date":"2026-11-16","deposit":73000,"rent":15,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":73000,"preRent":0}
+{"lawd":"11500","umdNm":"등촌동","jibun":"695","apt":"주공5","area":37.67,"floor":5,"built":1995,"date":"2026-11-16","deposit":3000,"rent":85,"term":"26.11~27.12","type":"갱신","rrr":"사용","preDeposit":3000,"preRent":85}
 {"lawd":"11500","umdNm":"화곡동","jibun":"926-5","apt":"한양아이클래스","area":13.79,"floor":4,"built":2013,"date":"2026-11-16","deposit":500,"rent":50,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"1091","apt":"화곡푸르지오","area":84.91,"floor":14,"built":2002,"date":"2026-11-16","deposit":40000,"rent":120,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"899-27","apt":"GMValley","area":23.8,"floor":7,"built":2018,"date":"2026-11-16","deposit":16100,"rent":38,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -765,6 +772,7 @@
 {"lawd":"11500","umdNm":"화곡동","jibun":"361-1","apt":"대림e편한세상","area":110.26,"floor":2,"built":1992,"date":"2026-11-19","deposit":49350,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":47000,"preRent":0}
 {"lawd":"11500","umdNm":"등촌동","jibun":"707","apt":"등촌7,8단지주공아파트","area":41.85,"floor":15,"built":1994,"date":"2026-11-19","deposit":29000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":23000,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"579","apt":"마곡 한진해모로","area":84.97,"floor":3,"built":2004,"date":"2026-11-19","deposit":52000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":50000,"preRent":0}
+{"lawd":"11500","umdNm":"내발산동","jibun":"753","apt":"마곡수명산파크4단지","area":59.84,"floor":6,"built":2008,"date":"2026-11-19","deposit":5000,"rent":200,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"내발산동","jibun":"756","apt":"마곡수명산파크7단지","area":49.97,"floor":2,"built":2008,"date":"2026-11-19","deposit":7225,"rent":5,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":3536,"preRent":25}
 {"lawd":"11500","umdNm":"마곡동","jibun":"746-1","apt":"마곡엠밸리12단지","area":59.79,"floor":5,"built":2016,"date":"2026-11-19","deposit":33181,"rent":0,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":31601,"preRent":0}
 {"lawd":"11500","umdNm":"마곡동","jibun":"746-1","apt":"마곡엠밸리12단지","area":59.79,"floor":7,"built":2016,"date":"2026-11-19","deposit":33181,"rent":0,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":31601,"preRent":0}
@@ -799,6 +807,7 @@
 {"lawd":"11500","umdNm":"화곡동","jibun":"899-29","apt":"엠타워","area":14.12,"floor":10,"built":2011,"date":"2026-11-20","deposit":1000,"rent":50,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"1173","apt":"우장산숲아이파크","area":84.99,"floor":10,"built":2022,"date":"2026-11-20","deposit":30000,"rent":220,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"1159","apt":"우장산아이파크,이편한세상","area":84.97,"floor":2,"built":2008,"date":"2026-11-20","deposit":63630,"rent":0,"term":"26.11~27.01","type":"갱신","rrr":null,"preDeposit":63630,"preRent":0}
+{"lawd":"11500","umdNm":"화곡동","jibun":"1159","apt":"우장산아이파크,이편한세상","area":84.97,"floor":8,"built":2008,"date":"2026-11-20","deposit":88000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":78000,"preRent":0}
 {"lawd":"11500","umdNm":"내발산동","jibun":"657","apt":"우장산힐스테이트","area":84.98,"floor":14,"built":2005,"date":"2026-11-20","deposit":30000,"rent":142,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":30000,"preRent":130}
 {"lawd":"11500","umdNm":"방화동","jibun":"841","apt":"장미","area":59.04,"floor":2,"built":1994,"date":"2026-11-20","deposit":10000,"rent":76,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":10000,"preRent":70}
 {"lawd":"11500","umdNm":"등촌동","jibun":"688","apt":"주공3","area":58.14,"floor":15,"built":1995,"date":"2026-11-20","deposit":49000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -827,6 +836,7 @@
 {"lawd":"11500","umdNm":"등촌동","jibun":"701","apt":"진로,미주아파트","area":84.96,"floor":9,"built":1994,"date":"2026-11-21","deposit":52500,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":50000,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"926-10","apt":"행복타운(926-10)","area":12.24,"floor":6,"built":2012,"date":"2026-11-21","deposit":1000,"rent":26,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"1091","apt":"화곡푸르지오","area":156.88,"floor":9,"built":2002,"date":"2026-11-21","deposit":31600,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":28600,"preRent":0}
+{"lawd":"11500","umdNm":"가양동","jibun":"1475","apt":"강변","area":39.6,"floor":8,"built":1992,"date":"2026-11-22","deposit":35000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"등촌동","jibun":"691-1","apt":"동성","area":101.88,"floor":11,"built":1995,"date":"2026-11-22","deposit":60000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":55000,"preRent":0}
 {"lawd":"11500","umdNm":"염창동","jibun":"258-1","apt":"동아3","area":59.83,"floor":1,"built":1999,"date":"2026-11-22","deposit":53000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":42000,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"852","apt":"마곡중앙하이츠아파트","area":51.03,"floor":4,"built":1994,"date":"2026-11-22","deposit":5000,"rent":126,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":5000,"preRent":120}
@@ -916,6 +926,7 @@
 {"lawd":"11500","umdNm":"등촌동","jibun":"695","apt":"주공5","area":58.14,"floor":14,"built":1995,"date":"2026-11-25","deposit":41970,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":31970,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"547-11","apt":"한오","area":47.06,"floor":4,"built":1988,"date":"2026-11-25","deposit":2000,"rent":70,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"899-8","apt":"한울아파트","area":29.1,"floor":6,"built":2018,"date":"2026-11-25","deposit":14500,"rent":35,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11500","umdNm":"화곡동","jibun":"29-57","apt":"M노블레스","area":29.88,"floor":4,"built":2021,"date":"2026-11-25","deposit":20664,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"공항동","jibun":"50-5","apt":"(50-5)","area":50.19,"floor":10,"built":2026,"date":"2026-11-26","deposit":16880,"rent":93,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"염창동","jibun":"240-1","apt":"강변월드메르디앙","area":84.88,"floor":14,"built":2010,"date":"2026-11-26","deposit":11000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":6500,"preRent":0}
 {"lawd":"11500","umdNm":"가양동","jibun":"1500","apt":"강서한강자이","area":59.94,"floor":2,"built":2013,"date":"2026-11-26","deposit":67200,"rent":0,"term":"26.12~27.12","type":"갱신","rrr":null,"preDeposit":64000,"preRent":0}
@@ -943,6 +954,7 @@
 {"lawd":"11500","umdNm":"방화동","jibun":"814","apt":"방화5","area":39.6,"floor":13,"built":1994,"date":"2026-11-26","deposit":21995,"rent":0,"term":"26.11~27.11","type":"갱신","rrr":null,"preDeposit":21995,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"814","apt":"방화5","area":39.6,"floor":13,"built":1994,"date":"2026-11-26","deposit":27000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"909","apt":"방화스카이포레","area":29.09,"floor":6,"built":2025,"date":"2026-11-26","deposit":11386,"rent":19,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":7632,"preRent":29}
+{"lawd":"11500","umdNm":"내발산동","jibun":"767","apt":"센터스퀘어발산","area":36.99,"floor":16,"built":2025,"date":"2026-11-26","deposit":3000,"rent":122,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"마곡동","jibun":"422","apt":"신안","area":59.98,"floor":6,"built":1993,"date":"2026-11-26","deposit":50000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"염창동","jibun":"275","apt":"아르체움등촌","area":40.51,"floor":3,"built":2025,"date":"2026-11-26","deposit":15100,"rent":79,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"등촌동","jibun":"688","apt":"주공3","area":58.14,"floor":11,"built":1995,"date":"2026-11-26","deposit":47000,"rent":30,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -993,6 +1005,7 @@
 {"lawd":"11500","umdNm":"마곡동","jibun":"748","apt":"마곡13단지힐스테이트마스터","area":59.98,"floor":15,"built":2017,"date":"2026-11-28","deposit":30000,"rent":157,"term":"26.12~27.12","type":"갱신","rrr":null,"preDeposit":30000,"preRent":144}
 {"lawd":"11500","umdNm":"마곡동","jibun":"744","apt":"마곡엠밸리9단지","area":84.65,"floor":7,"built":2021,"date":"2026-11-28","deposit":66000,"rent":0,"term":"26.11~29.04","type":"갱신","rrr":"사용","preDeposit":66000,"preRent":0}
 {"lawd":"11500","umdNm":"마곡동","jibun":"744","apt":"마곡엠밸리9단지","area":84.97,"floor":7,"built":2021,"date":"2026-11-28","deposit":80325,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":76500,"preRent":0}
+{"lawd":"11500","umdNm":"마곡동","jibun":"1589","apt":"마곡힐스테이트","area":59.99,"floor":3,"built":2017,"date":"2026-11-28","deposit":75000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"방화동","jibun":"839","apt":"방화그린","area":33.6,"floor":13,"built":1993,"date":"2026-11-28","deposit":21000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":18900,"preRent":0}
 {"lawd":"11500","umdNm":"등촌동","jibun":"564-7","apt":"삼형.그레이스빌","area":55.18,"floor":1,"built":2001,"date":"2026-11-28","deposit":43000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"마곡동","jibun":"422","apt":"신안","area":59.98,"floor":10,"built":1993,"date":"2026-11-28","deposit":30000,"rent":70,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -1005,6 +1018,7 @@
 {"lawd":"11500","umdNm":"염창동","jibun":"298","apt":"일신건영휴먼빌","area":84.93,"floor":15,"built":2004,"date":"2026-11-28","deposit":61000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"등촌동","jibun":"688","apt":"주공3","area":58.14,"floor":8,"built":1995,"date":"2026-11-28","deposit":40000,"rent":18,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":40000,"preRent":0}
 {"lawd":"11500","umdNm":"등촌동","jibun":"695","apt":"주공5","area":58.14,"floor":7,"built":1995,"date":"2026-11-28","deposit":47000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":35000,"preRent":0}
+{"lawd":"11500","umdNm":"방화동","jibun":"877","apt":"청성(877-0)","area":67.88,"floor":3,"built":2004,"date":"2026-11-28","deposit":45000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11500","umdNm":"화곡동","jibun":"1139","apt":"초록","area":49.77,"floor":9,"built":1998,"date":"2026-11-28","deposit":33000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":28000,"preRent":0}
 {"lawd":"11500","umdNm":"염창동","jibun":"293","apt":"한강동아","area":84.96,"floor":6,"built":1998,"date":"2026-11-28","deposit":54000,"rent":10,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":54000,"preRent":0}
 {"lawd":"11500","umdNm":"염창동","jibun":"288","apt":"현대1","area":84.34,"floor":12,"built":1994,"date":"2026-11-28","deposit":46200,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":41000,"preRent":0}
