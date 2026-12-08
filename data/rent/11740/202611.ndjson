@@ -210,6 +210,7 @@
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":59.99,"floor":29,"built":2024,"date":"2026-11-07","deposit":87100,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":83000,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.98,"floor":26,"built":2024,"date":"2026-11-07","deposit":70000,"rent":0,"term":"27.01~28.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":7,"built":2024,"date":"2026-11-07","deposit":92400,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":88000,"preRent":0}
+{"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":7,"built":2024,"date":"2026-11-07","deposit":99750,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":95000,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":15,"built":2024,"date":"2026-11-07","deposit":100000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":80000,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":16,"built":2024,"date":"2026-11-07","deposit":155000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":18,"built":2024,"date":"2026-11-07","deposit":40000,"rent":450,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -337,6 +338,7 @@
 {"lawd":"11740","umdNm":"상일동","jibun":"36-3","apt":"강동리엔파크11단지","area":17.73,"floor":3,"built":2021,"date":"2026-11-11","deposit":5112,"rent":20,"term":"26.12~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"상일동","jibun":"36-3","apt":"강동리엔파크11단지","area":17.97,"floor":2,"built":2021,"date":"2026-11-11","deposit":5112,"rent":20,"term":"26.12~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"상일동","jibun":"36-3","apt":"강동리엔파크11단지","area":17.97,"floor":5,"built":2021,"date":"2026-11-11","deposit":5112,"rent":20,"term":"26.12~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11740","umdNm":"상일동","jibun":"36-3","apt":"강동리엔파크11단지","area":36.79,"floor":10,"built":2021,"date":"2026-11-11","deposit":5396,"rent":54,"term":"26.12~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"상일동","jibun":"36-3","apt":"강동리엔파크11단지","area":36.79,"floor":10,"built":2021,"date":"2026-11-11","deposit":10792,"rent":43,"term":"26.12~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"상일동","jibun":"28","apt":"강동리엔파크14단지","area":17.81,"floor":6,"built":2021,"date":"2026-11-11","deposit":5040,"rent":20,"term":"26.12~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"길동","jibun":"414-4","apt":"강동와이시티","area":13.99,"floor":7,"built":2014,"date":"2026-11-11","deposit":1000,"rent":50,"term":"26.12~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -459,6 +461,7 @@
 {"lawd":"11740","umdNm":"상일동","jibun":"36-3","apt":"강동리엔파크11단지","area":17.98,"floor":17,"built":2021,"date":"2026-11-14","deposit":5112,"rent":20,"term":"26.12~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"강일동","jibun":"695","apt":"강일리버파크10단지","area":84.53,"floor":6,"built":2009,"date":"2026-11-14","deposit":54600,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":52000,"preRent":0}
 {"lawd":"11740","umdNm":"강일동","jibun":"670","apt":"강일리버파크5단지","area":84.53,"floor":12,"built":2009,"date":"2026-11-14","deposit":63000,"rent":30,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":50000,"preRent":30}
+{"lawd":"11740","umdNm":"강일동","jibun":"684","apt":"강일리버파크6단지","area":84.53,"floor":8,"built":2009,"date":"2026-11-14","deposit":70000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"고덕동","jibun":"499","apt":"고덕 아이파크","area":59,"floor":10,"built":2011,"date":"2026-11-14","deposit":67000,"rent":60,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"고덕동","jibun":"499","apt":"고덕 아이파크","area":59.99,"floor":10,"built":2011,"date":"2026-11-14","deposit":67000,"rent":60,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"고덕동","jibun":"499","apt":"고덕 아이파크","area":84.98,"floor":8,"built":2011,"date":"2026-11-14","deposit":78500,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":75000,"preRent":0}
@@ -486,6 +489,7 @@
 {"lawd":"11740","umdNm":"둔촌동","jibun":"30-4","apt":"더샵둔촌포레","area":95.24,"floor":6,"built":1984,"date":"2026-11-14","deposit":73500,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":70000,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"630","apt":"둔촌푸르지오","area":84,"floor":20,"built":2010,"date":"2026-11-14","deposit":40000,"rent":160,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"630","apt":"둔촌푸르지오","area":84.9,"floor":15,"built":2010,"date":"2026-11-14","deposit":95000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11740","umdNm":"둔촌동","jibun":"545","apt":"둔촌하이츠","area":59.79,"floor":16,"built":1998,"date":"2026-11-14","deposit":40000,"rent":90,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"명일동","jibun":"359","apt":"래미안솔베뉴","area":59.11,"floor":5,"built":2019,"date":"2026-11-14","deposit":86000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"고덕동","jibun":"688","apt":"래미안힐스테이트고덕","area":59.96,"floor":4,"built":2016,"date":"2026-11-14","deposit":60000,"rent":130,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"고덕동","jibun":"688","apt":"래미안힐스테이트고덕","area":59.96,"floor":29,"built":2016,"date":"2026-11-14","deposit":71400,"rent":0,"term":"27.03~29.03","type":"갱신","rrr":"사용","preDeposit":68000,"preRent":0}
@@ -511,6 +515,7 @@
 {"lawd":"11740","umdNm":"성내동","jibun":"413-6","apt":"신이모닝빌","area":73.87,"floor":8,"built":2004,"date":"2026-11-14","deposit":40000,"rent":9,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":40000,"preRent":0}
 {"lawd":"11740","umdNm":"암사동","jibun":"419","apt":"암사동한솔","area":84.73,"floor":6,"built":2002,"date":"2026-11-14","deposit":30000,"rent":130,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"성내동","jibun":"194","apt":"에스케이허브진","area":33.71,"floor":5,"built":2004,"date":"2026-11-14","deposit":4500,"rent":80,"term":"26.12~27.12","type":"갱신","rrr":null,"preDeposit":4500,"preRent":67}
+{"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":29.97,"floor":23,"built":2024,"date":"2026-11-14","deposit":25000,"rent":140,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":39.95,"floor":12,"built":2024,"date":"2026-11-14","deposit":10000,"rent":210,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":10000,"preRent":200}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":39.95,"floor":17,"built":2024,"date":"2026-11-14","deposit":51000,"rent":0,"term":"26.12~27.10","type":"갱신","rrr":"사용","preDeposit":50000,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":39.95,"floor":19,"built":2024,"date":"2026-11-14","deposit":63000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":60000,"preRent":0}
@@ -743,6 +748,7 @@
 {"lawd":"11740","umdNm":"고덕동","jibun":"688","apt":"래미안힐스테이트고덕","area":84.9,"floor":6,"built":2016,"date":"2026-11-21","deposit":40000,"rent":280,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"고덕동","jibun":"688","apt":"래미안힐스테이트고덕","area":84.94,"floor":13,"built":2016,"date":"2026-11-21","deposit":80000,"rent":20,"term":"27.01~28.04","type":"갱신","rrr":"사용","preDeposit":85000,"preRent":0}
 {"lawd":"11740","umdNm":"암사동","jibun":"414-2","apt":"롯데캐슬퍼스트","area":84.98,"floor":7,"built":2008,"date":"2026-11-21","deposit":50000,"rent":160,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11740","umdNm":"암사동","jibun":"414-2","apt":"롯데캐슬퍼스트","area":84.98,"floor":10,"built":2008,"date":"2026-11-21","deposit":85000,"rent":30,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"암사동","jibun":"414-2","apt":"롯데캐슬퍼스트","area":84.98,"floor":27,"built":2008,"date":"2026-11-21","deposit":60000,"rent":120,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"고덕동","jibun":"312","apt":"배재현대","area":59.94,"floor":5,"built":1995,"date":"2026-11-21","deposit":45000,"rent":9,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":45000,"preRent":0}
 {"lawd":"11740","umdNm":"명일동","jibun":"38","apt":"삼익그린11차","area":66.87,"floor":5,"built":1986,"date":"2026-11-21","deposit":50000,"rent":60,"term":"27.01~28.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -750,6 +756,7 @@
 {"lawd":"11740","umdNm":"암사동","jibun":"509","apt":"선사현대아파트","area":59.64,"floor":12,"built":2000,"date":"2026-11-21","deposit":52500,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":50000,"preRent":0}
 {"lawd":"11740","umdNm":"암사동","jibun":"509","apt":"선사현대아파트","area":82.94,"floor":2,"built":2000,"date":"2026-11-21","deposit":60000,"rent":60,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"암사동","jibun":"509","apt":"선사현대아파트","area":83.18,"floor":24,"built":2000,"date":"2026-11-21","deposit":84000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11740","umdNm":"암사동","jibun":"509","apt":"선사현대아파트","area":83.67,"floor":18,"built":2000,"date":"2026-11-21","deposit":73000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"성내동","jibun":"137","apt":"성내2차e-편한세상","area":84.79,"floor":1,"built":2004,"date":"2026-11-21","deposit":52500,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":50000,"preRent":0}
 {"lawd":"11740","umdNm":"명일동","jibun":"44","apt":"신동아","area":81.07,"floor":5,"built":1986,"date":"2026-11-21","deposit":55000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":39.95,"floor":7,"built":2024,"date":"2026-11-21","deposit":42000,"rent":0,"term":"26.12~27.10","type":"갱신","rrr":"사용","preDeposit":40000,"preRent":0}
@@ -838,6 +845,7 @@
 {"lawd":"11740","umdNm":"천호동","jibun":"237","apt":"한신아파트","area":37.1,"floor":12,"built":1991,"date":"2026-11-24","deposit":28000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"암사동","jibun":"400","apt":"현대홈타운","area":59.97,"floor":7,"built":2004,"date":"2026-11-24","deposit":10000,"rent":240,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"암사동","jibun":"675","apt":"힐스테이트 강동 리버뷰","area":85,"floor":7,"built":2019,"date":"2026-11-24","deposit":50000,"rent":190,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11740","umdNm":"강일동","jibun":"72","apt":"힐스테이트리슈빌강일","area":84.92,"floor":5,"built":2023,"date":"2026-11-24","deposit":73000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"길동","jibun":"483","apt":"강동헤리티지자이","area":74.97,"floor":24,"built":2024,"date":"2026-11-25","deposit":20000,"rent":240,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"강일동","jibun":"668","apt":"강일리버파크2단지","area":114.81,"floor":10,"built":2009,"date":"2026-11-25","deposit":42336,"rent":0,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":40320,"preRent":0}
 {"lawd":"11740","umdNm":"강일동","jibun":"699","apt":"강일리버파크9단지","area":114.81,"floor":11,"built":2009,"date":"2026-11-25","deposit":27988,"rent":0,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":26656,"preRent":0}
@@ -900,6 +908,7 @@
 {"lawd":"11740","umdNm":"상일동","jibun":"521","apt":"고덕자이","area":84.97,"floor":14,"built":2021,"date":"2026-11-27","deposit":78750,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":75000,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"630","apt":"둔촌푸르지오","area":84.9,"floor":16,"built":2010,"date":"2026-11-27","deposit":46000,"rent":40,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"545","apt":"둔촌하이츠","area":59.79,"floor":2,"built":1998,"date":"2026-11-27","deposit":42000,"rent":20,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11740","umdNm":"길동","jibun":"416-13","apt":"드림하이츠","area":30.19,"floor":11,"built":2015,"date":"2026-11-27","deposit":10000,"rent":37,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":10000,"preRent":33}
 {"lawd":"11740","umdNm":"천호동","jibun":"571","apt":"래미안강동팰리스","area":84.97,"floor":3,"built":2017,"date":"2026-11-27","deposit":10000,"rent":296,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":10000,"preRent":280}
 {"lawd":"11740","umdNm":"명일동","jibun":"359","apt":"래미안솔베뉴","area":59.11,"floor":3,"built":2019,"date":"2026-11-27","deposit":40000,"rent":150,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"암사동","jibun":"414-2","apt":"롯데캐슬퍼스트","area":59.99,"floor":25,"built":2008,"date":"2026-11-27","deposit":20000,"rent":160,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":20000,"preRent":120}
@@ -929,6 +938,7 @@
 {"lawd":"11740","umdNm":"상일동","jibun":"519","apt":"고덕아르테온","area":114.86,"floor":7,"built":2020,"date":"2026-11-28","deposit":115500,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":110000,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"61-9","apt":"노바","area":77.34,"floor":1,"built":2002,"date":"2026-11-28","deposit":34850,"rent":20,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":33000,"preRent":20}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"30-4","apt":"더샵둔촌포레","area":112.76,"floor":11,"built":1984,"date":"2026-11-28","deposit":105000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":100000,"preRent":0}
+{"lawd":"11740","umdNm":"둔촌동","jibun":"545","apt":"둔촌하이츠","area":59.79,"floor":1,"built":1998,"date":"2026-11-28","deposit":56000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"천호동","jibun":"571","apt":"래미안강동팰리스","area":84.97,"floor":10,"built":2017,"date":"2026-11-28","deposit":100000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"천호동","jibun":"571","apt":"래미안강동팰리스","area":84.97,"floor":31,"built":2017,"date":"2026-11-28","deposit":105000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"천호동","jibun":"571","apt":"래미안강동팰리스","area":84.97,"floor":36,"built":2017,"date":"2026-11-28","deposit":105000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -962,6 +972,7 @@
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.98,"floor":18,"built":2024,"date":"2026-11-28","deposit":99750,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":95000,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":2,"built":2024,"date":"2026-11-28","deposit":86100,"rent":0,"term":"26.12~28.09","type":"갱신","rrr":"사용","preDeposit":82000,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":8,"built":2024,"date":"2026-11-28","deposit":37000,"rent":140,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":30000,"preRent":150}
+{"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":12,"built":2024,"date":"2026-11-28","deposit":67000,"rent":60,"term":"27.01~27.09","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":14,"built":2024,"date":"2026-11-28","deposit":54900,"rent":200,"term":"27.01~29.02","type":"갱신","rrr":null,"preDeposit":50000,"preRent":200}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":14,"built":2024,"date":"2026-11-28","deposit":96600,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":92000,"preRent":0}
 {"lawd":"11740","umdNm":"둔촌동","jibun":"633","apt":"올림픽파크포레온","area":84.99,"floor":14,"built":2024,"date":"2026-11-28","deposit":110250,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":105000,"preRent":0}
