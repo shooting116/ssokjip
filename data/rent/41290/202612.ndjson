@@ -18,4 +18,7 @@
 {"lawd":"41290","umdNm":"부림동","jibun":"96","apt":"센트럴파크푸르지오써밋","area":101.93,"floor":8,"built":2020,"date":"2026-12-05","deposit":95000,"rent":160,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":85000,"preRent":160}
 {"lawd":"41290","umdNm":"중앙동","jibun":"101","apt":"과천푸르지오써밋","area":59.96,"floor":3,"built":2020,"date":"2026-12-06","deposit":100000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":63000,"preRent":40}
 {"lawd":"41290","umdNm":"갈현동","jibun":"856","apt":"과천린파밀리에","area":46.45,"floor":13,"built":2024,"date":"2026-12-07","deposit":23082,"rent":33,"term":"27.02~29.01","type":"갱신","rrr":null,"preDeposit":17640,"preRent":57}
+{"lawd":"41290","umdNm":"갈현동","jibun":"827","apt":"과천푸르지오라비엔오","area":99.89,"floor":11,"built":2021,"date":"2026-12-07","deposit":94500,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":90000,"preRent":0}
+{"lawd":"41290","umdNm":"원문동","jibun":"4","apt":"래미안슈르","area":59.97,"floor":6,"built":2008,"date":"2026-12-08","deposit":95000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":75000,"preRent":0}
 {"lawd":"41290","umdNm":"중앙동","jibun":"71","apt":"래미안에코팰리스","area":59.99,"floor":6,"built":2007,"date":"2026-12-08","deposit":63000,"rent":115,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":60000,"preRent":95}
+{"lawd":"41290","umdNm":"부림동","jibun":"96","apt":"센트럴파크푸르지오써밋","area":59.87,"floor":6,"built":2020,"date":"2026-12-08","deposit":45000,"rent":188,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":45000,"preRent":170}

@@ -61,6 +61,7 @@
 {"lawd":"26530","umdNm":"덕포동","jibun":"789","apt":"남영","area":37.62,"floor":15,"built":1993,"date":"2026-11-10","deposit":500,"rent":30,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26530","umdNm":"덕포동","jibun":"386-3","apt":"덕포동벽산블루밍","area":84.95,"floor":24,"built":2006,"date":"2026-11-10","deposit":10000,"rent":30,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26530","umdNm":"주례동","jibun":"595","apt":"럭키주례1","area":58.68,"floor":15,"built":1987,"date":"2026-11-10","deposit":1500,"rent":50,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"26530","umdNm":"모라동","jibun":"552","apt":"백양그린","area":41.3,"floor":15,"built":1992,"date":"2026-11-10","deposit":1000,"rent":30,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26530","umdNm":"주례동","jibun":"10-4","apt":"엘지신주례2","area":59.97,"floor":17,"built":1996,"date":"2026-11-10","deposit":14000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26530","umdNm":"주례동","jibun":"94","apt":"창신","area":84.66,"floor":6,"built":1990,"date":"2026-11-10","deposit":8000,"rent":10,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26530","umdNm":"괘법동","jibun":"543-3","apt":"포에스타워","area":21.05,"floor":8,"built":2013,"date":"2026-11-10","deposit":500,"rent":49,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -94,6 +95,7 @@
 {"lawd":"26530","umdNm":"괘법동","jibun":"564-8","apt":"사상역포르투나더테라스","area":18.59,"floor":5,"built":2021,"date":"2026-11-18","deposit":500,"rent":42,"term":"26.12~27.05","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26530","umdNm":"주례동","jibun":"519-6","apt":"주례맨션","area":47.91,"floor":5,"built":1983,"date":"2026-11-18","deposit":1000,"rent":40,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26530","umdNm":"주례동","jibun":"55-139","apt":"경동윈츠빌","area":30.57,"floor":8,"built":2004,"date":"2026-11-19","deposit":300,"rent":42,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"26530","umdNm":"괘법동","jibun":"984","apt":"센트럴스타힐스","area":84.81,"floor":27,"built":2022,"date":"2026-11-19","deposit":30000,"rent":55,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26530","umdNm":"괘법동","jibun":"984","apt":"센트럴스타힐스","area":84.81,"floor":27,"built":2022,"date":"2026-11-19","deposit":30000,"rent":55,"term":"27.01~28.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26530","umdNm":"주례동","jibun":"3-16","apt":"엘지신주례1","area":59.97,"floor":20,"built":1996,"date":"2026-11-19","deposit":14800,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":14600,"preRent":0}
 {"lawd":"26530","umdNm":"학장동","jibun":"574-23","apt":"정남파크맨션","area":44,"floor":1,"built":1985,"date":"2026-11-19","deposit":3000,"rent":20,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}

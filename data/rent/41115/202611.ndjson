@@ -166,6 +166,7 @@
 {"lawd":"41115","umdNm":"매교동","jibun":"300","apt":"매교역푸르지오SKVIEW","area":110.15,"floor":4,"built":2023,"date":"2026-11-18","deposit":15000,"rent":260,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"고등동","jibun":"116","apt":"엘리시아","area":28.82,"floor":8,"built":2020,"date":"2026-11-18","deposit":13400,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"우만동","jibun":"28","apt":"우만주공2단지","area":58.01,"floor":6,"built":1989,"date":"2026-11-18","deposit":20000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41115","umdNm":"매산로1가","jibun":"111-2","apt":"유엘비치나움","area":15.96,"floor":8,"built":2014,"date":"2026-11-18","deposit":315,"rent":39,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"교동","jibun":"185-7","apt":"풍림아이원","area":53.99,"floor":10,"built":2005,"date":"2026-11-18","deposit":23400,"rent":0,"term":"26.12~27.12","type":"갱신","rrr":"사용","preDeposit":22500,"preRent":0}
 {"lawd":"41115","umdNm":"교동","jibun":"185-7","apt":"풍림아이원","area":53.99,"floor":10,"built":2005,"date":"2026-11-18","deposit":23500,"rent":0,"term":"26.12~27.12","type":"갱신","rrr":"사용","preDeposit":22500,"preRent":0}
 {"lawd":"41115","umdNm":"화서동","jibun":"250-4","apt":"화서역블루밍푸른숲","area":84.11,"floor":15,"built":2009,"date":"2026-11-18","deposit":46000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -244,6 +245,7 @@
 {"lawd":"41115","umdNm":"고등동","jibun":"310","apt":"수원역푸르지오자이","area":74.98,"floor":12,"built":2021,"date":"2026-11-25","deposit":22000,"rent":100,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":20000,"preRent":100}
 {"lawd":"41115","umdNm":"매교동","jibun":"142-1","apt":"연향예스빌","area":59.33,"floor":8,"built":2004,"date":"2026-11-25","deposit":23000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"우만동","jibun":"600","apt":"월드메르디앙","area":76.9,"floor":26,"built":2004,"date":"2026-11-25","deposit":45000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41115","umdNm":"인계동","jibun":"1168","apt":"인계희성연인","area":85,"floor":14,"built":2012,"date":"2026-11-25","deposit":35000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"인계동","jibun":"1168","apt":"인계희성연인","area":85,"floor":14,"built":2012,"date":"2026-11-25","deposit":35000,"rent":0,"term":"27.01~28.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"인계동","jibun":"1132-18","apt":"테라스더아델라움","area":15.87,"floor":8,"built":2020,"date":"2026-11-25","deposit":8700,"rent":20,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"화서동","jibun":"650","apt":"화서주공4단지","area":59,"floor":18,"built":1997,"date":"2026-11-25","deposit":28350,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
@@ -264,6 +266,7 @@
 {"lawd":"41115","umdNm":"화서동","jibun":"250-4","apt":"화서역블루밍푸른숲","area":59.41,"floor":9,"built":2009,"date":"2026-11-27","deposit":3000,"rent":116,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":3000,"preRent":110}
 {"lawd":"41115","umdNm":"화서동","jibun":"650","apt":"화서주공4단지","area":59.98,"floor":15,"built":1997,"date":"2026-11-27","deposit":29500,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":52600,"preRent":70}
 {"lawd":"41115","umdNm":"매산로2가","jibun":"90","apt":"대한대우","area":84.97,"floor":3,"built":1999,"date":"2026-11-28","deposit":5000,"rent":150,"term":"27.01~29.07","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41115","umdNm":"매교동","jibun":"300","apt":"매교역푸르지오SKVIEW","area":74.94,"floor":9,"built":2023,"date":"2026-11-28","deposit":60000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"매교동","jibun":"300","apt":"매교역푸르지오SKVIEW","area":84.97,"floor":17,"built":2023,"date":"2026-11-28","deposit":60000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"고등동","jibun":"310","apt":"수원역푸르지오자이","area":84.99,"floor":14,"built":2021,"date":"2026-11-28","deposit":15000,"rent":200,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"우만동","jibun":"28","apt":"우만주공1단지","area":38.52,"floor":5,"built":1988,"date":"2026-11-28","deposit":15000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -276,6 +279,8 @@
 {"lawd":"41115","umdNm":"화서동","jibun":"703","apt":"꽃뫼양지마을대우","area":84.94,"floor":9,"built":2001,"date":"2026-11-30","deposit":46000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"매교동","jibun":"300","apt":"매교역푸르지오SKVIEW","area":74,"floor":11,"built":2023,"date":"2026-11-30","deposit":43000,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"매교동","jibun":"300","apt":"매교역푸르지오SKVIEW","area":74.69,"floor":11,"built":2023,"date":"2026-11-30","deposit":43000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":41000,"preRent":0}
+{"lawd":"41115","umdNm":"인계동","jibun":"1114-5","apt":"인계미루아파트","area":15.02,"floor":7,"built":2014,"date":"2026-11-30","deposit":1000,"rent":40,"term":"27.01~28.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41115","umdNm":"인계동","jibun":"939-5","apt":"코스모골드","area":13.62,"floor":5,"built":2014,"date":"2026-11-30","deposit":1000,"rent":32,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"인계동","jibun":"939-5","apt":"코스모골드","area":14.12,"floor":9,"built":2014,"date":"2026-11-30","deposit":300,"rent":38,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41115","umdNm":"인계동","jibun":"1132-18","apt":"테라스더아델라움","area":18.58,"floor":9,"built":2020,"date":"2026-11-30","deposit":8800,"rent":18,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":13000,"preRent":0}
 {"lawd":"41115","umdNm":"매교동","jibun":"292","apt":"힐스테이트푸르지오수원","area":84.91,"floor":1,"built":2023,"date":"2026-11-30","deposit":35700,"rent":0,"term":"27.01~28.01","type":"갱신","rrr":"사용","preDeposit":35700,"preRent":0}
