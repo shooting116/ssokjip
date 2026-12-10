@@ -335,6 +335,20 @@
    "by": "jibun"
   }
  ],
+ "11305-6581": [
+  {
+   "program": "서울시 정비사업",
+   "zone": "미아9-2",
+   "type": "단독주택재건축",
+   "stage": "사업시행",
+   "stageDate": "2023-08",
+   "planned": 1758,
+   "existing": 1793,
+   "source": "https://data.seoul.go.kr/dataList/OA-22856/S/1/datasetView.do",
+   "sourceDate": "2026-12",
+   "by": "jibun"
+  }
+ ],
  "11320-20": [
   {
    "program": "서울시 정비사업",
