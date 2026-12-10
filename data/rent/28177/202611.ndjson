@@ -27,7 +27,9 @@
 {"lawd":"28177","umdNm":"도화동","jibun":"987","apt":"도화역금강펜테리움센트럴파크","area":59.5,"floor":18,"built":2020,"date":"2026-11-04","deposit":29500,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":28500,"preRent":0}
 {"lawd":"28177","umdNm":"학익동","jibun":"745","apt":"미추홀트루엘파크","area":59.99,"floor":10,"built":2022,"date":"2026-11-04","deposit":29000,"rent":0,"term":"26.11~28.04","type":"갱신","rrr":null,"preDeposit":26250,"preRent":0}
 {"lawd":"28177","umdNm":"학익동","jibun":"595-28","apt":"시티오씨엘4단지","area":101.13,"floor":4,"built":2025,"date":"2026-11-04","deposit":8000,"rent":160,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"28177","umdNm":"용현동","jibun":"690","apt":"엘에이치미추홀3단지","area":29.78,"floor":14,"built":2018,"date":"2026-11-04","deposit":5884,"rent":9,"term":"26.11~28.10","type":"갱신","rrr":null,"preDeposit":4104,"preRent":18}
 {"lawd":"28177","umdNm":"주안동","jibun":"1614","apt":"월드스테이트(112~123)","area":84.99,"floor":11,"built":2008,"date":"2026-11-04","deposit":33000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"28177","umdNm":"주안동","jibun":"1614","apt":"월드스테이트(201~205)","area":84.98,"floor":18,"built":2008,"date":"2026-11-04","deposit":35000,"rent":0,"term":"26.10~28.10","type":"갱신","rrr":"사용","preDeposit":35000,"preRent":0}
 {"lawd":"28177","umdNm":"용현동","jibun":"664","apt":"인천 SK Sky VIEW","area":59.99,"floor":32,"built":2016,"date":"2026-11-04","deposit":37000,"rent":0,"term":"27.02~29.04","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28177","umdNm":"용현동","jibun":"664","apt":"인천 SK Sky VIEW","area":84.99,"floor":7,"built":2016,"date":"2026-11-04","deposit":5000,"rent":170,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28177","umdNm":"학익동","jibun":"757","apt":"학익SKVIEW","area":59.95,"floor":2,"built":2025,"date":"2026-11-04","deposit":24000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":23000,"preRent":0}
@@ -57,6 +59,7 @@
 {"lawd":"28177","umdNm":"도화동","jibun":"1009","apt":"e편한세상도화6-1단지","area":59.79,"floor":16,"built":2018,"date":"2026-11-06","deposit":5280,"rent":46,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28177","umdNm":"도화동","jibun":"1009","apt":"e편한세상도화6-1단지","area":72.14,"floor":27,"built":2018,"date":"2026-11-06","deposit":11616,"rent":38,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28177","umdNm":"주안동","jibun":"1688","apt":"e편한세상주안에듀서밋","area":63.88,"floor":14,"built":2024,"date":"2026-11-06","deposit":27000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"28177","umdNm":"주안동","jibun":"1489-13","apt":"남부아주","area":66,"floor":1,"built":1984,"date":"2026-11-07","deposit":1500,"rent":50,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28177","umdNm":"주안동","jibun":"1691","apt":"더샵아르테","area":84.9,"floor":21,"built":2024,"date":"2026-11-07","deposit":43000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28177","umdNm":"도화동","jibun":"1011","apt":"더샵인천스카이타워1단지","area":84.98,"floor":9,"built":2020,"date":"2026-11-07","deposit":37000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28177","umdNm":"도화동","jibun":"987","apt":"도화역금강펜테리움센트럴파크","area":59.5,"floor":21,"built":2020,"date":"2026-11-07","deposit":27000,"rent":0,"term":"26.12~27.12","type":"갱신","rrr":null,"preDeposit":27000,"preRent":0}

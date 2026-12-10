@@ -33,6 +33,7 @@
 {"lawd":"31200","umdNm":"화봉동","jibun":"1440","apt":"화봉2주공","area":46.9,"floor":5,"built":2009,"date":"2026-11-05","deposit":2776,"rent":21,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":2695,"preRent":20}
 {"lawd":"31200","umdNm":"산하동","jibun":"968-2","apt":"힐스테이트강동","area":84.96,"floor":7,"built":2017,"date":"2026-11-05","deposit":25000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"31200","umdNm":"매곡동","jibun":"966","apt":"매곡에듀파크에일린의뜰","area":85,"floor":6,"built":2021,"date":"2026-11-06","deposit":35000,"rent":0,"term":"26.11~28.06","type":"갱신","rrr":null,"preDeposit":27000,"preRent":0}
+{"lawd":"31200","umdNm":"매곡동","jibun":"857","apt":"매곡휴먼시아","area":39.45,"floor":7,"built":2010,"date":"2026-11-06","deposit":2452,"rent":12,"term":"25.09~27.08","type":"갱신","rrr":null,"preDeposit":1852,"preRent":15}
 {"lawd":"31200","umdNm":"신천동","jibun":"799","apt":"신천효성해링턴플레이스","area":59.57,"floor":24,"built":2018,"date":"2026-11-06","deposit":5000,"rent":60,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"31200","umdNm":"천곡동","jibun":"940-1","apt":"우방","area":49.5,"floor":8,"built":1998,"date":"2026-11-06","deposit":500,"rent":45,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"31200","umdNm":"송정동","jibun":"1237-2","apt":"울산송정반도유보라아이비파크","area":84.94,"floor":7,"built":2019,"date":"2026-11-06","deposit":3000,"rent":140,"term":"27.02~28.02","type":"갱신","rrr":"사용","preDeposit":3000,"preRent":130}

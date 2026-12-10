@@ -11,6 +11,7 @@
 {"lawd":"12270","umdNm":"지석동","jibun":"444","apt":"일진스위트포레","area":78.33,"floor":14,"built":2020,"date":"2026-11-02","deposit":2000,"rent":70,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12270","umdNm":"임암동","jibun":"855","apt":"효천1중흥에스-클래스에코파크","area":84.94,"floor":3,"built":2019,"date":"2026-11-02","deposit":32000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12270","umdNm":"임암동","jibun":"855","apt":"효천1중흥에스-클래스에코파크","area":84.94,"floor":3,"built":2019,"date":"2026-11-02","deposit":32000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12270","umdNm":"행암동","jibun":"713","apt":"효천엘에이치천년나무7단지","area":26.54,"floor":7,"built":2017,"date":"2026-11-02","deposit":3626,"rent":6,"term":"26.11~28.10","type":"갱신","rrr":null,"preDeposit":3597,"preRent":7}
 {"lawd":"12270","umdNm":"월산동","jibun":"1073","apt":"힐스테이트월산","area":84.93,"floor":1,"built":2024,"date":"2026-11-02","deposit":26334,"rent":0,"term":"26.11~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12270","umdNm":"월산동","jibun":"1073","apt":"힐스테이트월산","area":84.93,"floor":1,"built":2024,"date":"2026-11-02","deposit":26617,"rent":0,"term":"26.11~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12270","umdNm":"월산동","jibun":"1073","apt":"힐스테이트월산","area":84.96,"floor":3,"built":2024,"date":"2026-11-02","deposit":27750,"rent":0,"term":"26.11~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -123,6 +124,7 @@
 {"lawd":"12270","umdNm":"봉선동","jibun":"470","apt":"삼익1","area":84,"floor":15,"built":1990,"date":"2026-11-16","deposit":6000,"rent":49,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12270","umdNm":"봉선동","jibun":"470","apt":"삼익1","area":84.96,"floor":2,"built":1990,"date":"2026-11-16","deposit":18000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":18000,"preRent":0}
 {"lawd":"12270","umdNm":"봉선동","jibun":"470","apt":"삼익1","area":131.04,"floor":7,"built":1990,"date":"2026-11-16","deposit":5000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12270","umdNm":"진월동","jibun":"489-2","apt":"서라","area":40,"floor":6,"built":1998,"date":"2026-11-16","deposit":500,"rent":38,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12270","umdNm":"노대동","jibun":"734","apt":"송화마을휴먼시아(진월4블럭주공)","area":59.88,"floor":6,"built":2007,"date":"2026-11-16","deposit":6989,"rent":12,"term":"26.12~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12270","umdNm":"행암동","jibun":"713","apt":"효천엘에이치천년나무7단지","area":36.81,"floor":13,"built":2017,"date":"2026-11-16","deposit":5229,"rent":8,"term":"26.12~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12270","umdNm":"봉선동","jibun":"1168","apt":"e편한세상봉선셀레스티지","area":85,"floor":12,"built":2024,"date":"2026-11-16","deposit":42000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -222,5 +224,6 @@
 {"lawd":"12270","umdNm":"진월동","jibun":"499-68","apt":"진월동풍림아파트","area":59.92,"floor":9,"built":2000,"date":"2026-11-30","deposit":11500,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12270","umdNm":"봉선동","jibun":"1076","apt":"포스코더샵","area":59.89,"floor":8,"built":2004,"date":"2026-11-30","deposit":26800,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":26000,"preRent":0}
 {"lawd":"12270","umdNm":"봉선동","jibun":"599-7","apt":"한국아델리움57더힐","area":171.02,"floor":3,"built":2026,"date":"2026-11-30","deposit":89000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12270","umdNm":"진월동","jibun":"481-4","apt":"현대","area":84.87,"floor":6,"built":1990,"date":"2026-11-30","deposit":2300,"rent":80,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12270","umdNm":"양림동","jibun":"506","apt":"휴먼시아2","area":59.76,"floor":8,"built":2008,"date":"2026-11-30","deposit":4998,"rent":27,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":4760,"preRent":26}
 {"lawd":"12270","umdNm":"봉선동","jibun":"1168","apt":"e편한세상봉선셀레스티지","area":84.99,"floor":16,"built":2024,"date":"2026-11-30","deposit":31500,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":30000,"preRent":0}

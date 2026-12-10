@@ -19,6 +19,7 @@
 {"lawd":"27260","umdNm":"사월동","jibun":"464","apt":"사월보성","area":59.97,"floor":19,"built":1996,"date":"2026-11-02","deposit":13125,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"중동","jibun":"645","apt":"수성데시앙리버뷰","area":84.98,"floor":9,"built":2022,"date":"2026-11-02","deposit":29000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":28000,"preRent":0}
 {"lawd":"27260","umdNm":"범어동","jibun":"2291","apt":"수성범어W","area":84.99,"floor":14,"built":2023,"date":"2026-11-02","deposit":70000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27260","umdNm":"사월동","jibun":"642","apt":"시지동화아이위시","area":84.89,"floor":13,"built":2013,"date":"2026-11-02","deposit":28000,"rent":0,"term":"26.10~28.10","type":"갱신","rrr":null,"preDeposit":22000,"preRent":0}
 {"lawd":"27260","umdNm":"신매동","jibun":"570","apt":"시지삼주한라협화","area":59.88,"floor":12,"built":1994,"date":"2026-11-02","deposit":1000,"rent":60,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"범물동","jibun":"1281","apt":"청구타운","area":59.91,"floor":5,"built":1992,"date":"2026-11-02","deposit":2000,"rent":65,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"황금동","jibun":"365","apt":"캐슬골드파크5단지","area":59.98,"floor":3,"built":2006,"date":"2026-11-02","deposit":24000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -30,6 +31,7 @@
 {"lawd":"27260","umdNm":"만촌동","jibun":"816","apt":"만촌우방타운1단지","area":59.73,"floor":9,"built":1997,"date":"2026-11-03","deposit":2000,"rent":65,"term":"26.12~28.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"범어동","jibun":"792-43","apt":"범어역아이위시","area":47.52,"floor":16,"built":2013,"date":"2026-11-03","deposit":18000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"범어동","jibun":"614-100","apt":"범어청구푸른마을","area":84.96,"floor":13,"built":2000,"date":"2026-11-03","deposit":35000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27260","umdNm":"범어동","jibun":"2280","apt":"빌리브범어120","area":84.57,"floor":12,"built":2022,"date":"2026-11-03","deposit":52500,"rent":0,"term":"26.10~28.10","type":"갱신","rrr":"사용","preDeposit":50000,"preRent":0}
 {"lawd":"27260","umdNm":"수성동1가","jibun":"73","apt":"삼우수성타운","area":84.9,"floor":2,"built":1997,"date":"2026-11-03","deposit":2000,"rent":100,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"수성동1가","jibun":"818","apt":"수성롯데캐슬THEFIRST","area":84.97,"floor":4,"built":2015,"date":"2026-11-03","deposit":33000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":33000,"preRent":0}
 {"lawd":"27260","umdNm":"수성동3가","jibun":"37-5","apt":"수성센스빌","area":80.91,"floor":4,"built":2002,"date":"2026-11-03","deposit":2000,"rent":115,"term":"26.12~27.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -109,6 +111,7 @@
 {"lawd":"27260","umdNm":"범어동","jibun":"2236","apt":"범어풀비체","area":84.96,"floor":3,"built":2013,"date":"2026-11-07","deposit":18000,"rent":140,"term":"26.11~29.01","type":"갱신","rrr":null,"preDeposit":15000,"preRent":140}
 {"lawd":"27260","umdNm":"수성동3가","jibun":"130-1","apt":"수성3가화성파크드림1단지","area":133.12,"floor":16,"built":2009,"date":"2026-11-07","deposit":7000,"rent":240,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"두산동","jibun":"999","apt":"수성레이크푸르지오","area":84.97,"floor":20,"built":2022,"date":"2026-11-07","deposit":44000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27260","umdNm":"범어동","jibun":"2291","apt":"수성범어W","area":84.99,"floor":31,"built":2023,"date":"2026-11-07","deposit":4000,"rent":250,"term":"26.07~27.07","type":"갱신","rrr":null,"preDeposit":3000,"preRent":170}
 {"lawd":"27260","umdNm":"시지동","jibun":"591","apt":"수성알파시티동화아이위시","area":59.94,"floor":4,"built":2019,"date":"2026-11-07","deposit":5000,"rent":110,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"시지동","jibun":"591","apt":"수성알파시티동화아이위시","area":84.95,"floor":3,"built":2019,"date":"2026-11-07","deposit":45000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"노변동","jibun":"742","apt":"수성알파시티청아람","area":84,"floor":16,"built":2021,"date":"2026-11-07","deposit":4000,"rent":150,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
@@ -194,6 +197,7 @@
 {"lawd":"27260","umdNm":"황금동","jibun":"985","apt":"힐스테이트황금동","area":84.91,"floor":33,"built":2018,"date":"2026-11-12","deposit":45000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"범어동","jibun":"804-46","apt":"공작맨션","area":65.42,"floor":2,"built":1980,"date":"2026-11-13","deposit":13000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"매호동","jibun":"1324","apt":"두레타운","area":39.9,"floor":8,"built":1995,"date":"2026-11-13","deposit":8900,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":8500,"preRent":0}
+{"lawd":"27260","umdNm":"만촌동","jibun":"245","apt":"럭키골든","area":71.76,"floor":2,"built":1985,"date":"2026-11-13","deposit":4000,"rent":30,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"범어동","jibun":"177-3","apt":"마크팰리스범어","area":42.64,"floor":13,"built":2017,"date":"2026-11-13","deposit":2000,"rent":60,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"만촌동","jibun":"1497","apt":"만촌역태왕디아너스","area":84.95,"floor":26,"built":2024,"date":"2026-11-13","deposit":5000,"rent":168,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":5000,"preRent":160}
 {"lawd":"27260","umdNm":"범어동","jibun":"341","apt":"범어목련","area":52.86,"floor":5,"built":1987,"date":"2026-11-13","deposit":200,"rent":15,"term":"26.11~27.04","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -253,6 +257,7 @@
 {"lawd":"27260","umdNm":"시지동","jibun":"141-5","apt":"은세계","area":84.46,"floor":2,"built":1993,"date":"2026-11-16","deposit":18000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":17000,"preRent":0}
 {"lawd":"27260","umdNm":"황금동","jibun":"985","apt":"힐스테이트황금동","area":84.91,"floor":31,"built":2018,"date":"2026-11-16","deposit":38850,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":37000,"preRent":0}
 {"lawd":"27260","umdNm":"황금동","jibun":"986","apt":"힐스테이트황금엘포레","area":75.86,"floor":8,"built":2022,"date":"2026-11-16","deposit":40000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27260","umdNm":"범어동","jibun":"371","apt":"궁전맨션","area":84.96,"floor":11,"built":1988,"date":"2026-11-17","deposit":30000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"매호동","jibun":"1330","apt":"누리타운","area":59.97,"floor":14,"built":1995,"date":"2026-11-17","deposit":1000,"rent":58,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"만촌동","jibun":"816","apt":"만촌우방타운1단지","area":59.73,"floor":12,"built":1997,"date":"2026-11-17","deposit":2000,"rent":75,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"만촌동","jibun":"816","apt":"만촌우방타운1단지","area":59.73,"floor":16,"built":1997,"date":"2026-11-17","deposit":3000,"rent":60,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -304,6 +309,7 @@
 {"lawd":"27260","umdNm":"수성동1가","jibun":"259-40","apt":"수성대백인터빌","area":84.99,"floor":3,"built":2003,"date":"2026-11-20","deposit":28000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"파동","jibun":"1034","apt":"수성더팰리스푸르지오더샵","area":75.99,"floor":22,"built":2025,"date":"2026-11-20","deposit":30000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"수성동4가","jibun":"1090-6","apt":"수성보성","area":84.98,"floor":16,"built":1996,"date":"2026-11-20","deposit":30000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27260","umdNm":"만촌동","jibun":"1039-4","apt":"수성아크로타워","area":127.53,"floor":5,"built":2008,"date":"2026-11-20","deposit":10000,"rent":270,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"두산동","jibun":"789","apt":"수성화성파크드림","area":119.22,"floor":19,"built":2009,"date":"2026-11-20","deposit":36750,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":35000,"preRent":0}
 {"lawd":"27260","umdNm":"사월동","jibun":"650","apt":"시지3차서한이다음","area":84.97,"floor":12,"built":2018,"date":"2026-11-20","deposit":10000,"rent":90,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"사월동","jibun":"645","apt":"시지한신휴플러스","area":126.48,"floor":6,"built":2013,"date":"2026-11-20","deposit":28000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":27000,"preRent":0}
@@ -384,6 +390,7 @@
 {"lawd":"27260","umdNm":"지산동","jibun":"1297-3","apt":"지산서한이다음아파트","area":59.56,"floor":1,"built":1991,"date":"2026-11-25","deposit":12000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"신매동","jibun":"579","apt":"천마타운","area":121.04,"floor":11,"built":1994,"date":"2026-11-25","deposit":3000,"rent":90,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":2000,"preRent":90}
 {"lawd":"27260","umdNm":"범어동","jibun":"371","apt":"궁전맨션","area":131.16,"floor":6,"built":1988,"date":"2026-11-26","deposit":7000,"rent":160,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27260","umdNm":"시지동","jibun":"486","apt":"노변청구","area":59.99,"floor":8,"built":1996,"date":"2026-11-26","deposit":15000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"시지동","jibun":"486","apt":"노변청구","area":59.99,"floor":8,"built":1996,"date":"2026-11-26","deposit":15000,"rent":0,"term":"27.01~28.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"만촌동","jibun":"995-1","apt":"만촌태왕리더스","area":59.93,"floor":15,"built":2004,"date":"2026-11-26","deposit":3000,"rent":95,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"범물동","jibun":"1261","apt":"범물하이츠","area":41.85,"floor":14,"built":1992,"date":"2026-11-26","deposit":8000,"rent":3,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -404,6 +411,7 @@
 {"lawd":"27260","umdNm":"중동","jibun":"650","apt":"수성골드클래스더센텀","area":84.97,"floor":8,"built":2021,"date":"2026-11-27","deposit":31000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":31000,"preRent":0}
 {"lawd":"27260","umdNm":"상동","jibun":"555","apt":"수성동일하이빌레이크시티","area":118.77,"floor":8,"built":2009,"date":"2026-11-27","deposit":46000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"상동","jibun":"555","apt":"수성동일하이빌레이크시티","area":134.91,"floor":12,"built":2009,"date":"2026-11-27","deposit":3000,"rent":200,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27260","umdNm":"수성동1가","jibun":"818","apt":"수성롯데캐슬THEFIRST","area":109.85,"floor":8,"built":2015,"date":"2026-11-27","deposit":40000,"rent":95,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"수성동4가","jibun":"1090-6","apt":"수성보성","area":84,"floor":8,"built":1996,"date":"2026-11-27","deposit":26000,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"수성동4가","jibun":"1090-8","apt":"수성하이츠","area":26.88,"floor":22,"built":2000,"date":"2026-11-27","deposit":500,"rent":35,"term":"26.12~28.07","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"신매동","jibun":"570","apt":"시지삼주한라협화","area":59.88,"floor":1,"built":1994,"date":"2026-11-27","deposit":12000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -423,6 +431,7 @@
 {"lawd":"27260","umdNm":"지산동","jibun":"1200","apt":"목련","area":49.23,"floor":3,"built":1986,"date":"2026-11-28","deposit":500,"rent":35,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"범어동","jibun":"2280","apt":"빌리브범어120","area":84.57,"floor":9,"built":2022,"date":"2026-11-28","deposit":73000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"사월동","jibun":"464","apt":"사월보성","area":181.49,"floor":19,"built":1996,"date":"2026-11-28","deposit":3000,"rent":110,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27260","umdNm":"노변동","jibun":"742","apt":"수성알파시티청아람","area":84.95,"floor":11,"built":2021,"date":"2026-11-28","deposit":40000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"수성동1가","jibun":"894","apt":"수성자이르네","area":59.75,"floor":4,"built":2024,"date":"2026-11-28","deposit":30000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27260","umdNm":"사월동","jibun":"650","apt":"시지3차서한이다음","area":84.97,"floor":7,"built":2018,"date":"2026-11-28","deposit":28000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":28000,"preRent":0}
 {"lawd":"27260","umdNm":"지산동","jibun":"1272-2","apt":"에덴타운","area":84.86,"floor":6,"built":1991,"date":"2026-11-28","deposit":18000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":18000,"preRent":0}
