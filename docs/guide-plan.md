@@ -60,7 +60,7 @@
 | 2026-12-09 | 74 | 생활안정자금 주담대 — 한도와 규제지역 제한 | living-stability-loan | loan | calc | 완료(living-stability-loan) |
 | 2026-12-10 | 75 | 연말정산 주택 항목 — 주담대 이자·전세대출 원리금·청약통장 공제 | year-end-housing-deductions | tax | none | 완료(year-end-housing-deductions) |
 | 2026-12-11 | 76 | 평형별 ㎡당 가격이 다른 이유 — 소형·중형·대형 | price-per-area-by-size | price | find | 완료(price-per-area-by-size) |
-| 2026-12-12 | 77 | 금리 지표 읽기 — 코픽스·금융채·기준금리, ECOS로 보기 | cofix-and-rates | loan | ref | |
+| 2026-12-12 | 77 | 금리 지표 읽기 — 코픽스·금융채·기준금리, ECOS로 보기 | cofix-and-rates | loan | ref | 완료(cofix-and-rates) |
 | 2026-12-13 | 78 | 지역주택조합 — 구조와 통계로 보는 진행률 | regional-housing-association | future | none | |
 | 2026-12-14 | 79 | 같은 단지 안 가격 차이 — 층·향·동 격차 읽기 | floor-direction-premium | price | find | |
 | 2026-12-15 | 80 | 2026년 바뀐 부동산 제도 정리 — 대출·세금·규제 한 장(규칙표 버전 기록·출처 그대로) | changes-2026-review | tax | calc | |
