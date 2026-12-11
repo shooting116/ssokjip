@@ -11,6 +11,7 @@
 {"lawd":"26410","umdNm":"부곡동","jibun":"225-6","apt":"경남한신","area":84.95,"floor":2,"built":1995,"date":"2026-12-04","deposit":27600,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26410","umdNm":"장전동","jibun":"739","apt":"금정산2차쌍용예가","area":75.98,"floor":6,"built":2014,"date":"2026-12-04","deposit":1000,"rent":115,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":1000,"preRent":110}
 {"lawd":"26410","umdNm":"서동","jibun":"228-1","apt":"삼한여명","area":59.71,"floor":9,"built":1997,"date":"2026-12-04","deposit":11000,"rent":18,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"26410","umdNm":"구서동","jibun":"183-2","apt":"구서 협성 엠파이어","area":84.98,"floor":5,"built":2013,"date":"2026-12-05","deposit":10000,"rent":70,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26410","umdNm":"구서동","jibun":"1051","apt":"구서동롯데캐슬골드1단지(1051)","area":84.98,"floor":10,"built":2006,"date":"2026-12-05","deposit":5000,"rent":120,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26410","umdNm":"구서동","jibun":"165-1","apt":"구서신동아","area":84.81,"floor":12,"built":1997,"date":"2026-12-05","deposit":5000,"rent":80,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26410","umdNm":"부곡동","jibun":"64-45","apt":"금계빌라트","area":81.27,"floor":9,"built":2002,"date":"2026-12-05","deposit":2000,"rent":70,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -26,7 +27,13 @@
 {"lawd":"26410","umdNm":"구서동","jibun":"1078","apt":"구서역두산위브포세이돈","area":74.98,"floor":6,"built":2020,"date":"2026-12-08","deposit":28000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26410","umdNm":"구서동","jibun":"1074","apt":"구서SKVIEW1단지","area":84.96,"floor":14,"built":2016,"date":"2026-12-08","deposit":10000,"rent":115,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":10000,"preRent":110}
 {"lawd":"26410","umdNm":"장전동","jibun":"365-4","apt":"동아","area":53.22,"floor":5,"built":1980,"date":"2026-12-08","deposit":9000,"rent":15,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"26410","umdNm":"금사동","jibun":"565","apt":"삼한사랑채","area":44,"floor":12,"built":2015,"date":"2026-12-08","deposit":12000,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26410","umdNm":"장전동","jibun":"604-12","apt":"윤성리버티","area":47.69,"floor":14,"built":2019,"date":"2026-12-08","deposit":16000,"rent":10,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26410","umdNm":"장전동","jibun":"745","apt":"래미안장전","area":84.9,"floor":8,"built":2017,"date":"2026-12-09","deposit":42000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":40000,"preRent":0}
 {"lawd":"26410","umdNm":"남산동","jibun":"988-10","apt":"신풍주택","area":75.08,"floor":6,"built":1991,"date":"2026-12-09","deposit":11000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"26410","umdNm":"구서동","jibun":"185-1","apt":"선경1","area":101.94,"floor":12,"built":1985,"date":"2026-12-10","deposit":20000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"26410","umdNm":"부곡동","jibun":"266-1","apt":"엘스퀘어","area":59.27,"floor":14,"built":2017,"date":"2026-12-10","deposit":12000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":12000,"preRent":0}
 {"lawd":"26410","umdNm":"구서동","jibun":"1025","apt":"일신","area":84.75,"floor":8,"built":1990,"date":"2026-12-10","deposit":2000,"rent":60,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"26410","umdNm":"구서동","jibun":"162-9","apt":"구서태성에버리치","area":28.14,"floor":6,"built":2022,"date":"2026-12-11","deposit":10000,"rent":15,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"26410","umdNm":"부곡동","jibun":"888-52","apt":"부곡협성","area":65.97,"floor":6,"built":1987,"date":"2026-12-11","deposit":1000,"rent":44,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"26410","umdNm":"부곡동","jibun":"63-11","apt":"에스케이아파트","area":47.19,"floor":11,"built":1998,"date":"2026-12-11","deposit":13000,"rent":10,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

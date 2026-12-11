@@ -71,6 +71,7 @@
 {"lawd":"12240","umdNm":"치평동","jibun":"1331","apt":"상무에스케이뷰","area":84.99,"floor":10,"built":2016,"date":"2026-11-09","deposit":5000,"rent":150,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"광천동","jibun":"896","apt":"호반써밋광주","area":84.95,"floor":22,"built":2019,"date":"2026-11-09","deposit":5000,"rent":160,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"농성동","jibun":"417-22","apt":"광천중해마루힐주상복합","area":84.97,"floor":13,"built":2022,"date":"2026-11-10","deposit":29089,"rent":0,"term":"26.12~28.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12240","umdNm":"농성동","jibun":"417-22","apt":"광천중해마루힐주상복합","area":84.97,"floor":13,"built":2022,"date":"2026-11-10","deposit":29790,"rent":0,"term":"26.12~28.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"치평동","jibun":"1171-4","apt":"금호쌍용","area":84.82,"floor":4,"built":1998,"date":"2026-11-10","deposit":38000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"치평동","jibun":"1171-4","apt":"금호쌍용","area":99.75,"floor":12,"built":1998,"date":"2026-11-10","deposit":10000,"rent":120,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"내방동","jibun":"848","apt":"내방마을주공","area":59.19,"floor":4,"built":2002,"date":"2026-11-10","deposit":13000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -112,6 +113,7 @@
 {"lawd":"12240","umdNm":"치평동","jibun":"1259-4","apt":"상무e-다움골드","area":23.33,"floor":10,"built":2014,"date":"2026-11-13","deposit":300,"rent":42,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"쌍촌동","jibun":"970-2","apt":"현대맨션","area":84.22,"floor":2,"built":1982,"date":"2026-11-13","deposit":2000,"rent":50,"term":"26.12~27.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"광천동","jibun":"896","apt":"호반써밋광주","area":84.94,"floor":42,"built":2019,"date":"2026-11-13","deposit":5000,"rent":160,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12240","umdNm":"광천동","jibun":"896","apt":"호반써밋광주","area":84.95,"floor":31,"built":2019,"date":"2026-11-13","deposit":10000,"rent":120,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"화정동","jibun":"1706","apt":"화정엘리체퍼스티지","area":218.87,"floor":21,"built":2019,"date":"2026-11-13","deposit":91481,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":89250,"preRent":0}
 {"lawd":"12240","umdNm":"금호동","jibun":"742-2","apt":"금호시영5단지","area":59.82,"floor":3,"built":1994,"date":"2026-11-14","deposit":500,"rent":50,"term":"26.12~28.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"화정동","jibun":"1712","apt":"더샵염주센트럴파크","area":59.98,"floor":14,"built":2022,"date":"2026-11-14","deposit":18595,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -155,6 +157,7 @@
 {"lawd":"12240","umdNm":"화정동","jibun":"1712","apt":"더샵염주센트럴파크","area":76.96,"floor":20,"built":2022,"date":"2026-11-18","deposit":10000,"rent":100,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"치평동","jibun":"1174-3","apt":"라인동산","area":59.87,"floor":10,"built":1999,"date":"2026-11-18","deposit":18300,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":18000,"preRent":0}
 {"lawd":"12240","umdNm":"치평동","jibun":"1159","apt":"상무1차우미","area":59.88,"floor":1,"built":1998,"date":"2026-11-18","deposit":1000,"rent":68,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12240","umdNm":"풍암동","jibun":"1132","apt":"우미광장","area":59.96,"floor":7,"built":2000,"date":"2026-11-18","deposit":2000,"rent":68,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"풍암동","jibun":"1192","apt":"위파크더센트럴","area":104.98,"floor":6,"built":2026,"date":"2026-11-18","deposit":5000,"rent":180,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"화정동","jibun":"23-37","apt":"유탑유블레스","area":26.36,"floor":15,"built":2013,"date":"2026-11-18","deposit":500,"rent":55,"term":"26.12~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"금호동","jibun":"240-2","apt":"종원팰리스빌","area":84.98,"floor":8,"built":2002,"date":"2026-11-18","deposit":5000,"rent":110,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -170,11 +173,13 @@
 {"lawd":"12240","umdNm":"화정동","jibun":"1712","apt":"더샵염주센트럴파크","area":76.96,"floor":9,"built":2022,"date":"2026-11-20","deposit":8000,"rent":110,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"쌍촌동","jibun":"1393","apt":"상무센트럴자이","area":84.97,"floor":16,"built":2025,"date":"2026-11-20","deposit":67000,"rent":0,"term":"27.06~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"화정동","jibun":"858-1","apt":"우성2","area":59,"floor":3,"built":1987,"date":"2026-11-20","deposit":11470,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12240","umdNm":"화정동","jibun":"1611","apt":"유니버시아드힐스테이트1단지","area":84.96,"floor":8,"built":2016,"date":"2026-11-20","deposit":1500,"rent":123,"term":"26.10~28.10","type":"갱신","rrr":"사용","preDeposit":3000,"preRent":110}
 {"lawd":"12240","umdNm":"화정동","jibun":"1611","apt":"유니버시아드힐스테이트1단지","area":84.97,"floor":22,"built":2016,"date":"2026-11-20","deposit":33000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"풍암동","jibun":"1053","apt":"한신","area":59.79,"floor":6,"built":2000,"date":"2026-11-20","deposit":1000,"rent":60,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"쌍촌동","jibun":"155","apt":"현대","area":84.42,"floor":11,"built":1997,"date":"2026-11-20","deposit":20000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"화정동","jibun":"740-6","apt":"현대(740-6)","area":84.86,"floor":8,"built":1986,"date":"2026-11-20","deposit":1000,"rent":70,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"쌍촌동","jibun":"1282","apt":"모아제일","area":84.9,"floor":17,"built":1998,"date":"2026-11-21","deposit":20500,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12240","umdNm":"치평동","jibun":"1331","apt":"상무에스케이뷰","area":84.98,"floor":3,"built":2016,"date":"2026-11-21","deposit":5000,"rent":135,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"쌍촌동","jibun":"1380","apt":"상무엘리체","area":85,"floor":17,"built":2018,"date":"2026-11-21","deposit":30000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":26200,"preRent":0}
 {"lawd":"12240","umdNm":"쌍촌동","jibun":"1385","apt":"상무한국아델리움","area":84.95,"floor":2,"built":2019,"date":"2026-11-21","deposit":3000,"rent":110,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"쌍촌동","jibun":"1337","apt":"우미아트빌2","area":84.7,"floor":2,"built":2002,"date":"2026-11-21","deposit":24000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -188,6 +193,7 @@
 {"lawd":"12240","umdNm":"금호동","jibun":"240-2","apt":"종원팰리스빌","area":84.98,"floor":1,"built":2002,"date":"2026-11-22","deposit":3000,"rent":80,"term":"27.01~30.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"금호동","jibun":"770","apt":"금호2지구도개공1단지","area":49.92,"floor":14,"built":1998,"date":"2026-11-23","deposit":12000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"동천동","jibun":"502","apt":"동천마을1단지","area":46.76,"floor":4,"built":2005,"date":"2026-11-23","deposit":2441,"rent":14,"term":"26.12~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12240","umdNm":"동천동","jibun":"502","apt":"동천마을1단지","area":46.76,"floor":8,"built":2005,"date":"2026-11-23","deposit":4065,"rent":6,"term":"26.10~28.11","type":"갱신","rrr":null,"preDeposit":2465,"preRent":14}
 {"lawd":"12240","umdNm":"동천동","jibun":"658","apt":"동천마을주공6단지","area":39.65,"floor":11,"built":2006,"date":"2026-11-23","deposit":2283,"rent":12,"term":"26.12~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"쌍촌동","jibun":"1380","apt":"상무엘리체","area":73.37,"floor":6,"built":2018,"date":"2026-11-23","deposit":3000,"rent":80,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"내방동","jibun":"475-1","apt":"솔뫼타운","area":33.08,"floor":3,"built":1999,"date":"2026-11-23","deposit":300,"rent":40,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -207,6 +213,7 @@
 {"lawd":"12240","umdNm":"동천동","jibun":"658","apt":"동천마을주공6단지","area":51.86,"floor":2,"built":2006,"date":"2026-11-25","deposit":3583,"rent":16,"term":"26.12~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"풍암동","jibun":"1132","apt":"우미광장","area":59.96,"floor":8,"built":2000,"date":"2026-11-25","deposit":15000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"풍암동","jibun":"1132","apt":"우미광장","area":59.96,"floor":8,"built":2000,"date":"2026-11-25","deposit":15000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12240","umdNm":"화정동","jibun":"1612","apt":"유니버시아드힐스테이트3단지","area":84.96,"floor":25,"built":2016,"date":"2026-11-25","deposit":5000,"rent":95,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":5000,"preRent":85}
 {"lawd":"12240","umdNm":"화정동","jibun":"23-37","apt":"유탑유블레스","area":19.79,"floor":10,"built":2013,"date":"2026-11-25","deposit":300,"rent":39,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"쌍촌동","jibun":"1337-2","apt":"호반리젠시빌","area":84.76,"floor":11,"built":2002,"date":"2026-11-25","deposit":26000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":25000,"preRent":0}
 {"lawd":"12240","umdNm":"양동","jibun":"321-20","apt":"그린파크","area":59.85,"floor":3,"built":1996,"date":"2026-11-26","deposit":8300,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -240,6 +247,7 @@
 {"lawd":"12240","umdNm":"금호동","jibun":"809","apt":"호반리젠시빌5차","area":84.89,"floor":12,"built":2002,"date":"2026-11-28","deposit":29000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"화정동","jibun":"1709","apt":"광주화정동골드클래스주상복합","area":84.99,"floor":20,"built":2022,"date":"2026-11-30","deposit":36000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"농성동","jibun":"417-9","apt":"광천프라임아너팰리스","area":59.82,"floor":20,"built":2019,"date":"2026-11-30","deposit":18800,"rent":0,"term":"27.02~27.08","type":"갱신","rrr":null,"preDeposit":18800,"preRent":0}
+{"lawd":"12240","umdNm":"치평동","jibun":"1166-2","apt":"대우금호","area":59.94,"floor":5,"built":1998,"date":"2026-11-30","deposit":1000,"rent":73,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"동천동","jibun":"658","apt":"동천마을주공6단지","area":39.65,"floor":13,"built":2006,"date":"2026-11-30","deposit":2283,"rent":12,"term":"26.12~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"치평동","jibun":"1159","apt":"상무1차우미","area":59.88,"floor":2,"built":1998,"date":"2026-11-30","deposit":1000,"rent":60,"term":"26.12~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"치평동","jibun":"1218","apt":"상무지구리채시티","area":20.08,"floor":6,"built":2014,"date":"2026-11-30","deposit":300,"rent":37,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

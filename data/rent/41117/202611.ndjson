@@ -120,6 +120,7 @@
 {"lawd":"41117","umdNm":"망포동","jibun":"683","apt":"망포현대2아이파크","area":84.99,"floor":3,"built":2002,"date":"2026-11-07","deposit":31500,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":30000,"preRent":0}
 {"lawd":"41117","umdNm":"매탄동","jibun":"1217-5","apt":"백자","area":59.88,"floor":4,"built":1994,"date":"2026-11-07","deposit":20000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"매탄동","jibun":"1217-5","apt":"백자","area":59.88,"floor":4,"built":1994,"date":"2026-11-07","deposit":20000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41117","umdNm":"영통동","jibun":"970-3","apt":"벽적골9단지주공","area":49.63,"floor":5,"built":1999,"date":"2026-11-07","deposit":2000,"rent":140,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"매탄동","jibun":"1217-7","apt":"삼성3","area":59.76,"floor":3,"built":1993,"date":"2026-11-07","deposit":18500,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":18000,"preRent":0}
 {"lawd":"41117","umdNm":"매탄동","jibun":"810-4","apt":"성일","area":39.99,"floor":1,"built":1988,"date":"2026-11-07","deposit":5000,"rent":65,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"948-4","apt":"영통센트럴파크뷰","area":59.99,"floor":6,"built":1999,"date":"2026-11-07","deposit":35000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -139,6 +140,7 @@
 {"lawd":"41117","umdNm":"원천동","jibun":"35","apt":"주공","area":32.39,"floor":8,"built":1987,"date":"2026-11-07","deposit":17000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"원천동","jibun":"35","apt":"주공","area":41.3,"floor":1,"built":1987,"date":"2026-11-07","deposit":1000,"rent":80,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"원천동","jibun":"35","apt":"주공","area":49.94,"floor":11,"built":1987,"date":"2026-11-07","deposit":18000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":18000,"preRent":0}
+{"lawd":"41117","umdNm":"매탄동","jibun":"1277","apt":"주공그린빌3","area":84.45,"floor":16,"built":2002,"date":"2026-11-07","deposit":47000,"rent":0,"term":"26.07~30.06","type":"갱신","rrr":null,"preDeposit":27000,"preRent":0}
 {"lawd":"41117","umdNm":"매탄동","jibun":"1282","apt":"주공그린빌5","area":45,"floor":5,"built":2002,"date":"2026-11-07","deposit":32000,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"매탄동","jibun":"1282","apt":"주공그린빌5","area":45.88,"floor":5,"built":2002,"date":"2026-11-07","deposit":32000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"956-2","apt":"청명마을동신","area":164.76,"floor":11,"built":1998,"date":"2026-11-07","deposit":85000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -243,6 +245,7 @@
 {"lawd":"41117","umdNm":"망포동","jibun":"800","apt":"영통자이","area":59.96,"floor":19,"built":2022,"date":"2026-11-12","deposit":21000,"rent":59,"term":"26.12~28.02","type":"갱신","rrr":"사용","preDeposit":20000,"preRent":59}
 {"lawd":"41117","umdNm":"원천동","jibun":"548","apt":"원천레이크파크","area":59.99,"floor":19,"built":1999,"date":"2026-11-12","deposit":29925,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":28500,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"1021-5","apt":"인화빌딩","area":22.1,"floor":10,"built":2018,"date":"2026-11-12","deposit":1000,"rent":68,"term":"26.12~27.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41117","umdNm":"매탄동","jibun":"1258","apt":"주공그린빌1","area":84.45,"floor":9,"built":2002,"date":"2026-11-12","deposit":47000,"rent":0,"term":"26.10~28.10","type":"갱신","rrr":null,"preDeposit":15000,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"1048-2","apt":"청명마을(주공)","area":59.99,"floor":10,"built":1997,"date":"2026-11-12","deposit":9000,"rent":90,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":9000,"preRent":85}
 {"lawd":"41117","umdNm":"원천동","jibun":"38-26","apt":"캠퍼스빌","area":29.9,"floor":4,"built":1998,"date":"2026-11-12","deposit":500,"rent":38,"term":"26.12~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"망포동","jibun":"728","apt":"힐스테이트영통","area":62.8,"floor":21,"built":2017,"date":"2026-11-12","deposit":65000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -370,9 +373,12 @@
 {"lawd":"41117","umdNm":"원천동","jibun":"548","apt":"원천레이크파크","area":59.99,"floor":3,"built":1999,"date":"2026-11-18","deposit":20000,"rent":35,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":20000,"preRent":30}
 {"lawd":"41117","umdNm":"매탄동","jibun":"1199","apt":"원천성일","area":49.94,"floor":1,"built":1992,"date":"2026-11-18","deposit":21000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"매탄동","jibun":"1199","apt":"원천성일","area":49.94,"floor":2,"built":1992,"date":"2026-11-18","deposit":19000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":19000,"preRent":0}
+{"lawd":"41117","umdNm":"매탄동","jibun":"1162","apt":"임광","area":74.25,"floor":6,"built":1990,"date":"2026-11-18","deposit":28000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":27000,"preRent":0}
+{"lawd":"41117","umdNm":"원천동","jibun":"35","apt":"주공","area":32.39,"floor":6,"built":1987,"date":"2026-11-18","deposit":1000,"rent":70,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"1048-2","apt":"청명마을(주공)","area":59,"floor":3,"built":1997,"date":"2026-11-18","deposit":15000,"rent":66,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"1048-2","apt":"청명마을(주공)","area":59.94,"floor":2,"built":1997,"date":"2026-11-18","deposit":42000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"원천동","jibun":"632","apt":"포레나영흥숲","area":68.99,"floor":10,"built":2023,"date":"2026-11-18","deposit":5000,"rent":158,"term":"26.12~27.12","type":"갱신","rrr":null,"preDeposit":5000,"preRent":150}
+{"lawd":"41117","umdNm":"영통동","jibun":"955-1","apt":"황골마을주공1","area":59.8,"floor":1,"built":1997,"date":"2026-11-18","deposit":27000,"rent":0,"term":"22.11~28.11","type":"갱신","rrr":null,"preDeposit":27000,"preRent":0}
 {"lawd":"41117","umdNm":"하동","jibun":"956","apt":"휴먼시아32단지아파트","area":46.75,"floor":12,"built":2011,"date":"2026-11-18","deposit":7864,"rent":14,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":4537,"preRent":31}
 {"lawd":"41117","umdNm":"하동","jibun":"956","apt":"휴먼시아32단지아파트","area":51.94,"floor":22,"built":2011,"date":"2026-11-18","deposit":10291,"rent":18,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":5991,"preRent":38}
 {"lawd":"41117","umdNm":"원천동","jibun":"606","apt":"광교호반베르디움","area":59.98,"floor":7,"built":2014,"date":"2026-11-19","deposit":62000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -392,6 +398,7 @@
 {"lawd":"41117","umdNm":"하동","jibun":"992","apt":"호수마을광교상록아파트","area":59.93,"floor":17,"built":2012,"date":"2026-11-19","deposit":26706,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":25435,"preRent":0}
 {"lawd":"41117","umdNm":"하동","jibun":"992","apt":"호수마을광교상록아파트","area":84.97,"floor":6,"built":2012,"date":"2026-11-19","deposit":11617,"rent":79,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":25817,"preRent":35}
 {"lawd":"41117","umdNm":"하동","jibun":"992","apt":"호수마을광교상록아파트","area":84.97,"floor":6,"built":2012,"date":"2026-11-19","deposit":26823,"rent":14,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":25546,"preRent":13}
+{"lawd":"41117","umdNm":"영통동","jibun":"955-1","apt":"황골마을주공1","area":59.99,"floor":6,"built":1997,"date":"2026-11-19","deposit":5000,"rent":140,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"955-1","apt":"황골마을주공1","area":59.99,"floor":13,"built":1997,"date":"2026-11-19","deposit":10000,"rent":120,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"955-1","apt":"황골마을주공1","area":59.99,"floor":13,"built":1997,"date":"2026-11-19","deposit":29000,"rent":0,"term":"27.02~27.08","type":"갱신","rrr":"사용","preDeposit":29000,"preRent":0}
 {"lawd":"41117","umdNm":"이의동","jibun":"1332","apt":"SummitPlace광교","area":116.35,"floor":21,"built":2015,"date":"2026-11-19","deposit":105000,"rent":0,"term":"27.01~27.10","type":"갱신","rrr":null,"preDeposit":95000,"preRent":0}
@@ -464,6 +471,7 @@
 {"lawd":"41117","umdNm":"망포동","jibun":"766","apt":"영통아이파크캐슬1단지","area":59.83,"floor":15,"built":2019,"date":"2026-11-21","deposit":50925,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":48500,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"957-6","apt":"영통에듀파크(331동~337동)","area":84.96,"floor":6,"built":1997,"date":"2026-11-21","deposit":50000,"rent":85,"term":"27.02~29.07","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"망포동","jibun":"800","apt":"영통자이","area":59.96,"floor":25,"built":2022,"date":"2026-11-21","deposit":50000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41117","umdNm":"망포동","jibun":"800","apt":"영통자이","area":59.98,"floor":9,"built":2022,"date":"2026-11-21","deposit":2000,"rent":200,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"망포동","jibun":"725","apt":"영통SKVIEW","area":59.54,"floor":13,"built":2016,"date":"2026-11-21","deposit":47200,"rent":0,"term":"27.04~29.04","type":"갱신","rrr":null,"preDeposit":45000,"preRent":0}
 {"lawd":"41117","umdNm":"원천동","jibun":"548","apt":"원천레이크파크","area":59.99,"floor":16,"built":1999,"date":"2026-11-21","deposit":28000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":27000,"preRent":0}
 {"lawd":"41117","umdNm":"이의동","jibun":"1344","apt":"자연앤힐스테이트","area":84.46,"floor":4,"built":2012,"date":"2026-11-21","deposit":10000,"rent":390,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -484,6 +492,7 @@
 {"lawd":"41117","umdNm":"매탄동","jibun":"1352","apt":"매탄위브하늘채","area":84.82,"floor":21,"built":2008,"date":"2026-11-23","deposit":63000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"매탄동","jibun":"1352","apt":"매탄위브하늘채","area":84.82,"floor":21,"built":2008,"date":"2026-11-23","deposit":63000,"rent":0,"term":"27.02~28.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"969-1","apt":"삼성","area":84.93,"floor":1,"built":1997,"date":"2026-11-23","deposit":40000,"rent":8,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":40000,"preRent":0}
+{"lawd":"41117","umdNm":"매탄동","jibun":"810-4","apt":"성일","area":49.68,"floor":12,"built":1988,"date":"2026-11-23","deposit":1500,"rent":78,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":1500,"preRent":75}
 {"lawd":"41117","umdNm":"영통동","jibun":"968","apt":"신나무실신명","area":84.9,"floor":6,"built":1997,"date":"2026-11-23","deposit":45000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":43000,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"963-2","apt":"신나무실신안","area":59.97,"floor":7,"built":1997,"date":"2026-11-23","deposit":3000,"rent":100,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":3000,"preRent":100}
 {"lawd":"41117","umdNm":"영통동","jibun":"964-5","apt":"신나무실휴먼시아5단지","area":59.96,"floor":4,"built":1997,"date":"2026-11-23","deposit":25725,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":24500,"preRent":0}
@@ -502,6 +511,7 @@
 {"lawd":"41117","umdNm":"망포동","jibun":"707","apt":"방죽마을영통뜨란채","area":84.72,"floor":12,"built":2005,"date":"2026-11-24","deposit":32000,"rent":0,"term":"26.12~27.12","type":"갱신","rrr":"사용","preDeposit":32000,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"970-3","apt":"벽적골9단지주공","area":59.39,"floor":6,"built":1999,"date":"2026-11-24","deposit":3000,"rent":130,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":2000,"preRent":110}
 {"lawd":"41117","umdNm":"매탄동","jibun":"810-4","apt":"성일","area":49.68,"floor":15,"built":1988,"date":"2026-11-24","deposit":22000,"rent":0,"term":"27.01~28.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41117","umdNm":"영통동","jibun":"964-5","apt":"신나무실휴먼시아5단지","area":59.99,"floor":15,"built":1997,"date":"2026-11-24","deposit":3000,"rent":150,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"948-4","apt":"영통센트럴파크뷰","area":49.76,"floor":4,"built":1999,"date":"2026-11-24","deposit":2000,"rent":125,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"망포동","jibun":"766","apt":"영통아이파크캐슬1단지","area":84.69,"floor":3,"built":2019,"date":"2026-11-24","deposit":76000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41117","umdNm":"영통동","jibun":"957-6","apt":"영통에듀파크(321동~327동)","area":73.79,"floor":2,"built":1997,"date":"2026-11-24","deposit":4800,"rent":189,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":4800,"preRent":180}

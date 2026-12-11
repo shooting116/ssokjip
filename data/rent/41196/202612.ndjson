@@ -3,6 +3,7 @@
 {"lawd":"41196","umdNm":"여월동","jibun":"299","apt":"여월늘해랑","area":59.49,"floor":6,"built":2023,"date":"2026-12-01","deposit":22596,"rent":0,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":21520,"preRent":0}
 {"lawd":"41196","umdNm":"여월동","jibun":"299","apt":"여월늘해랑","area":75.54,"floor":11,"built":2023,"date":"2026-12-01","deposit":28812,"rent":0,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":27440,"preRent":0}
 {"lawd":"41196","umdNm":"원종동","jibun":"180-3","apt":"동진1","area":36.09,"floor":1,"built":1987,"date":"2026-12-02","deposit":1000,"rent":50,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41196","umdNm":"원종동","jibun":"352","apt":"미성","area":34.16,"floor":1,"built":1983,"date":"2026-12-02","deposit":10000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41196","umdNm":"여월동","jibun":"296","apt":"여월휴먼시아1단지","area":51.99,"floor":13,"built":2007,"date":"2026-12-02","deposit":6875,"rent":15,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":3405,"preRent":30}
 {"lawd":"41196","umdNm":"여월동","jibun":"320","apt":"여월휴먼시아2단지","area":46.71,"floor":3,"built":2007,"date":"2026-12-02","deposit":5106,"rent":14,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":4982,"preRent":26}
 {"lawd":"41196","umdNm":"오정동","jibun":"565-2","apt":"운양","area":57.24,"floor":3,"built":1990,"date":"2026-12-02","deposit":12500,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -27,4 +28,5 @@
 {"lawd":"41196","umdNm":"원종동","jibun":"107-4","apt":"원종휴튼5단지","area":21.12,"floor":14,"built":2026,"date":"2026-12-09","deposit":704,"rent":27,"term":"26.10~28.12","type":"갱신","rrr":null,"preDeposit":4104,"preRent":17}
 {"lawd":"41196","umdNm":"고강동","jibun":"333-2","apt":"삼두","area":44.91,"floor":2,"built":1986,"date":"2026-12-10","deposit":1000,"rent":60,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41196","umdNm":"원종동","jibun":"468","apt":"세창짜임","area":77.16,"floor":7,"built":2004,"date":"2026-12-10","deposit":31500,"rent":0,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":29000,"preRent":0}
+{"lawd":"41196","umdNm":"여월동","jibun":"299","apt":"여월늘해랑","area":58.77,"floor":8,"built":2023,"date":"2026-12-10","deposit":23184,"rent":0,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":22080,"preRent":0}
 {"lawd":"41196","umdNm":"원종동","jibun":"118-1","apt":"원종휴튼4단지","area":21.57,"floor":4,"built":2026,"date":"2026-12-10","deposit":5632,"rent":9,"term":"26.10~28.12","type":"갱신","rrr":null,"preDeposit":4032,"preRent":17}
