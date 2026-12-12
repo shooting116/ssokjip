@@ -1,0 +1,49 @@
+name: 네이버에 새 글 알리기
+# 가이드 글이 main에 올라오면(추가·수정) 배포가 끝난 뒤 그 주소를 네이버에 알린다(IndexNow 규약). 설명: docs/indexnow.md
+# 예약 실행이 아니라 글이 올라올 때 시작하므로 GitHub 예약 지연과 무관하다.
+# 수동 실행: all 을 켜면 사이트맵의 모든 주소, urls 에 주소를 적으면 그 주소만 보낸다.
+on:
+  push:
+    branches: [main]
+    paths: ['src/content/guide/**']
+  workflow_dispatch:
+    inputs:
+      all:
+        description: '사이트맵의 모든 주소를 보낸다'
+        type: boolean
+        default: false
+      urls:
+        description: '보낼 주소(쉼표로 구분)'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+  checks: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40   # 배포 기다림(최대 20분) + 새 글이 열리는지 확인
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 주소 알리기
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          IN_ALL: ${{ inputs.all }}
+          IN_URLS: ${{ inputs.urls }}
+        run: |
+          if [ "$EVENT" = "push" ]; then
+            files=$(gh api "repos/$GITHUB_REPOSITORY/compare/$BEFORE...$AFTER" --jq '[.files[] | select(.status != "removed") | .filename | select(startswith("src/content/guide/") and endswith(".md"))] | join(",")')
+            node scripts/indexnow.mjs --guides="$files" --wait-deploy="$AFTER"
+          elif [ "$IN_ALL" = "true" ]; then
+            node scripts/indexnow.mjs --all
+          else
+            node scripts/indexnow.mjs --urls="$IN_URLS"
+          fi
