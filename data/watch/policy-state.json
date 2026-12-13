@@ -127,25 +127,43 @@
    "현재 유포되고 있는 부동산 대책 관련 게시글의 보도에 유의하여 주시기 바랍니다."
   ]
  },
- "lastRun": "2026-12-12",
+ "lastRun": "2026-12-14",
  "fails": {
   "nhuf_didimdol": {
-   "n": 7,
+   "n": 8,
    "since": "2026-12-08",
-   "last": "2026-12-12",
+   "last": "2026-12-14",
    "why": "응답 이상(HTTP 406, 숫자 0개)"
   },
   "nhuf_newlywed": {
-   "n": 7,
+   "n": 8,
    "since": "2026-12-08",
-   "last": "2026-12-12",
+   "last": "2026-12-14",
    "why": "응답 이상(HTTP 406, 숫자 0개)"
   },
   "nhuf_newborn": {
-   "n": 7,
+   "n": 8,
    "since": "2026-12-08",
-   "last": "2026-12-12",
+   "last": "2026-12-14",
    "why": "응답 이상(HTTP 406, 숫자 0개)"
+  },
+  "hf_bogeumjari_rate": {
+   "n": 1,
+   "since": "2026-12-14",
+   "last": "2026-12-14",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "molit_news": {
+   "n": 1,
+   "since": "2026-12-14",
+   "last": "2026-12-14",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
+  },
+  "fsc_news": {
+   "n": 1,
+   "since": "2026-12-14",
+   "last": "2026-12-14",
+   "why": "UND_ERR_CONNECT_TIMEOUT"
   }
  }
 }
