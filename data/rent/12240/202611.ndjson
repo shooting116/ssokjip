@@ -192,6 +192,7 @@
 {"lawd":"12240","umdNm":"금호동","jibun":"818","apt":"부영(마재마을)","area":80.19,"floor":3,"built":2000,"date":"2026-11-22","deposit":18000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"금호동","jibun":"240-2","apt":"종원팰리스빌","area":84.98,"floor":1,"built":2002,"date":"2026-11-22","deposit":3000,"rent":80,"term":"27.01~30.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"금호동","jibun":"770","apt":"금호2지구도개공1단지","area":49.92,"floor":14,"built":1998,"date":"2026-11-23","deposit":12000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12240","umdNm":"금호동","jibun":"813","apt":"대주파크빌","area":59,"floor":15,"built":2000,"date":"2026-11-23","deposit":16100,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"동천동","jibun":"502","apt":"동천마을1단지","area":46.76,"floor":4,"built":2005,"date":"2026-11-23","deposit":2441,"rent":14,"term":"26.12~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12240","umdNm":"동천동","jibun":"502","apt":"동천마을1단지","area":46.76,"floor":8,"built":2005,"date":"2026-11-23","deposit":4065,"rent":6,"term":"26.10~28.11","type":"갱신","rrr":null,"preDeposit":2465,"preRent":14}
 {"lawd":"12240","umdNm":"동천동","jibun":"658","apt":"동천마을주공6단지","area":39.65,"floor":11,"built":2006,"date":"2026-11-23","deposit":2283,"rent":12,"term":"26.12~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

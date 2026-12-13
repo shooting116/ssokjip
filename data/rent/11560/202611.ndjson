@@ -494,6 +494,7 @@
 {"lawd":"11560","umdNm":"대림동","jibun":"1101-7","apt":"G밸리소홈","area":16.1,"floor":8,"built":2018,"date":"2026-11-27","deposit":1000,"rent":65,"term":"26.12~27.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11560","umdNm":"신길동","jibun":"67-1","apt":"경남","area":59.96,"floor":7,"built":1999,"date":"2026-11-28","deposit":41000,"rent":60,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":40950,"preRent":0}
 {"lawd":"11560","umdNm":"여의도동","jibun":"21-2","apt":"공작","area":93.06,"floor":6,"built":1976,"date":"2026-11-28","deposit":57000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":50000,"preRent":0}
+{"lawd":"11560","umdNm":"문래동2가","jibun":"35","apt":"남성","area":47.3,"floor":14,"built":1983,"date":"2026-11-28","deposit":5000,"rent":50,"term":"26.09~28.09","type":"갱신","rrr":null,"preDeposit":5000,"preRent":50}
 {"lawd":"11560","umdNm":"영등포동1가","jibun":"145","apt":"내이처해밀","area":14.24,"floor":9,"built":2012,"date":"2026-11-28","deposit":10800,"rent":20,"term":"26.11~28.10","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11560","umdNm":"당산동3가","jibun":"564","apt":"당산계룡리슈빌1단지","area":46.2,"floor":11,"built":2014,"date":"2026-11-28","deposit":15000,"rent":160,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11560","umdNm":"당산동3가","jibun":"565","apt":"당산계룡리슈빌3단지","area":49.99,"floor":5,"built":2014,"date":"2026-11-28","deposit":40000,"rent":100,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

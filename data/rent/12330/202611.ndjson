@@ -229,6 +229,7 @@
 {"lawd":"12330","umdNm":"쌍암동","jibun":"694-77","apt":"첨단벨루미체","area":160.53,"floor":17,"built":2025,"date":"2026-11-14","deposit":79000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"쌍암동","jibun":"694-77","apt":"첨단벨루미체","area":160.53,"floor":17,"built":2025,"date":"2026-11-14","deposit":82000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"산월동","jibun":"885-2","apt":"호반리젠시빌1","area":84.4,"floor":11,"built":2003,"date":"2026-11-14","deposit":3000,"rent":85,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12330","umdNm":"신가동","jibun":"1304","apt":"대방노블랜드","area":84.94,"floor":7,"built":2009,"date":"2026-11-15","deposit":28000,"rent":20,"term":"26.06~28.12","type":"갱신","rrr":null,"preDeposit":33000,"preRent":0}
 {"lawd":"12330","umdNm":"우산동","jibun":"1602-2","apt":"리버힐","area":49.86,"floor":3,"built":1992,"date":"2026-11-15","deposit":500,"rent":48,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"도산동","jibun":"1138-1","apt":"무등파크맨션","area":59.88,"floor":1,"built":1994,"date":"2026-11-15","deposit":500,"rent":45,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":1000,"preRent":40}
 {"lawd":"12330","umdNm":"장덕동","jibun":"1115","apt":"수완루아채","area":84.28,"floor":21,"built":2008,"date":"2026-11-15","deposit":27500,"rent":0,"term":"26.10~28.10","type":"갱신","rrr":null,"preDeposit":26000,"preRent":0}
@@ -240,6 +241,7 @@
 {"lawd":"12330","umdNm":"장덕동","jibun":"1044","apt":"광주수완6신완마을휴먼시아","area":46.9,"floor":15,"built":2010,"date":"2026-11-16","deposit":2860,"rent":16,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":2724,"preRent":15}
 {"lawd":"12330","umdNm":"장덕동","jibun":"1044","apt":"광주수완6신완마을휴먼시아","area":46.9,"floor":16,"built":2010,"date":"2026-11-16","deposit":2860,"rent":16,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":2724,"preRent":15}
 {"lawd":"12330","umdNm":"우산동","jibun":"1599-1","apt":"광주우산엘에이치1단지","area":36.44,"floor":11,"built":2019,"date":"2026-11-16","deposit":510,"rent":7,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":3204,"preRent":17}
+{"lawd":"12330","umdNm":"산정동","jibun":"1023","apt":"다사로움1단지","area":59.6,"floor":5,"built":2009,"date":"2026-11-16","deposit":4699,"rent":21,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":4562,"preRent":21}
 {"lawd":"12330","umdNm":"소촌동","jibun":"69-3","apt":"대덕무지개","area":59.88,"floor":8,"built":1993,"date":"2026-11-16","deposit":700,"rent":40,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"송정동","jibun":"593","apt":"모아","area":59.52,"floor":3,"built":1997,"date":"2026-11-16","deposit":2000,"rent":60,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"산월동","jibun":"882-1","apt":"부영1차","area":84.98,"floor":7,"built":2003,"date":"2026-11-16","deposit":22000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -429,6 +431,7 @@
 {"lawd":"12330","umdNm":"월계동","jibun":"869-2","apt":"광주첨단엘에이치3단지","area":16.8,"floor":4,"built":2020,"date":"2026-11-27","deposit":1687,"rent":9,"term":"26.11~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"우산동","jibun":"1611-3","apt":"광주하남엘에이치천년나무","area":36.02,"floor":14,"built":2019,"date":"2026-11-27","deposit":4684,"rent":6,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":4598,"preRent":7}
 {"lawd":"12330","umdNm":"산정동","jibun":"1023","apt":"다사로움1단지","area":49.31,"floor":9,"built":2009,"date":"2026-11-27","deposit":3088,"rent":18,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":2998,"preRent":18}
+{"lawd":"12330","umdNm":"신촌동","jibun":"826-1","apt":"대주파크빌","area":59.79,"floor":2,"built":2004,"date":"2026-11-27","deposit":4170,"rent":25,"term":"26.11~28.10","type":"갱신","rrr":null,"preDeposit":4170,"preRent":25}
 {"lawd":"12330","umdNm":"소촌동","jibun":"97-1","apt":"라인2차","area":59.9,"floor":8,"built":1997,"date":"2026-11-27","deposit":2000,"rent":40,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"산정동","jibun":"1056","apt":"부영애시앙2차","area":84.82,"floor":11,"built":2008,"date":"2026-11-27","deposit":5000,"rent":80,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"우산동","jibun":"1621","apt":"세계수영선수촌 중흥에스-클래스 센트럴","area":75.95,"floor":7,"built":2020,"date":"2026-11-27","deposit":24000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

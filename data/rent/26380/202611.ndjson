@@ -195,3 +195,4 @@
 {"lawd":"26380","umdNm":"하단동","jibun":"1161-2","apt":"가락타운1","area":84.93,"floor":18,"built":1992,"date":"2026-11-30","deposit":15000,"rent":35,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26380","umdNm":"다대동","jibun":"113-11","apt":"다대해송","area":52.11,"floor":12,"built":1991,"date":"2026-11-30","deposit":9000,"rent":17,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26380","umdNm":"신평동","jibun":"671","apt":"동매힐스","area":23.58,"floor":3,"built":2018,"date":"2026-11-30","deposit":1000,"rent":45,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"26380","umdNm":"당리동","jibun":"237-2","apt":"창신","area":62,"floor":5,"built":1985,"date":"2026-11-30","deposit":1000,"rent":20,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
