@@ -63,7 +63,7 @@
 | 2026-12-12 | 77 | 금리 지표 읽기 — 코픽스·금융채·기준금리, ECOS로 보기 | cofix-and-rates | loan | ref | 완료(cofix-and-rates) |
 | 2026-12-13 | 78 | 지역주택조합 — 구조와 통계로 보는 진행률 | regional-housing-association | future | none | 완료(regional-housing-association) |
 | 2026-12-14 | 79 | 같은 단지 안 가격 차이 — 층·향·동 격차 읽기 | floor-direction-premium | price | find | 완료(floor-direction-premium) |
-| 2026-12-15 | 80 | 2026년 바뀐 부동산 제도 정리 — 대출·세금·규제 한 장(규칙표 버전 기록·출처 그대로) | changes-2026-review | tax | calc | |
+| 2026-12-15 | 80 | 2026년 바뀐 부동산 제도 정리 — 대출·세금·규제 한 장(규칙표 버전 기록·출처 그대로) | changes-2026-review | tax | calc | 완료(changes-2026-review) |
 
 ## 이미 공개된 글(겹치지 않게 참고)
 
