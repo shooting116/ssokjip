@@ -8,7 +8,7 @@
     5.25,
     5.3
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "matchNow": true,
    "matchFuture": false,
    "src": "datago-u-loan-rate"
@@ -130,40 +130,22 @@
  "lastRun": "2026-12-14",
  "fails": {
   "nhuf_didimdol": {
-   "n": 8,
+   "n": 9,
    "since": "2026-12-08",
    "last": "2026-12-14",
    "why": "응답 이상(HTTP 406, 숫자 0개)"
   },
   "nhuf_newlywed": {
-   "n": 8,
+   "n": 9,
    "since": "2026-12-08",
    "last": "2026-12-14",
    "why": "응답 이상(HTTP 406, 숫자 0개)"
   },
   "nhuf_newborn": {
-   "n": 8,
+   "n": 9,
    "since": "2026-12-08",
    "last": "2026-12-14",
    "why": "응답 이상(HTTP 406, 숫자 0개)"
-  },
-  "hf_bogeumjari_rate": {
-   "n": 1,
-   "since": "2026-12-14",
-   "last": "2026-12-14",
-   "why": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "molit_news": {
-   "n": 1,
-   "since": "2026-12-14",
-   "last": "2026-12-14",
-   "why": "UND_ERR_CONNECT_TIMEOUT"
-  },
-  "fsc_news": {
-   "n": 1,
-   "since": "2026-12-14",
-   "last": "2026-12-14",
-   "why": "UND_ERR_CONNECT_TIMEOUT"
   }
  }
 }
