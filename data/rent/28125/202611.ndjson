@@ -86,5 +86,6 @@
 {"lawd":"28125","umdNm":"송림동","jibun":"228-1","apt":"삼익","area":78.4,"floor":3,"built":1979,"date":"2026-11-27","deposit":1000,"rent":60,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28125","umdNm":"송현동","jibun":"154","apt":"송현주공솔빛마을(154)","area":59.81,"floor":24,"built":2003,"date":"2026-11-27","deposit":19950,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":19000,"preRent":0}
 {"lawd":"28125","umdNm":"송림동","jibun":"339","apt":"풍림아이원","area":84.94,"floor":1,"built":2009,"date":"2026-11-28","deposit":3000,"rent":105,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"28125","umdNm":"송림동","jibun":"348","apt":"동인천역파크푸르지오","area":59.6,"floor":26,"built":2023,"date":"2026-11-30","deposit":16000,"rent":42,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28125","umdNm":"항동7가","jibun":"27-107","apt":"라이프비취1차","area":72.73,"floor":14,"built":1980,"date":"2026-11-30","deposit":1500,"rent":60,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28125","umdNm":"신흥동1가","jibun":"34-49","apt":"홈유레카","area":66.22,"floor":15,"built":2020,"date":"2026-11-30","deposit":20000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

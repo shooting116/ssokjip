@@ -124,6 +124,7 @@
 {"lawd":"41595","umdNm":"반월동","jibun":"944","apt":"에스케이뷰파크","area":84.98,"floor":1,"built":2015,"date":"2026-11-17","deposit":5250,"rent":158,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41595","umdNm":"병점동","jibun":"809","apt":"주공1단지","area":59.8,"floor":3,"built":1997,"date":"2026-11-17","deposit":2000,"rent":84,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":2000,"preRent":80}
 {"lawd":"41595","umdNm":"기산동","jibun":"468","apt":"행복마을 참누리 에듀파크(114동-120동)","area":84.91,"floor":13,"built":2006,"date":"2026-11-17","deposit":10000,"rent":100,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41595","umdNm":"병점동","jibun":"817","apt":"병점역센트럴허브시티","area":84.93,"floor":13,"built":2004,"date":"2026-11-18","deposit":3000,"rent":140,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":3000,"preRent":135}
 {"lawd":"41595","umdNm":"능동","jibun":"1041","apt":"서동탄역우남퍼스트빌아파트","area":84.21,"floor":2,"built":2003,"date":"2026-11-18","deposit":23000,"rent":0,"term":"26.11~27.01","type":"갱신","rrr":null,"preDeposit":23000,"preRent":0}
 {"lawd":"41595","umdNm":"반월동","jibun":"860","apt":"신영통현대3차","area":84.93,"floor":9,"built":2001,"date":"2026-11-18","deposit":1000,"rent":150,"term":"26.12~27.12","type":"갱신","rrr":null,"preDeposit":1000,"preRent":120}
 {"lawd":"41595","umdNm":"병점동","jibun":"849","apt":"안화동마을주공7단지","area":51.72,"floor":12,"built":2004,"date":"2026-11-18","deposit":26000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

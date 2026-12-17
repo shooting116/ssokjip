@@ -376,6 +376,7 @@
 {"lawd":"41173","umdNm":"호계동","jibun":"1338","apt":"평촌트리지아","area":74.9,"floor":4,"built":2024,"date":"2026-11-14","deposit":70000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"호계동","jibun":"1338","apt":"평촌트리지아","area":74.9,"floor":7,"built":2024,"date":"2026-11-14","deposit":57750,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":55000,"preRent":0}
 {"lawd":"41173","umdNm":"호계동","jibun":"1338","apt":"평촌트리지아","area":84.98,"floor":16,"built":2024,"date":"2026-11-14","deposit":88000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41173","umdNm":"관양동","jibun":"1586-5","apt":"한가람(삼성)","area":84.93,"floor":11,"built":1995,"date":"2026-11-14","deposit":45000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"관양동","jibun":"1589-1","apt":"한가람(신라)","area":38.33,"floor":12,"built":1992,"date":"2026-11-14","deposit":23000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"관양동","jibun":"1586","apt":"한가람(한양)","area":41.09,"floor":6,"built":1995,"date":"2026-11-14","deposit":21000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":20000,"preRent":0}
 {"lawd":"41173","umdNm":"호계동","jibun":"972-6","apt":"한솔","area":49.62,"floor":5,"built":2016,"date":"2026-11-14","deposit":2000,"rent":100,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -429,6 +430,7 @@
 {"lawd":"41173","umdNm":"관양동","jibun":"1588","apt":"공작아파트","area":37.85,"floor":13,"built":1993,"date":"2026-11-17","deposit":21000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":20000,"preRent":0}
 {"lawd":"41173","umdNm":"비산동","jibun":"1102","apt":"관악","area":84.95,"floor":8,"built":1992,"date":"2026-11-17","deposit":40425,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":38500,"preRent":0}
 {"lawd":"41173","umdNm":"비산동","jibun":"1102-7","apt":"관악성원","area":40.88,"floor":4,"built":1992,"date":"2026-11-17","deposit":4000,"rent":85,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41173","umdNm":"비산동","jibun":"1102-7","apt":"관악성원","area":49.68,"floor":11,"built":1992,"date":"2026-11-17","deposit":30000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"평촌동","jibun":"932-7","apt":"꿈마을현대","area":101.52,"floor":1,"built":1993,"date":"2026-11-17","deposit":70000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":70000,"preRent":0}
 {"lawd":"41173","umdNm":"관양동","jibun":"1398","apt":"뉴골든","area":63.18,"floor":2,"built":1986,"date":"2026-11-17","deposit":23000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":22000,"preRent":0}
 {"lawd":"41173","umdNm":"관양동","jibun":"1651","apt":"동편마을(3단지)","area":84.97,"floor":15,"built":2012,"date":"2026-11-17","deposit":10000,"rent":240,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -453,6 +455,7 @@
 {"lawd":"41173","umdNm":"호계동","jibun":"1359","apt":"e편한세상평촌어반밸리","area":84.96,"floor":6,"built":2026,"date":"2026-11-17","deposit":65000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"관양동","jibun":"1587","apt":"공작럭키","area":49.8,"floor":8,"built":1993,"date":"2026-11-18","deposit":34000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"비산동","jibun":"1102","apt":"관악","area":71.18,"floor":5,"built":1992,"date":"2026-11-18","deposit":33000,"rent":8,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":33000,"preRent":0}
+{"lawd":"41173","umdNm":"호계동","jibun":"959-20","apt":"루미에르","area":59.36,"floor":8,"built":2017,"date":"2026-11-18","deposit":29000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":28000,"preRent":0}
 {"lawd":"41173","umdNm":"호계동","jibun":"1052-5","apt":"목련우성5","area":41.85,"floor":14,"built":1993,"date":"2026-11-18","deposit":25000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":24000,"preRent":0}
 {"lawd":"41173","umdNm":"비산동","jibun":"425","apt":"삼성래미안","area":84.92,"floor":11,"built":2003,"date":"2026-11-18","deposit":60000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"호계동","jibun":"1121","apt":"샘마을한양","area":88.73,"floor":4,"built":1993,"date":"2026-11-18","deposit":55000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -552,6 +555,7 @@
 {"lawd":"41173","umdNm":"평촌동","jibun":"1001","apt":"힐스테이트인덕원역베르텍스","area":63.98,"floor":26,"built":2024,"date":"2026-11-21","deposit":50400,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":48000,"preRent":0}
 {"lawd":"41173","umdNm":"호계동","jibun":"971-1","apt":"DYtown","area":18.97,"floor":6,"built":2014,"date":"2026-11-21","deposit":500,"rent":55,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"호계동","jibun":"1287","apt":"평촌더샵아이파크","area":59.8,"floor":18,"built":2019,"date":"2026-11-22","deposit":36750,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":35000,"preRent":0}
+{"lawd":"41173","umdNm":"호계동","jibun":"1338","apt":"평촌트리지아","area":74.9,"floor":17,"built":2024,"date":"2026-11-22","deposit":48000,"rent":10,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":48000,"preRent":0}
 {"lawd":"41173","umdNm":"관양동","jibun":"1587-5","apt":"공작성일","area":39.6,"floor":5,"built":1993,"date":"2026-11-23","deposit":3000,"rent":90,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"비산동","jibun":"1102-7","apt":"관악성원","area":33.74,"floor":7,"built":1992,"date":"2026-11-23","deposit":1000,"rent":71,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":1000,"preRent":63}
 {"lawd":"41173","umdNm":"호계동","jibun":"1279","apt":"금정역호계푸르지오","area":59.94,"floor":10,"built":2015,"date":"2026-11-23","deposit":37800,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":36000,"preRent":0}
@@ -684,6 +688,7 @@
 {"lawd":"41173","umdNm":"평촌동","jibun":"1001","apt":"힐스테이트인덕원역베르텍스","area":85,"floor":13,"built":2024,"date":"2026-11-27","deposit":55000,"rent":120,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"관양동","jibun":"1587-5","apt":"공작성일","area":39.6,"floor":14,"built":1993,"date":"2026-11-28","deposit":25000,"rent":0,"term":"27.01~27.12","type":"갱신","rrr":null,"preDeposit":20000,"preRent":0}
 {"lawd":"41173","umdNm":"관양동","jibun":"1588","apt":"공작아파트","area":60,"floor":15,"built":1993,"date":"2026-11-28","deposit":28800,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41173","umdNm":"평촌동","jibun":"314","apt":"귀인마을현대홈타운","area":80.37,"floor":15,"built":2002,"date":"2026-11-28","deposit":73500,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":70000,"preRent":0}
 {"lawd":"41173","umdNm":"평촌동","jibun":"314","apt":"귀인마을현대홈타운","area":80.37,"floor":23,"built":2002,"date":"2026-11-28","deposit":90000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41173","umdNm":"호계동","jibun":"813","apt":"대림e-편한세상","area":84.85,"floor":9,"built":2003,"date":"2026-11-28","deposit":26250,"rent":63,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":25000,"preRent":60}
 {"lawd":"41173","umdNm":"관양동","jibun":"1651","apt":"동편마을(3단지)","area":74.96,"floor":15,"built":2012,"date":"2026-11-28","deposit":62000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -699,6 +704,7 @@
 {"lawd":"41173","umdNm":"호계동","jibun":"1052-5","apt":"목련우성5","area":58.44,"floor":17,"built":1993,"date":"2026-11-28","deposit":10000,"rent":120,"term":"27.01~27.02","type":"갱신","rrr":null,"preDeposit":10000,"preRent":85}
 {"lawd":"41173","umdNm":"호계동","jibun":"1057","apt":"무궁화경남","area":85,"floor":1,"built":1994,"date":"2026-11-28","deposit":48300,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":46000,"preRent":0}
 {"lawd":"41173","umdNm":"비산동","jibun":"576-7","apt":"비산힐스테이트","area":59.98,"floor":20,"built":2005,"date":"2026-11-28","deposit":40000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41173","umdNm":"비산동","jibun":"425","apt":"삼성래미안","area":114.61,"floor":7,"built":2003,"date":"2026-11-28","deposit":10000,"rent":170,"term":"26.10~28.10","type":"갱신","rrr":"사용","preDeposit":10000,"preRent":160}
 {"lawd":"41173","umdNm":"비산동","jibun":"1101-2","apt":"샛별마을한양4-1","area":35.1,"floor":14,"built":1993,"date":"2026-11-28","deposit":8000,"rent":45,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":8000,"preRent":40}
 {"lawd":"41173","umdNm":"비산동","jibun":"1101-2","apt":"샛별마을한양4-1","area":42.62,"floor":7,"built":1993,"date":"2026-11-28","deposit":22000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":21000,"preRent":0}
 {"lawd":"41173","umdNm":"비산동","jibun":"1101-2","apt":"샛별마을한양4-1","area":42.62,"floor":7,"built":1993,"date":"2026-11-28","deposit":25000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

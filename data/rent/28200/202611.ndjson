@@ -72,8 +72,10 @@
 {"lawd":"28200","umdNm":"만수동","jibun":"1044","apt":"만수뉴서울아파트","area":34.65,"floor":13,"built":1992,"date":"2026-11-05","deposit":1000,"rent":50,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"만수동","jibun":"29","apt":"만수주공2단지","area":54.9,"floor":3,"built":1987,"date":"2026-11-05","deposit":2000,"rent":70,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"만수동","jibun":"17","apt":"만수주공5단지","area":32.39,"floor":14,"built":1987,"date":"2026-11-05","deposit":7000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"28200","umdNm":"만수동","jibun":"17","apt":"만수주공5단지","area":41.3,"floor":11,"built":1987,"date":"2026-11-05","deposit":500,"rent":60,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"간석동","jibun":"609","apt":"우성2","area":57.86,"floor":4,"built":1992,"date":"2026-11-05","deposit":13000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"서창동","jibun":"744","apt":"인천서창엘에에치14단지","area":16.66,"floor":5,"built":2020,"date":"2026-11-05","deposit":2328,"rent":6,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":1728,"preRent":9}
+{"lawd":"28200","umdNm":"만수동","jibun":"1113","apt":"주공11단지","area":59.96,"floor":5,"built":1997,"date":"2026-11-05","deposit":2000,"rent":70,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"만수동","jibun":"1115-1","apt":"포레시안","area":46.89,"floor":4,"built":2011,"date":"2026-11-05","deposit":20000,"rent":0,"term":"26.12~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"논현동","jibun":"577","apt":"풍림","area":59.7,"floor":10,"built":2000,"date":"2026-11-05","deposit":21000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"구월동","jibun":"1636","apt":"한화포레나인천구월","area":59.99,"floor":28,"built":2023,"date":"2026-11-05","deposit":31000,"rent":0,"term":"26.12~27.01","type":"갱신","rrr":null,"preDeposit":31000,"preRent":0}
@@ -254,6 +256,7 @@
 {"lawd":"28200","umdNm":"서창동","jibun":"640","apt":"청광플러스원아파트","area":84.99,"floor":7,"built":2017,"date":"2026-11-17","deposit":35000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":34000,"preRent":0}
 {"lawd":"28200","umdNm":"남촌동","jibun":"571-1","apt":"청호","area":59.55,"floor":5,"built":1991,"date":"2026-11-17","deposit":500,"rent":43,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"간석동","jibun":"248-4","apt":"코지빌비","area":19.18,"floor":8,"built":2012,"date":"2026-11-17","deposit":500,"rent":45,"term":"26.12~27.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"28200","umdNm":"만수동","jibun":"1123","apt":"하우스토리만수","area":59.98,"floor":17,"built":2020,"date":"2026-11-17","deposit":28000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":28000,"preRent":0}
 {"lawd":"28200","umdNm":"구월동","jibun":"1636","apt":"한화포레나인천구월","area":59.99,"floor":17,"built":2023,"date":"2026-11-17","deposit":31000,"rent":0,"term":"26.11~29.11","type":"갱신","rrr":"사용","preDeposit":30000,"preRent":0}
 {"lawd":"28200","umdNm":"간석동","jibun":"900-153","apt":"현대홈타운(900-153)","area":105.14,"floor":14,"built":2003,"date":"2026-11-17","deposit":5000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":5000,"preRent":0}
 {"lawd":"28200","umdNm":"구월동","jibun":"1551","apt":"구월아시아드선수촌7단지","area":26.44,"floor":8,"built":2023,"date":"2026-11-18","deposit":3891,"rent":15,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -407,6 +410,7 @@
 {"lawd":"28200","umdNm":"논현동","jibun":"599-1","apt":"주공14단지(등대마을)","area":39.79,"floor":12,"built":2006,"date":"2026-11-24","deposit":4572,"rent":11,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":1973,"preRent":22}
 {"lawd":"28200","umdNm":"구월동","jibun":"1486","apt":"구월아시아드선수촌1단지","area":59.57,"floor":8,"built":2015,"date":"2026-11-25","deposit":5000,"rent":115,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"구월동","jibun":"1551","apt":"구월아시아드선수촌7단지","area":26.44,"floor":6,"built":2023,"date":"2026-11-25","deposit":991,"rent":24,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":882,"preRent":21}
+{"lawd":"28200","umdNm":"구월동","jibun":"23","apt":"구월힐스테이트1단지","area":75.3,"floor":1,"built":2007,"date":"2026-11-25","deposit":3000,"rent":160,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"간석동","jibun":"501","apt":"극동","area":50.93,"floor":10,"built":1989,"date":"2026-11-25","deposit":20000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"만수동","jibun":"1048","apt":"금호타운","area":101.88,"floor":9,"built":1992,"date":"2026-11-25","deposit":30000,"rent":0,"term":"27.04~29.04","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"28200","umdNm":"논현동","jibun":"810","apt":"논현푸르지오 더퍼스트","area":61.87,"floor":25,"built":2019,"date":"2026-11-25","deposit":34600,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":33000,"preRent":0}

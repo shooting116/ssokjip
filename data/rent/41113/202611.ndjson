@@ -54,6 +54,7 @@
 {"lawd":"41113","umdNm":"금곡동","jibun":"861","apt":"LH수원당수2단지","area":44.49,"floor":19,"built":2024,"date":"2026-11-04","deposit":10624,"rent":18,"term":"26.07~28.08","type":"갱신","rrr":null,"preDeposit":7524,"preRent":33}
 {"lawd":"41113","umdNm":"권선동","jibun":"1020-3","apt":"SONOHEIM","area":17.82,"floor":12,"built":2022,"date":"2026-11-04","deposit":14500,"rent":13,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41113","umdNm":"세류동","jibun":"1248","apt":"녹턴","area":79.72,"floor":7,"built":2006,"date":"2026-11-05","deposit":5000,"rent":120,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41113","umdNm":"권선동","jibun":"1238","apt":"삼천리2차","area":59.96,"floor":2,"built":1996,"date":"2026-11-05","deposit":26000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41113","umdNm":"권선동","jibun":"1238","apt":"삼천리2차","area":59.96,"floor":8,"built":1996,"date":"2026-11-05","deposit":5000,"rent":75,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":5000,"preRent":70}
 {"lawd":"41113","umdNm":"구운동","jibun":"462","apt":"삼환","area":84.9,"floor":9,"built":1991,"date":"2026-11-05","deposit":4000,"rent":80,"term":"26.11~27.09","type":"갱신","rrr":null,"preDeposit":4000,"preRent":80}
 {"lawd":"41113","umdNm":"권선동","jibun":"1355","apt":"수원아이파크시티5단지","area":59.96,"floor":13,"built":2015,"date":"2026-11-05","deposit":3000,"rent":140,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
