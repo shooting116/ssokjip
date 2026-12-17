@@ -61,6 +61,7 @@
 {"lawd":"26200","umdNm":"봉래동4가","jibun":"300","apt":"영도유림","area":59.99,"floor":10,"built":1996,"date":"2026-11-24","deposit":8500,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26200","umdNm":"동삼동","jibun":"510-11","apt":"절영아파트(215동-217동)","area":46.27,"floor":9,"built":1995,"date":"2026-11-24","deposit":1000,"rent":45,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26200","umdNm":"청학동","jibun":"536","apt":"영도신도브래뉴","area":84.96,"floor":18,"built":2009,"date":"2026-11-25","deposit":24150,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":23000,"preRent":0}
+{"lawd":"26200","umdNm":"동삼동","jibun":"1195","apt":"오션라이프에일린의뜰1단지","area":38.5,"floor":5,"built":2024,"date":"2026-11-25","deposit":2500,"rent":63,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26200","umdNm":"동삼동","jibun":"1195","apt":"오션라이프에일린의뜰1단지","area":38.5,"floor":8,"built":2024,"date":"2026-11-25","deposit":2800,"rent":72,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26200","umdNm":"동삼동","jibun":"510-11","apt":"절영아파트(215동-217동)","area":46.27,"floor":10,"built":1995,"date":"2026-11-25","deposit":1000,"rent":40,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"26200","umdNm":"동삼동","jibun":"1124","apt":"함지그린","area":57.09,"floor":17,"built":1994,"date":"2026-11-25","deposit":11850,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":13500,"preRent":0}
