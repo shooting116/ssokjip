@@ -25,13 +25,22 @@ const PAGES = [
   // → 공공데이터포털의 주금공 공식 API로 본다. API는 u-보금자리론 10·15·20·30년만 준다 → 규칙표도 u_t의 그 네 만기와 비교한다.
   //   아낌e(u−0.10%p)와 40·50년은 직접 보이지 않는다. src가 바뀌면 지난 기록과 비교하지 않고 기준선부터 다시 잡는다.
   { key: 'hf_bogeumjari_rate', name: '보금자리론 금리(주금공 공공데이터 API)', url: 'https://www.data.go.kr/data/15082039/openapi.do', src: 'datago-u-loan-rate', api: hfRateApi, rules: (r) => { const t = r.policy.products.bogeumjari.rate_table; return HF_API_TERMS.map((y) => t.u_t[t.terms.indexOf(y)]).filter((v) => v != null); } },
-  // [시험] 디딤돌대출 금리 — 공공데이터포털의 주금공 공식 API. 어떤 소득 구간·만기를 주는지 --probe로 먼저 확인한다
-  { key: 'hf_didimdol_rate', name: '디딤돌대출 금리(주금공 공공데이터 API)', url: 'https://www.data.go.kr/data/15082028/openapi.do', src: 'datago-didimdol-loan-rate', api: didimdolRateApi, rules: (r) => r.policy.products.didimdol.rate_table.rows.flat() },
+  // 디딤돌대출 금리 — 공공데이터포털의 주금공 공식 API(기금 누리집이 2026-12-08부터 자동 접속을 406으로 거절해서 추가).
+  //   API는 소득 세 구간(2천·4천·6천만 원 이하로 표기) × 10·15·20·30년 12칸만 준다 → 규칙표 금리표의 아래 세 구간 12칸과 비교한다
+  //   (2026-12-18 확인: 12칸 모두 규칙표와 같음. 규칙표의 맨 위 구간(7천 초과~8.5천만 원)은 여기서 보이지 않는다).
+  //   신혼부부 전용·신생아 특례는 공식 API가 없다 → 이 숫자가 바뀌면 그 둘도 사람이 확인하도록 알림에 덧붙인다(also).
+  { key: 'hf_didimdol_rate', name: '디딤돌대출 금리(주금공 공공데이터 API)', url: 'https://www.data.go.kr/data/15082028/openapi.do', src: 'datago-didimdol-loan-rate', api: didimdolRateApi, also: '신혼부부 전용·신생아 특례 금리표는 자동으로 읽지 못합니다 — 같이 확인이 필요합니다', rules: (r) => r.policy.products.didimdol.rate_table.rows.slice(0, DIDIMDOL_API_BANDS).flat() },
   // 기금 소개 페이지는 표 전체가 아니라 '최저~최고'만 글자로 노출한다 → 규칙표도 최저·최고 두 값으로 비교
-  { key: 'nhuf_didimdol', name: '디딤돌대출(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030101.jsp', rules: (r) => minmax(r.policy.products.didimdol.rate_table.rows.flat()) },
-  { key: 'nhuf_newlywed', name: '신혼부부 전용 구입자금(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030601.jsp', rules: (r) => minmax(r.policy.products.newlywed_first.rate_table.rows.flat()) },
-  { key: 'nhuf_newborn', name: '신생아 특례(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030801.jsp', rules: (r) => minmax(r.policy.products.newborn.rate_table.rows.flat()) },
+  // 2026-12-08부터 406으로 읽지 못한다. 막힌 것이 풀리면 다시 읽도록 목록에 남겨 두되(quiet), 같은 실패 경고는 드물게만 다시 알린다(아래 failed 참고)
+  { key: 'nhuf_didimdol', name: '디딤돌대출(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030101.jsp', quiet: true, rules: (r) => minmax(r.policy.products.didimdol.rate_table.rows.flat()) },
+  { key: 'nhuf_newlywed', name: '신혼부부 전용 구입자금(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030601.jsp', quiet: true, rules: (r) => minmax(r.policy.products.newlywed_first.rate_table.rows.flat()) },
+  { key: 'nhuf_newborn', name: '신생아 특례(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030801.jsp', quiet: true, rules: (r) => minmax(r.policy.products.newborn.rate_table.rows.flat()) },
 ];
+/** 디딤돌 API가 주는 소득 구간 수(낮은 쪽부터). 규칙표 didimdol.rate_table.rows의 앞쪽 이만큼과 비교한다 */
+const DIDIMDOL_API_BANDS = 3;
+/** 다시 알리는 간격(연속 실패 횟수): 보통 5번마다, quiet 소스는 14번마다(하루 2번 실행 기준 약 주 1회) */
+const FAIL_REPEAT = 5, FAIL_REPEAT_QUIET = 14;
+const QUIET_KEYS = new Set(PAGES.filter((p) => p.quiet).map((p) => p.key));
 // 보도자료 — 국토부 누리집은 해외(GitHub) IP에서 리다이렉트 루프, 기금 공지는 406이라 뺐다. 국토부·금융위는 정책브리핑(korea.kr) 부처별 목록으로 본다.
 // 주금공 보도자료 목록(/ko/sub05/sub05_04_05.do)은 2026-11-30 무렵 누리집이 바뀌며 읽을 수 없게 되어 뺐다(공식 API에 보도자료는 없다). 금리 변경은 위 API로 잡는다.
 const NEWS = [
@@ -186,13 +195,14 @@ async function main() {
   const state = existsSync(STATE) ? JSON.parse(readFileSync(STATE, 'utf8')) : { pages: {}, news: {} };
   state.fails ??= {};   // 소스별 연속 읽기 실패 횟수. 읽기에 성공하면 지운다
   const warns = [];
-  /** 읽기 실패 기록. 2번 연속이면 알리고, 그 뒤로는 5번마다 다시 알린다(매일 같은 경고가 쌓이지 않게) */
+  /** 읽기 실패 기록. 2번 연속이면 알리고, 그 뒤로는 5번마다(quiet 소스는 14번마다) 다시 알린다(매일 같은 경고가 쌓이지 않게) */
   const failed = (key, name, why) => {
     note(`${name} 실패: ${why}`);
     if (probe) return;
     const n = (state.fails[key]?.n ?? 0) + 1;
     state.fails[key] = { n, since: state.fails[key]?.since ?? today, last: today, why };
-    if (n >= 2 && (n - 2) % 5 === 0) warns.push({ name: name.replace(/\(.*?\)/g, ''), n, since: state.fails[key].since });
+    const every = QUIET_KEYS.has(key) ? FAIL_REPEAT_QUIET : FAIL_REPEAT;
+    if (n >= 2 && (n - 2) % every === 0) warns.push({ name: name.replace(/\(.*?\)/g, ''), n, since: state.fails[key].since });
   };
   const ok = (key) => { if (!probe) delete state.fails[key]; };
   const rulesAll = loadRulesAll();
@@ -218,11 +228,11 @@ async function main() {
       if (prev && prev.fp !== fp) {
         needApply = true;
         const gone = prev.nums.filter((v) => !nums.includes(v)), added = nums.filter((v) => !prev.nums.includes(v));
-        alerts.push(`▶ ${p.name} 숫자 변경: 빠짐 ${uniq(gone).slice(0, 8).join(' ') || '-'} / 새로 ${uniq(added).slice(0, 8).join(' ') || '-'} · 규칙표 ${matchNow ? '일치' : matchFuture ? '예정판과 일치' : '불일치 → 확인 필요'}`);
+        alerts.push(`▶ ${p.name} 숫자 변경: 빠짐 ${uniq(gone).slice(0, 8).join(' ') || '-'} / 새로 ${uniq(added).slice(0, 8).join(' ') || '-'} · 규칙표 ${matchNow ? '일치' : matchFuture ? '예정판과 일치' : '불일치 → 확인 필요'}${p.also ? ` · ${p.also}` : ''}`);
         drafts[p.key] = { page: p.url, checked: today, numbers: nums, previous: prev.nums, rules_now: ruleNow, rules_future: ruleFuture };
       } else if (!prev && !matchNow && !matchFuture) {
         needApply = true;
-        alerts.push(`▶ ${p.name}: 규칙표 금리(${fmt(ruleNow)})가 페이지에 안 보임 → 표가 바뀌었는지 확인`);
+        alerts.push(`▶ ${p.name}: 규칙표 금리(${fmt(ruleNow)})가 페이지에 안 보임 → 표가 바뀌었는지 확인${p.also ? ` · ${p.also}` : ''}`);
       }
       state.pages[p.key] = { fp, nums, checked: today, matchNow, matchFuture, ...(p.src ? { src: p.src } : {}) };
     } catch (e) { failed(p.key, p.name, String(e?.cause?.code ?? e.message).slice(0, 80)); }

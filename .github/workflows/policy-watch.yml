@@ -30,7 +30,7 @@ jobs:
       - name: 감시 + 알림
         id: watch
         env:
-          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}   # 주금공 u-보금자리론 금리 API
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}   # 주금공 보금자리론·디딤돌 금리 API
           KAKAO_REST_KEY: ${{ secrets.KAKAO_REST_KEY }}
           KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
           KAKAO_JS_KEY: ${{ secrets.KAKAO_JS_KEY }}
