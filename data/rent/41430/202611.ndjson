@@ -12,6 +12,7 @@
 {"lawd":"41430","umdNm":"학의동","jibun":"1150","apt":"의왕백운 해링턴 플레이스 1단지","area":84.94,"floor":12,"built":2019,"date":"2026-11-03","deposit":47000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41430","umdNm":"내손동","jibun":"844","apt":"인덕원 센트럴 자이 1단지","area":84.98,"floor":12,"built":2009,"date":"2026-11-03","deposit":65000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":60000,"preRent":0}
 {"lawd":"41430","umdNm":"오전동","jibun":"27-1","apt":"한진해모로","area":84.93,"floor":21,"built":2004,"date":"2026-11-03","deposit":35000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":32000,"preRent":0}
+{"lawd":"41430","umdNm":"오전동","jibun":"28","apt":"대명구름채","area":84.82,"floor":5,"built":2004,"date":"2026-11-04","deposit":10000,"rent":150,"term":"26.11~29.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41430","umdNm":"내손동","jibun":"414","apt":"삼성래미안","area":79.22,"floor":7,"built":2001,"date":"2026-11-04","deposit":53000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41430","umdNm":"고천동","jibun":"544","apt":"오봉산마을1단지","area":36.77,"floor":6,"built":2020,"date":"2026-11-04","deposit":8628,"rent":11,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":5976,"preRent":24}
 {"lawd":"41430","umdNm":"고천동","jibun":"544","apt":"오봉산마을1단지","area":44.56,"floor":12,"built":2020,"date":"2026-11-04","deposit":9649,"rent":13,"term":"26.11~28.10","type":"갱신","rrr":null,"preDeposit":6965,"preRent":29}
@@ -212,6 +213,7 @@
 {"lawd":"41430","umdNm":"오전동","jibun":"849","apt":"동백","area":84.94,"floor":12,"built":1995,"date":"2026-11-23","deposit":35000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41430","umdNm":"고천동","jibun":"544","apt":"오봉산마을1단지","area":21.98,"floor":6,"built":2020,"date":"2026-11-23","deposit":5336,"rent":6,"term":"26.10~28.12","type":"갱신","rrr":null,"preDeposit":3636,"preRent":15}
 {"lawd":"41430","umdNm":"고천동","jibun":"544","apt":"오봉산마을1단지","area":36.77,"floor":1,"built":2020,"date":"2026-11-23","deposit":10220,"rent":11,"term":"26.10~28.12","type":"갱신","rrr":null,"preDeposit":6920,"preRent":28}
+{"lawd":"41430","umdNm":"내손동","jibun":"844","apt":"인덕원 센트럴 자이 2단지","area":137.83,"floor":18,"built":2009,"date":"2026-11-23","deposit":28500,"rent":200,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":25000,"preRent":200}
 {"lawd":"41430","umdNm":"포일동","jibun":"441-2","apt":"인덕원삼호","area":84.99,"floor":9,"built":1991,"date":"2026-11-23","deposit":47000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":42000,"preRent":0}
 {"lawd":"41430","umdNm":"내손동","jibun":"846","apt":"의왕내손e편한세상","area":59.71,"floor":1,"built":2012,"date":"2026-11-24","deposit":0,"rent":164,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":0,"preRent":157}
 {"lawd":"41430","umdNm":"내손동","jibun":"846","apt":"의왕내손e편한세상","area":84.92,"floor":1,"built":2012,"date":"2026-11-24","deposit":63000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -263,6 +265,7 @@
 {"lawd":"41430","umdNm":"내손동","jibun":"846","apt":"의왕내손e편한세상","area":127.96,"floor":18,"built":2012,"date":"2026-11-30","deposit":20000,"rent":250,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41430","umdNm":"내손동","jibun":"846","apt":"의왕내손e편한세상","area":127.96,"floor":19,"built":2012,"date":"2026-11-30","deposit":78000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":75000,"preRent":0}
 {"lawd":"41430","umdNm":"학의동","jibun":"1126","apt":"의왕백운 해링턴 플레이스 4단지","area":84.94,"floor":6,"built":2019,"date":"2026-11-30","deposit":57700,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":55000,"preRent":0}
+{"lawd":"41430","umdNm":"내손동","jibun":"844","apt":"인덕원 센트럴 자이 1단지","area":84.98,"floor":1,"built":2009,"date":"2026-11-30","deposit":53000,"rent":11,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":53000,"preRent":0}
 {"lawd":"41430","umdNm":"포일동","jibun":"518","apt":"인덕원동아에코빌","area":84.99,"floor":3,"built":2001,"date":"2026-11-30","deposit":5000,"rent":210,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41430","umdNm":"포일동","jibun":"441-2","apt":"인덕원삼호","area":84.99,"floor":2,"built":1991,"date":"2026-11-30","deposit":40000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":40000,"preRent":0}
 {"lawd":"41430","umdNm":"내손동","jibun":"861","apt":"인덕원자이SKVIEW","area":59.99,"floor":22,"built":2026,"date":"2026-11-30","deposit":20000,"rent":160,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
