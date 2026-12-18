@@ -25,6 +25,8 @@ const PAGES = [
   // → 공공데이터포털의 주금공 공식 API로 본다. API는 u-보금자리론 10·15·20·30년만 준다 → 규칙표도 u_t의 그 네 만기와 비교한다.
   //   아낌e(u−0.10%p)와 40·50년은 직접 보이지 않는다. src가 바뀌면 지난 기록과 비교하지 않고 기준선부터 다시 잡는다.
   { key: 'hf_bogeumjari_rate', name: '보금자리론 금리(주금공 공공데이터 API)', url: 'https://www.data.go.kr/data/15082039/openapi.do', src: 'datago-u-loan-rate', api: hfRateApi, rules: (r) => { const t = r.policy.products.bogeumjari.rate_table; return HF_API_TERMS.map((y) => t.u_t[t.terms.indexOf(y)]).filter((v) => v != null); } },
+  // [시험] 디딤돌대출 금리 — 공공데이터포털의 주금공 공식 API. 어떤 소득 구간·만기를 주는지 --probe로 먼저 확인한다
+  { key: 'hf_didimdol_rate', name: '디딤돌대출 금리(주금공 공공데이터 API)', url: 'https://www.data.go.kr/data/15082028/openapi.do', src: 'datago-didimdol-loan-rate', api: didimdolRateApi, rules: (r) => r.policy.products.didimdol.rate_table.rows.flat() },
   // 기금 소개 페이지는 표 전체가 아니라 '최저~최고'만 글자로 노출한다 → 규칙표도 최저·최고 두 값으로 비교
   { key: 'nhuf_didimdol', name: '디딤돌대출(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030101.jsp', rules: (r) => minmax(r.policy.products.didimdol.rate_table.rows.flat()) },
   { key: 'nhuf_newlywed', name: '신혼부부 전용 구입자금(주택도시기금)', url: 'https://nhuf.molit.go.kr/FP/FP05/FP0503/FP05030601.jsp', rules: (r) => minmax(r.policy.products.newlywed_first.rate_table.rows.flat()) },
@@ -69,6 +71,40 @@ async function hfRateApi() {
   }
   if (probe) note(`주금공 API 행 ${items.length}개 · 필드: ${Object.keys(items[0] ?? {}).join(',')} · 적용일(최근 5개): ${items.map((o) => String(o.applyDy ?? '')).sort().slice(-5).join(' ')}`);
   return { status: 200, html: hfRateText(items, today) };
+}
+/** 디딤돌 API 한 행에서 금리 칸을 꺼낸다. 필드 이름은 interest_{만기}y_{소득 상한(만원)} 꼴(예: interest_10y_2000) */
+function didimdolCells(o) {
+  return Object.entries(o)
+    .map(([k, v]) => { const m = /^interest_?(\d+)y_?(\d+)$/i.exec(k); return m ? { y: Number(m[1]), band: Number(m[2]), v: Number(v) } : null; })
+    .filter((c) => c && Number.isFinite(c.v) && c.v > 0)
+    .sort((a, b) => a.band - b.band || a.y - b.y);
+}
+/** 보금자리론과 같은 방식: 지금 적용 중인 행(적용일이 오늘 이전인 것 중 가장 최근)과 적용 예정 행만 한 줄 글로. 지난 금리는 넣지 않는다 */
+function didimdolRateText(items, todayYmd) {
+  const rows = items
+    .map((o) => ({ dy: String(o.applyDy ?? '').replace(/\D/g, '').slice(0, 8), cells: didimdolCells(o) }))
+    .filter((x) => x.dy.length === 8 && x.cells.length)
+    .sort((a, b) => a.dy.localeCompare(b.dy));
+  const t = todayYmd.replace(/\D/g, '');
+  const now = rows.filter((x) => x.dy <= t).at(-1), next = rows.filter((x) => x.dy > t);
+  const line = (x) => `적용일 ${x.dy.slice(0, 4)}-${x.dy.slice(4, 6)}-${x.dy.slice(6)}: ${x.cells.map((c) => `소득 ${c.band}만원 이하 ${c.y}년 ${c.v.toFixed(2)}%`).join(' ')}`;
+  return [now, ...next].filter(Boolean).map(line).join(' / ');
+}
+/** 공공데이터포털 「한국주택금융공사_디딤돌대출금리정보」. 키는 DATA_GO_KR_KEY(환경변수), 주소·키는 로그에 찍지 않는다 */
+async function didimdolRateApi() {
+  const base = `https://apis.data.go.kr/B551408/didimdol-loan-rate/didimdol-info?serviceKey=${serviceKey()}&dataType=JSON&numOfRows=100`;
+  const items = [];
+  for (let page = 1; page <= 30; page++) {
+    const res = await getXml(`${base}&pageNo=${page}`);
+    items.push(...res.items);
+    if (!res.items.length || items.length >= res.totalCount) break;
+  }
+  if (probe) {
+    const byDy = [...items].sort((a, b) => String(a.applyDy ?? '').localeCompare(String(b.applyDy ?? '')));
+    note(`디딤돌 API 행 ${items.length}개 · 필드: ${Object.keys(items[0] ?? {}).join(',')} · 적용일(최근 5개): ${byDy.slice(-5).map((o) => String(o.applyDy ?? '')).join(' ')}`);
+    for (const o of byDy.slice(-3)) note(`디딤돌 API 행 ${String(o.applyDy ?? '')}: ${Object.entries(o).filter(([k]) => k !== 'applyDy').map(([k, v]) => `${k}=${v}`).join(' ')}`);
+  }
+  return { status: 200, html: didimdolRateText(items, today) };
 }
 const minmax = (a) => [Math.min(...a), Math.max(...a)];
 // 규칙표(정책대출 금리·한도, LTV·DSR, 규제지역, 취득세)에 닿을 만한 제목만 — 공급·교통 등 일반 국토부 자료는 거른다
