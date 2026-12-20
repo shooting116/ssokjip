@@ -103,25 +103,13 @@
  "11560-125": {
   "q": "\"신동아\" 재건축",
   "why": "redev",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": [
    {
-    "t": "재건축 구역 지정 전 ‘상가 쪼개기’ 막는다… 동작구 6개 단지 제한 추...",
+    "t": "상가 15개 묶어 36% 깎아도 안 팔렸다… 재건축 조합의 고민",
     "o": "조선일보",
-    "d": "2026-12-10",
-    "u": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/10/W4XEAHFB6RCJ3EB2DHXNORLQIY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-   },
-   {
-    "t": "'더샵' 앞세운 포스코…전국에 2.2만가구 공급",
-    "o": "한국경제",
-    "d": "2026-12-01",
-    "u": "https://www.hankyung.com/article/2026120125021"
-   },
-   {
-    "t": "종부세 ‘거주 14억·비거주 12억’ 확정…비거주 예외 인정은 4년 확대",
-    "o": "서울경제",
-    "d": "2026-12-01",
-    "u": "https://www.sedaily.com/article/20121084?ref=naver"
+    "d": "2026-12-18",
+    "u": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/19/TURU73UKHBBR3NLCEBIFDVLNTI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
    }
   ]
  },
@@ -153,7 +141,7 @@
  "11560-138": {
   "q": "\"당산삼성래미안4차\" 아파트 영등포구",
   "why": "down",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": [
    {
     "t": "공시가 12억 넘는 아파트 늘어… 왕십리-당산 1주택도 종부세",
@@ -222,7 +210,7 @@
  "11560-1602": {
   "q": "\"쌍용플래티넘S\" 아파트 영등포구",
   "why": "down",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": []
  },
  "11560-18": {
@@ -334,7 +322,7 @@
  "11560-2153": {
   "q": "\"여의도더리브스타일\" 아파트 영등포구",
   "why": "down",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": []
  },
  "11560-22": {
@@ -359,7 +347,7 @@
  "11560-2213": {
   "q": "\"라르파크\" 아파트 영등포구",
   "why": "down",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": []
  },
  "11560-23": {
@@ -403,32 +391,32 @@
  "11560-36": {
   "q": "\"유원제일\" 재건축",
   "why": "redev",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": [
    {
-    "t": "\"신길10구역도 가구당 2.8억\" 재건축 통행세에 난리난 서울 재건축",
+    "t": "\"이익 실현도 안 했는데 수억 내라니\"…재초환 반발 확산[재초환 부과 ...",
+    "o": "뉴시스",
+    "d": "2026-12-18",
+    "u": "https://www.newsis.com/view/NISX20261217_0003914105"
+   },
+   {
+    "t": "시장이 올린 집값도 재건축 이익?…재초환에 뿔난 조합장들 청와대 앞에...",
     "o": "조선일보",
-    "d": "2026-11-09",
-    "u": "https://realty.chosun.com/site/data/html_dir/2026/11/09/2026110902500.html"
+    "d": "2026-12-17",
+    "u": "https://realty.chosun.com/site/data/html_dir/2026/12/17/2026121701247.html"
    },
    {
-    "t": "[단독] 영등포 2.2억·강북 1.2억…재초환 억대 부담금에 '닥공' 발목",
-    "o": "매일경제",
-    "d": "2026-11-06",
-    "u": "https://www.mk.co.kr/article/12200669"
-   },
-   {
-    "t": "서남권이 뜬다...여의도·목동부터 문래·양평 준공업지역까지",
-    "o": "이데일리",
-    "d": "2026-10-29",
-    "u": "https://www.edaily.co.kr/News/Read?newsId=04769126645617840&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+    "t": "“재초환 폐지하라” 들고일어난 전국 재건축 조합",
+    "o": "조선일보",
+    "d": "2026-12-16",
+    "u": "https://www.chosun.com/economy/real_estate/2026/12/17/YZMD3QBX3RCQPK5VKTR2GYEBIQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news"
    }
   ]
  },
  "11560-45": {
   "q": "\"유원제일2차\" 재건축",
   "why": "redev",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": [
    {
     "t": "서남권이 뜬다...여의도·목동부터 문래·양평 준공업지역까지",

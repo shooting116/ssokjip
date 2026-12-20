@@ -2,25 +2,13 @@
  "11170-131": {
   "q": "\"신동아\" 재건축",
   "why": "redev",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": [
    {
-    "t": "재건축 구역 지정 전 ‘상가 쪼개기’ 막는다… 동작구 6개 단지 제한 추...",
+    "t": "상가 15개 묶어 36% 깎아도 안 팔렸다… 재건축 조합의 고민",
     "o": "조선일보",
-    "d": "2026-12-10",
-    "u": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/10/W4XEAHFB6RCJ3EB2DHXNORLQIY/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-   },
-   {
-    "t": "'더샵' 앞세운 포스코…전국에 2.2만가구 공급",
-    "o": "한국경제",
-    "d": "2026-12-01",
-    "u": "https://www.hankyung.com/article/2026120125021"
-   },
-   {
-    "t": "종부세 ‘거주 14억·비거주 12억’ 확정…비거주 예외 인정은 4년 확대",
-    "o": "서울경제",
-    "d": "2026-12-01",
-    "u": "https://www.sedaily.com/article/20121084?ref=naver"
+    "d": "2026-12-18",
+    "u": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/19/TURU73UKHBBR3NLCEBIFDVLNTI/?utm_source=naver&utm_medium=original&utm_campaign=biz"
    }
   ]
  },
@@ -71,13 +59,13 @@
  "11170-3107": {
   "q": "\"한남아이파크애비뉴\" 아파트 용산구",
   "why": "down",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": []
  },
  "11170-3299": {
   "q": "\"센트럴파크\" 아파트 용산구",
   "why": "down",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": [
    {
     "t": "IPARK현산, 용산 정비사업 2곳 입찰…한강변 '아이파크 주거벨트' 추진",
@@ -215,7 +203,7 @@
  "11170-68": {
   "q": "\"한강맨숀\" 재건축",
   "why": "redev",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": [
    {
     "t": "우리도 이젠 강남...\"1년새 8억 뛰어 44억 찍었다\" [부동산 아토즈]",
@@ -228,7 +216,7 @@
  "11170-77": {
   "q": "\"청화1\" 재건축",
   "why": "redev",
-  "at": "2026-12-14",
+  "at": "2026-12-20",
   "items": []
  }
 }
