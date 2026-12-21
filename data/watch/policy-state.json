@@ -8,7 +8,7 @@
     5.25,
     5.3
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "matchNow": true,
    "matchFuture": false,
    "src": "datago-u-loan-rate"
@@ -131,7 +131,7 @@
     3.75,
     3.8
    ],
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "matchNow": true,
    "matchFuture": false,
    "src": "datago-didimdol-loan-rate"
@@ -151,24 +151,24 @@
    "현재 유포되고 있는 부동산 대책 관련 게시글의 보도에 유의하여 주시기 바랍니다."
   ]
  },
- "lastRun": "2026-12-21",
+ "lastRun": "2026-12-22",
  "fails": {
   "nhuf_didimdol": {
-   "n": 19,
+   "n": 20,
    "since": "2026-12-08",
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "why": "응답 이상(HTTP 406, 숫자 0개)"
   },
   "nhuf_newlywed": {
-   "n": 19,
+   "n": 20,
    "since": "2026-12-08",
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "why": "응답 이상(HTTP 406, 숫자 0개)"
   },
   "nhuf_newborn": {
-   "n": 19,
+   "n": 20,
    "since": "2026-12-08",
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "why": "응답 이상(HTTP 406, 숫자 0개)"
   }
  }
