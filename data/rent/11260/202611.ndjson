@@ -178,6 +178,7 @@
 {"lawd":"11260","umdNm":"상봉동","jibun":"496","apt":"우정아파트","area":81.78,"floor":17,"built":2002,"date":"2026-11-16","deposit":35000,"rent":50,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":35000,"preRent":30}
 {"lawd":"11260","umdNm":"묵동","jibun":"176-39","apt":"칼튼테라스","area":16.81,"floor":9,"built":2021,"date":"2026-11-16","deposit":4140,"rent":31,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11260","umdNm":"망우동","jibun":"479","apt":"한일써너스빌리젠시1단지(101동)","area":84.69,"floor":17,"built":2008,"date":"2026-11-16","deposit":52000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":52000,"preRent":0}
+{"lawd":"11260","umdNm":"망우동","jibun":"495","apt":"한일써너스빌리젠시2단지","area":84.6,"floor":6,"built":2008,"date":"2026-11-16","deposit":30000,"rent":130,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":30000,"preRent":90}
 {"lawd":"11260","umdNm":"망우동","jibun":"490-8","apt":"해븐타워","area":26.04,"floor":13,"built":2020,"date":"2026-11-16","deposit":17000,"rent":5,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":17000,"preRent":2}
 {"lawd":"11260","umdNm":"망우동","jibun":"608","apt":"LH서울양원1단지","area":44.55,"floor":19,"built":2022,"date":"2026-11-16","deposit":13242,"rent":16,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":9088,"preRent":33}
 {"lawd":"11260","umdNm":"면목동","jibun":"1522-1","apt":"두산5","area":60,"floor":19,"built":2000,"date":"2026-11-17","deposit":30000,"rent":59,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":30000,"preRent":50}

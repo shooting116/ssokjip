@@ -456,6 +456,7 @@
 {"lawd":"41113","umdNm":"호매실동","jibun":"1380","apt":"벨섬시티","area":75.84,"floor":6,"built":2017,"date":"2026-11-29","deposit":14998,"rent":27,"term":"26.12~28.02","type":"갱신","rrr":null,"preDeposit":7427,"preRent":60}
 {"lawd":"41113","umdNm":"권선동","jibun":"1188-1","apt":"성지","area":49.88,"floor":4,"built":1994,"date":"2026-11-29","deposit":1000,"rent":74,"term":"26.12~27.11","type":"갱신","rrr":"사용","preDeposit":1000,"preRent":70}
 {"lawd":"41113","umdNm":"곡반정동","jibun":"652","apt":"수원하늘채더퍼스트1단지","area":74.92,"floor":13,"built":2022,"date":"2026-11-29","deposit":50000,"rent":28,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41113","umdNm":"세류동","jibun":"846-1","apt":"현대","area":84.99,"floor":8,"built":1990,"date":"2026-11-29","deposit":28000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41113","umdNm":"호매실동","jibun":"1408","apt":"호매실스타힐스","area":59.98,"floor":19,"built":2018,"date":"2026-11-29","deposit":31500,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":30000,"preRent":0}
 {"lawd":"41113","umdNm":"호매실동","jibun":"1414","apt":"호매실엔루체(N'LUCE)","area":84.49,"floor":23,"built":2016,"date":"2026-11-29","deposit":36000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41113","umdNm":"권선동","jibun":"1330","apt":"권선자이e편한세상","area":59.96,"floor":6,"built":2011,"date":"2026-11-30","deposit":20000,"rent":90,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -469,6 +470,7 @@
 {"lawd":"41113","umdNm":"세류동","jibun":"1270","apt":"수원역센트럴타운","area":39.91,"floor":7,"built":2015,"date":"2026-11-30","deposit":23000,"rent":0,"term":"26.11~27.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41113","umdNm":"곡반정동","jibun":"652","apt":"수원하늘채더퍼스트1단지","area":74.92,"floor":7,"built":2022,"date":"2026-11-30","deposit":46000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":46000,"preRent":0}
 {"lawd":"41113","umdNm":"당수동","jibun":"287","apt":"인정프린스","area":60,"floor":11,"built":1998,"date":"2026-11-30","deposit":22000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41113","umdNm":"권선동","jibun":"1267","apt":"한성","area":101.88,"floor":1,"built":1995,"date":"2026-11-30","deposit":5000,"rent":130,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41113","umdNm":"호매실동","jibun":"1394","apt":"호매실스위첸","area":59.65,"floor":15,"built":2014,"date":"2026-11-30","deposit":27000,"rent":35,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":27000,"preRent":0}
 {"lawd":"41113","umdNm":"호매실동","jibun":"1408","apt":"호매실스타힐스","area":26.51,"floor":19,"built":2018,"date":"2026-11-30","deposit":4536,"rent":20,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":4392,"preRent":19}
 {"lawd":"41113","umdNm":"금곡동","jibun":"1081","apt":"호매실역서희스타힐스","area":84.98,"floor":13,"built":2011,"date":"2026-11-30","deposit":45000,"rent":0,"term":"27.02~28.05","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
