@@ -109,6 +109,7 @@
 {"lawd":"27140","umdNm":"신천동","jibun":"1542","apt":"e편한세상동대구역센텀스퀘어","area":107.88,"floor":11,"built":2025,"date":"2026-11-08","deposit":50000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"각산동","jibun":"1062","apt":"대구신서혁신엘에이치천년나무6단지","area":29.68,"floor":1,"built":2016,"date":"2026-11-09","deposit":1196,"rent":21,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"각산동","jibun":"1062","apt":"대구신서혁신엘에이치천년나무6단지","area":29.68,"floor":3,"built":2016,"date":"2026-11-09","deposit":1196,"rent":21,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27140","umdNm":"각산동","jibun":"1062","apt":"대구신서혁신엘에이치천년나무6단지","area":36.47,"floor":1,"built":2016,"date":"2026-11-09","deposit":1470,"rent":27,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"각산동","jibun":"1062","apt":"대구신서혁신엘에이치천년나무6단지","area":36.47,"floor":2,"built":2016,"date":"2026-11-09","deposit":1470,"rent":27,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"각산동","jibun":"1062","apt":"대구신서혁신엘에이치천년나무6단지","area":36.47,"floor":4,"built":2016,"date":"2026-11-09","deposit":1470,"rent":27,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"각산동","jibun":"1062","apt":"대구신서혁신엘에이치천년나무6단지","area":36.47,"floor":5,"built":2016,"date":"2026-11-09","deposit":1470,"rent":27,"term":"26.11~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -156,6 +157,7 @@
 {"lawd":"27140","umdNm":"신암동","jibun":"1870","apt":"해링턴플레이스동대구","area":84.97,"floor":12,"built":2024,"date":"2026-11-10","deposit":38000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"대림동","jibun":"887","apt":"대구혁신센텀힐즈","area":59.94,"floor":9,"built":2018,"date":"2026-11-11","deposit":10455,"rent":19,"term":"26.10~28.04","type":"갱신","rrr":null,"preDeposit":3855,"preRent":46}
 {"lawd":"27140","umdNm":"각산동","jibun":"1061","apt":"대구혁신에듀포레","area":74.9,"floor":9,"built":2013,"date":"2026-11-11","deposit":18000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27140","umdNm":"신서동","jibun":"625-4","apt":"더뉴클래스","area":18.64,"floor":9,"built":2012,"date":"2026-11-11","deposit":500,"rent":40,"term":"26.12~27.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"신천동","jibun":"1507","apt":"동대구반도유보라","area":65.99,"floor":15,"built":2018,"date":"2026-11-11","deposit":28000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"방촌동","jibun":"1119-5","apt":"보성강남타운","area":84.95,"floor":13,"built":1997,"date":"2026-11-11","deposit":2000,"rent":70,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"동호동","jibun":"362","apt":"상록아파트","area":59.72,"floor":2,"built":2004,"date":"2026-11-11","deposit":7436,"rent":5,"term":"27.04~29.04","type":"갱신","rrr":null,"preDeposit":7828,"preRent":7}
@@ -384,12 +386,14 @@
 {"lawd":"27140","umdNm":"동호동","jibun":"362","apt":"상록아파트","area":59.72,"floor":7,"built":2004,"date":"2026-11-25","deposit":9296,"rent":0,"term":"27.04~29.04","type":"갱신","rrr":null,"preDeposit":9786,"preRent":0}
 {"lawd":"27140","umdNm":"신천동","jibun":"551-23","apt":"신천가람타운","area":52.02,"floor":18,"built":1997,"date":"2026-11-25","deposit":12600,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":12000,"preRent":0}
 {"lawd":"27140","umdNm":"신천동","jibun":"556-1","apt":"신천LH","area":45.68,"floor":4,"built":1989,"date":"2026-11-25","deposit":8300,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27140","umdNm":"율하동","jibun":"1412","apt":"율하리버파크","area":74.89,"floor":8,"built":2009,"date":"2026-11-25","deposit":3000,"rent":110,"term":"26.12~27.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"율하동","jibun":"1302","apt":"율하휴먼시아5단지","area":59.88,"floor":3,"built":2008,"date":"2026-11-25","deposit":5674,"rent":39,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":3860,"preRent":26}
 {"lawd":"27140","umdNm":"율하동","jibun":"1464","apt":"율하휴먼시아7단지","area":46.9,"floor":7,"built":2008,"date":"2026-11-25","deposit":2731,"rent":19,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":2601,"preRent":18}
 {"lawd":"27140","umdNm":"신기동","jibun":"576-1","apt":"화성","area":47.17,"floor":5,"built":1990,"date":"2026-11-25","deposit":1000,"rent":35,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"신천동","jibun":"457","apt":"효신","area":50.78,"floor":1,"built":1981,"date":"2026-11-25","deposit":500,"rent":50,"term":"26.11~27.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"숙천동","jibun":"381","apt":"대구신서혁신엘에이치천년나무14단지","area":26.96,"floor":6,"built":2016,"date":"2026-11-26","deposit":2768,"rent":9,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":2712,"preRent":8}
 {"lawd":"27140","umdNm":"지묘동","jibun":"1316","apt":"대구연경엘에이치천년나무2단지","area":46.51,"floor":18,"built":2020,"date":"2026-11-26","deposit":6056,"rent":11,"term":"26.11~29.01","type":"갱신","rrr":null,"preDeposit":2856,"preRent":27}
+{"lawd":"27140","umdNm":"각산동","jibun":"1030","apt":"대구혁신도시서한이다음2차","area":69.45,"floor":11,"built":2015,"date":"2026-11-26","deposit":7000,"rent":60,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"각산동","jibun":"1054","apt":"대구혁신엘에이치4단지","area":59.75,"floor":14,"built":2017,"date":"2026-11-26","deposit":2000,"rent":75,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"신암동","jibun":"1839","apt":"동대구우방아이유쉘","area":84.99,"floor":2,"built":2020,"date":"2026-11-26","deposit":30000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"효목동","jibun":"1331","apt":"동대구푸르지오브리센트","area":84.99,"floor":11,"built":2024,"date":"2026-11-26","deposit":30450,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":29000,"preRent":0}
@@ -429,6 +433,7 @@
 {"lawd":"27140","umdNm":"신기동","jibun":"557","apt":"신기모란3차","area":49.98,"floor":2,"built":1988,"date":"2026-11-28","deposit":500,"rent":40,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"신서동","jibun":"540","apt":"아름다운나날2","area":84.67,"floor":7,"built":2003,"date":"2026-11-28","deposit":2000,"rent":80,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"지묘동","jibun":"327","apt":"팔공보성타운2","area":84.99,"floor":13,"built":1995,"date":"2026-11-28","deposit":15000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27140","umdNm":"지묘동","jibun":"1386","apt":"LH뉴웰시티","area":59.99,"floor":3,"built":2021,"date":"2026-11-28","deposit":19000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":19000,"preRent":0}
 {"lawd":"27140","umdNm":"율하동","jibun":"1402","apt":"대구율하2세계육상선수촌1단지","area":131.23,"floor":2,"built":2011,"date":"2026-11-29","deposit":5000,"rent":160,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"각산동","jibun":"1029","apt":"대구혁신도시서한이다음","area":84.46,"floor":10,"built":2015,"date":"2026-11-29","deposit":2000,"rent":110,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27140","umdNm":"신암동","jibun":"1860","apt":"동대구역화성파크드림","area":59.99,"floor":12,"built":2023,"date":"2026-11-29","deposit":3000,"rent":110,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
