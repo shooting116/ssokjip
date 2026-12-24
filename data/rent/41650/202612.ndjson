@@ -24,6 +24,7 @@
 {"lawd":"41650","umdNm":"소흘읍 이동교리","jibun":"256","apt":"대방노블랜드1차","area":70.66,"floor":1,"built":2002,"date":"2026-12-07","deposit":12000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41650","umdNm":"신북면 가채리","jibun":"929","apt":"포미재","area":84.49,"floor":12,"built":2005,"date":"2026-12-07","deposit":9700,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41650","umdNm":"소흘읍 초가팔리","jibun":"336","apt":"상운","area":50.16,"floor":14,"built":1997,"date":"2026-12-10","deposit":1000,"rent":47,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":1000,"preRent":45}
+{"lawd":"41650","umdNm":"소흘읍 송우리","jibun":"727-2","apt":"태봉마을","area":51.72,"floor":7,"built":2005,"date":"2026-12-11","deposit":2000,"rent":60,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41650","umdNm":"신북면 기지리","jibun":"101-3","apt":"후레쉬빌","area":49.97,"floor":4,"built":2003,"date":"2026-12-11","deposit":500,"rent":30,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41650","umdNm":"군내면 구읍리","jibun":"746","apt":"포천금호어울림센트럴","area":84.9,"floor":8,"built":2023,"date":"2026-12-12","deposit":29000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41650","umdNm":"어룡동","jibun":"771","apt":"포천리버포레세영리첼","area":61.01,"floor":15,"built":2024,"date":"2026-12-12","deposit":17000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -50,3 +51,4 @@
 {"lawd":"41650","umdNm":"신북면 기지리","jibun":"101-3","apt":"후레쉬빌","area":53.01,"floor":13,"built":2003,"date":"2026-12-22","deposit":500,"rent":40,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41650","umdNm":"소흘읍 송우리","jibun":"392-13","apt":"전원우정아파트","area":59.94,"floor":2,"built":1997,"date":"2026-12-23","deposit":10500,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":10000,"preRent":0}
 {"lawd":"41650","umdNm":"소흘읍 송우리","jibun":"727-2","apt":"태봉마을","area":51.72,"floor":7,"built":2005,"date":"2026-12-23","deposit":14175,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":13500,"preRent":0}
+{"lawd":"41650","umdNm":"군내면 용정리","jibun":"475-1","apt":"포천용정대광로제비앙","area":59.6,"floor":11,"built":2023,"date":"2026-12-24","deposit":1000,"rent":90,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

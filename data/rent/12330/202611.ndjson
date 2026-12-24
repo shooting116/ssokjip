@@ -182,6 +182,7 @@
 {"lawd":"12330","umdNm":"송정동","jibun":"948-4","apt":"마이다스빌","area":35.04,"floor":10,"built":1999,"date":"2026-11-11","deposit":5000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"우산동","jibun":"1607-1","apt":"무진로더브이벨라코트","area":59.23,"floor":16,"built":2023,"date":"2026-11-11","deposit":19800,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"월계동","jibun":"764-2","apt":"서라","area":59.93,"floor":4,"built":1995,"date":"2026-11-11","deposit":12000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"12330","umdNm":"선암동","jibun":"555","apt":"선운모아엘가","area":79.52,"floor":15,"built":2014,"date":"2026-11-11","deposit":29000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":29000,"preRent":0}
 {"lawd":"12330","umdNm":"신창동","jibun":"1110","apt":"신창3차부영사랑으로","area":59.75,"floor":12,"built":2006,"date":"2026-11-11","deposit":3000,"rent":70,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"12330","umdNm":"신가동","jibun":"1202","apt":"아름마을휴먼시아3단지","area":51.93,"floor":9,"built":2009,"date":"2026-11-11","deposit":3650,"rent":20,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":3477,"preRent":19}
 {"lawd":"12330","umdNm":"쌍암동","jibun":"676-2","apt":"에이엠시티센트럴파크","area":40.92,"floor":8,"built":2015,"date":"2026-11-11","deposit":600,"rent":66,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
