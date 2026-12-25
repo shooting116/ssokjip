@@ -27,7 +27,7 @@
 {"lawd":"11230","umdNm":"전농동","jibun":"695","apt":"동대문롯데캐슬노블레스","area":84.98,"floor":17,"built":2018,"date":"2026-11-03","deposit":83500,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":61950,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"100-5","apt":"동대문베네스트","area":18.36,"floor":15,"built":2020,"date":"2026-11-03","deposit":20000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":20000,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"41","apt":"동서울한양","area":59.67,"floor":6,"built":1989,"date":"2026-11-03","deposit":35000,"rent":20,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":84.97,"floor":18,"built":2025,"date":"2026-11-03","deposit":60900,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":58000,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":84.97,"floor":18,"built":2025,"date":"2026-11-03","deposit":60900,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":58000,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"1003","apt":"래미안위브","area":84.98,"floor":11,"built":2014,"date":"2026-11-03","deposit":10000,"rent":270,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"회기동","jibun":"65","apt":"신현대","area":60.48,"floor":14,"built":1989,"date":"2026-11-03","deposit":31500,"rent":25,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":30000,"preRent":25}
 {"lawd":"11230","umdNm":"이문동","jibun":"64","apt":"쌍용","area":59.99,"floor":13,"built":2000,"date":"2026-11-03","deposit":50000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -293,7 +293,7 @@
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.95,"floor":12,"built":2025,"date":"2026-11-14","deposit":72000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.95,"floor":21,"built":2025,"date":"2026-11-14","deposit":50000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":48000,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.98,"floor":7,"built":2025,"date":"2026-11-14","deposit":65000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":84.97,"floor":21,"built":2025,"date":"2026-11-14","deposit":67200,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":64000,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":84.97,"floor":21,"built":2025,"date":"2026-11-14","deposit":67200,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":64000,"preRent":0}
 {"lawd":"11230","umdNm":"전농동","jibun":"688","apt":"래미안아름숲","area":84.91,"floor":10,"built":2012,"date":"2026-11-14","deposit":69000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"796","apt":"래미안엘리니티","area":59,"floor":3,"built":2022,"date":"2026-11-14","deposit":45000,"rent":140,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"796","apt":"래미안엘리니티","area":59.96,"floor":3,"built":2022,"date":"2026-11-14","deposit":45000,"rent":140,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -322,7 +322,7 @@
 {"lawd":"11230","umdNm":"휘경동","jibun":"375","apt":"휘경해모로프레스티지","area":59.77,"floor":11,"built":2021,"date":"2026-11-14","deposit":8000,"rent":170,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"998","apt":"두산위브","area":59.91,"floor":2,"built":2007,"date":"2026-11-15","deposit":55000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"792","apt":"래미안 허브리츠","area":59.9,"floor":6,"built":2011,"date":"2026-11-15","deposit":20000,"rent":210,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":84.99,"floor":15,"built":2025,"date":"2026-11-15","deposit":57750,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":55000,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":84.99,"floor":15,"built":2025,"date":"2026-11-15","deposit":57750,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":55000,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"1013","apt":"래미안미드카운티","area":84.99,"floor":18,"built":2019,"date":"2026-11-15","deposit":83000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":69000,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"796","apt":"래미안엘리니티","area":84.99,"floor":10,"built":2022,"date":"2026-11-15","deposit":76600,"rent":98,"term":"26.11~28.02","type":"갱신","rrr":null,"preDeposit":76600,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"311","apt":"래미안이문2차","area":84.61,"floor":17,"built":2004,"date":"2026-11-15","deposit":50400,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":48000,"preRent":0}
@@ -334,9 +334,9 @@
 {"lawd":"11230","umdNm":"이문동","jibun":"225","apt":"대림e-편한세상","area":59.96,"floor":1,"built":2003,"date":"2026-11-16","deposit":30000,"rent":90,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59,"floor":2,"built":2025,"date":"2026-11-16","deposit":50000,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.95,"floor":6,"built":2025,"date":"2026-11-16","deposit":51450,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":49000,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.95,"floor":19,"built":2025,"date":"2026-11-16","deposit":57500,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":55000,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.98,"floor":2,"built":2025,"date":"2026-11-16","deposit":50000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":74.99,"floor":7,"built":2025,"date":"2026-11-16","deposit":45000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":43000,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":59.95,"floor":19,"built":2025,"date":"2026-11-16","deposit":57500,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":55000,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":74.99,"floor":7,"built":2025,"date":"2026-11-16","deposit":45000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":43000,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"1013","apt":"래미안미드카운티","area":59.98,"floor":6,"built":2019,"date":"2026-11-16","deposit":55000,"rent":40,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":55000,"preRent":0}
 {"lawd":"11230","umdNm":"전농동","jibun":"690","apt":"래미안크레시티","area":84.96,"floor":8,"built":2014,"date":"2026-11-16","deposit":70000,"rent":0,"term":"26.11~28.11","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"휘경동","jibun":"109","apt":"롯데낙천대","area":82.82,"floor":6,"built":2003,"date":"2026-11-16","deposit":55000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":47000,"preRent":0}
@@ -367,7 +367,7 @@
 {"lawd":"11230","umdNm":"답십리동","jibun":"998","apt":"두산위브","area":59.91,"floor":8,"built":2007,"date":"2026-11-18","deposit":62000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"792","apt":"래미안 허브리츠","area":59.98,"floor":9,"built":2011,"date":"2026-11-18","deposit":20000,"rent":190,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":84.97,"floor":10,"built":2025,"date":"2026-11-18","deposit":25000,"rent":163,"term":"27.04~29.04","type":"갱신","rrr":"사용","preDeposit":25000,"preRent":150}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":84.99,"floor":13,"built":2025,"date":"2026-11-18","deposit":25000,"rent":194,"term":"27.05~29.05","type":"갱신","rrr":"사용","preDeposit":25000,"preRent":180}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":84.99,"floor":13,"built":2025,"date":"2026-11-18","deposit":25000,"rent":194,"term":"27.05~29.05","type":"갱신","rrr":"사용","preDeposit":25000,"preRent":180}
 {"lawd":"11230","umdNm":"답십리동","jibun":"1003","apt":"래미안위브","area":84.99,"floor":5,"built":2014,"date":"2026-11-18","deposit":80000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"회기동","jibun":"65-39","apt":"민족통일MJ캠퍼스경희대2차","area":19.83,"floor":7,"built":2021,"date":"2026-11-18","deposit":1000,"rent":120,"term":"26.12~27.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"779","apt":"신동아","area":84.63,"floor":9,"built":1994,"date":"2026-11-18","deposit":50000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":50000,"preRent":0}
@@ -385,7 +385,7 @@
 {"lawd":"11230","umdNm":"용두동","jibun":"104-3","apt":"동대문푸르지오시티(도시형생활주택)","area":30.11,"floor":24,"built":2016,"date":"2026-11-19","deposit":35000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.95,"floor":18,"built":2025,"date":"2026-11-19","deposit":40000,"rent":120,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":84.97,"floor":11,"built":2025,"date":"2026-11-19","deposit":60000,"rent":150,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":84.97,"floor":12,"built":2025,"date":"2026-11-19","deposit":15000,"rent":300,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":84.97,"floor":12,"built":2025,"date":"2026-11-19","deposit":15000,"rent":300,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"1013","apt":"래미안미드카운티","area":75.01,"floor":7,"built":2019,"date":"2026-11-19","deposit":40000,"rent":180,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"1003","apt":"래미안위브","area":84.98,"floor":16,"built":2014,"date":"2026-11-19","deposit":60000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"신설동","jibun":"96-48","apt":"신설동역자이르네","area":43.85,"floor":20,"built":2024,"date":"2026-11-19","deposit":12000,"rent":190,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":10000,"preRent":190}
@@ -427,10 +427,10 @@
 {"lawd":"11230","umdNm":"답십리동","jibun":"10","apt":"동아","area":59.88,"floor":8,"built":2001,"date":"2026-11-21","deposit":50000,"rent":0,"term":"27.04~29.04","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"998","apt":"두산위브","area":59.91,"floor":6,"built":2007,"date":"2026-11-21","deposit":60000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.95,"floor":11,"built":2025,"date":"2026-11-21","deposit":51975,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":49500,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.95,"floor":14,"built":2025,"date":"2026-11-21","deposit":20000,"rent":150,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":20000,"preRent":140}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.98,"floor":14,"built":2025,"date":"2026-11-21","deposit":49000,"rent":10,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":49000,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.98,"floor":15,"built":2025,"date":"2026-11-21","deposit":51450,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":49000,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":84.97,"floor":8,"built":2025,"date":"2026-11-21","deposit":60000,"rent":120,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":59.95,"floor":14,"built":2025,"date":"2026-11-21","deposit":20000,"rent":150,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":20000,"preRent":140}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":84.97,"floor":8,"built":2025,"date":"2026-11-21","deposit":60000,"rent":120,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"796","apt":"래미안엘리니티","area":74.94,"floor":8,"built":2022,"date":"2026-11-21","deposit":75000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"1003","apt":"래미안위브","area":84.98,"floor":10,"built":2014,"date":"2026-11-21","deposit":20000,"rent":214,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":20000,"preRent":200}
 {"lawd":"11230","umdNm":"전농동","jibun":"690","apt":"래미안크레시티","area":84.96,"floor":13,"built":2014,"date":"2026-11-21","deposit":60000,"rent":0,"term":"27.02~28.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -455,7 +455,7 @@
 {"lawd":"11230","umdNm":"청량리동","jibun":"212","apt":"홍릉동부","area":59.7,"floor":10,"built":2001,"date":"2026-11-21","deposit":50000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"휘경동","jibun":"57","apt":"휘경리오포레아파트(1단지)","area":114.96,"floor":6,"built":2001,"date":"2026-11-21","deposit":55000,"rent":60,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"전농동","jibun":"645-2","apt":"동아","area":57.9,"floor":7,"built":1997,"date":"2026-11-22","deposit":42000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":40000,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.95,"floor":5,"built":2025,"date":"2026-11-22","deposit":60000,"rent":40,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":59.95,"floor":5,"built":2025,"date":"2026-11-22","deposit":60000,"rent":40,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"790","apt":"롯데캐슬피렌체","area":30.4,"floor":4,"built":2009,"date":"2026-11-22","deposit":29500,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":28500,"preRent":0}
 {"lawd":"11230","umdNm":"회기동","jibun":"67-3","apt":"민족통일MJ캠퍼스경희대","area":23.16,"floor":7,"built":2017,"date":"2026-11-22","deposit":2000,"rent":95,"term":"27.01~28.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"329-1","apt":"민족통일MJ캠퍼스외대","area":21.76,"floor":9,"built":2016,"date":"2026-11-22","deposit":1000,"rent":105,"term":"26.11~28.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -468,7 +468,7 @@
 {"lawd":"11230","umdNm":"답십리동","jibun":"1009","apt":"힐스테이트청계","area":84.85,"floor":9,"built":2018,"date":"2026-11-22","deposit":82250,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"792","apt":"래미안 허브리츠","area":114.98,"floor":16,"built":2011,"date":"2026-11-23","deposit":100000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.98,"floor":15,"built":2025,"date":"2026-11-23","deposit":10000,"rent":191,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":10000,"preRent":180}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":74.99,"floor":8,"built":2025,"date":"2026-11-23","deposit":18900,"rent":0,"term":"27.03~29.03","type":"갱신","rrr":"사용","preDeposit":18000,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":74.99,"floor":8,"built":2025,"date":"2026-11-23","deposit":18900,"rent":0,"term":"27.03~29.03","type":"갱신","rrr":"사용","preDeposit":18000,"preRent":0}
 {"lawd":"11230","umdNm":"장안동","jibun":"354-2","apt":"래미안장안","area":115.68,"floor":3,"built":2003,"date":"2026-11-23","deposit":85000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"휘경동","jibun":"109","apt":"롯데낙천대","area":112.03,"floor":4,"built":2003,"date":"2026-11-23","deposit":61000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":59000,"preRent":0}
 {"lawd":"11230","umdNm":"청량리동","jibun":"235-1","apt":"미주","area":101.62,"floor":6,"built":1978,"date":"2026-11-23","deposit":50000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -513,7 +513,7 @@
 {"lawd":"11230","umdNm":"이문동","jibun":"225","apt":"대림e-편한세상","area":59.96,"floor":22,"built":2003,"date":"2026-11-26","deposit":5000,"rent":180,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"225","apt":"대림e-편한세상","area":84.97,"floor":20,"built":2003,"date":"2026-11-26","deposit":57750,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":55000,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.98,"floor":9,"built":2025,"date":"2026-11-26","deposit":10000,"rent":190,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":84.97,"floor":6,"built":2025,"date":"2026-11-26","deposit":42000,"rent":74,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":40000,"preRent":70}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":84.97,"floor":6,"built":2025,"date":"2026-11-26","deposit":42000,"rent":74,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":40000,"preRent":70}
 {"lawd":"11230","umdNm":"답십리동","jibun":"1003","apt":"래미안위브","area":84.98,"floor":5,"built":2014,"date":"2026-11-26","deposit":75000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"제기동","jibun":"136-3","apt":"리스트안암","area":18.41,"floor":12,"built":2024,"date":"2026-11-26","deposit":7600,"rent":39,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":7600,"preRent":36}
 {"lawd":"11230","umdNm":"제기동","jibun":"136-3","apt":"리스트안암","area":18.41,"floor":16,"built":2024,"date":"2026-11-26","deposit":7600,"rent":39,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":7600,"preRent":36}
@@ -584,9 +584,10 @@
 {"lawd":"11230","umdNm":"장안동","jibun":"329-2","apt":"장안힐스테이트","area":59.93,"floor":19,"built":2007,"date":"2026-11-29","deposit":10000,"rent":180,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":10000,"preRent":170}
 {"lawd":"11230","umdNm":"전농동","jibun":"10","apt":"전농SK","area":84.95,"floor":19,"built":2000,"date":"2026-11-29","deposit":73000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"100-5","apt":"동대문베네스트","area":18.36,"floor":15,"built":2020,"date":"2026-11-30","deposit":1000,"rent":99,"term":"27.01~28.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.95,"floor":15,"built":2025,"date":"2026-11-30","deposit":49350,"rent":0,"term":"27.04~29.04","type":"갱신","rrr":"사용","preDeposit":47000,"preRent":0}
 {"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":59.95,"floor":20,"built":2025,"date":"2026-11-30","deposit":51450,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":49000,"preRent":0}
-{"lawd":"11230","umdNm":"이문동","jibun":"432","apt":"래미안라그란데","area":84.97,"floor":20,"built":2025,"date":"2026-11-30","deposit":56700,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":54000,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":59,"floor":15,"built":2025,"date":"2026-11-30","deposit":49350,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":59.95,"floor":15,"built":2025,"date":"2026-11-30","deposit":49350,"rent":0,"term":"27.04~29.04","type":"갱신","rrr":"사용","preDeposit":47000,"preRent":0}
+{"lawd":"11230","umdNm":"이문동","jibun":"433","apt":"래미안라그란데(201동~211동)","area":84.97,"floor":20,"built":2025,"date":"2026-11-30","deposit":56700,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":54000,"preRent":0}
 {"lawd":"11230","umdNm":"용두동","jibun":"796","apt":"래미안엘리니티","area":84.98,"floor":7,"built":2022,"date":"2026-11-30","deposit":80000,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":73000,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"1000","apt":"래미안엘파인아파트","area":114.82,"floor":11,"built":2011,"date":"2026-11-30","deposit":70000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11230","umdNm":"답십리동","jibun":"1000","apt":"래미안엘파인아파트","area":114.82,"floor":13,"built":2011,"date":"2026-11-30","deposit":72000,"rent":0,"term":"26.12~28.11","type":"갱신","rrr":null,"preDeposit":54000,"preRent":0}

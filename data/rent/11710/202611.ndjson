@@ -988,6 +988,7 @@
 {"lawd":"11710","umdNm":"오금동","jibun":"165","apt":"상아2차아파트","area":45.77,"floor":7,"built":1988,"date":"2026-11-21","deposit":29800,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":"사용","preDeposit":28600,"preRent":0}
 {"lawd":"11710","umdNm":"장지동","jibun":"879","apt":"송파더센트레","area":51.77,"floor":11,"built":2013,"date":"2026-11-21","deposit":5000,"rent":250,"term":"27.02~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11710","umdNm":"거여동","jibun":"597","apt":"송파레이크파크호반써밋Ⅰ","area":108.05,"floor":21,"built":2022,"date":"2026-11-21","deposit":84000,"rent":40,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":80000,"preRent":40}
+{"lawd":"11710","umdNm":"장지동","jibun":"895","apt":"송파와이즈더샵","area":97,"floor":9,"built":2016,"date":"2026-11-21","deposit":70000,"rent":140,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11710","umdNm":"장지동","jibun":"895","apt":"송파와이즈더샵","area":97.17,"floor":9,"built":2016,"date":"2026-11-21","deposit":70000,"rent":140,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11710","umdNm":"장지동","jibun":"854","apt":"송파파인타운11단지","area":84.94,"floor":6,"built":2007,"date":"2026-11-21","deposit":53150,"rent":55,"term":"26.11~28.10","type":"갱신","rrr":null,"preDeposit":50000,"preRent":50}
 {"lawd":"11710","umdNm":"장지동","jibun":"849","apt":"송파파인타운3단지","area":84.93,"floor":17,"built":2008,"date":"2026-11-21","deposit":55000,"rent":110,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
