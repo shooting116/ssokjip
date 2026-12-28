@@ -23,6 +23,7 @@
 {"lawd":"41285","umdNm":"중산동","jibun":"1842","apt":"일산2차아이파크(민간임대)","area":74.99,"floor":4,"built":2019,"date":"2026-11-02","deposit":14622,"rent":70,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":14128,"preRent":67}
 {"lawd":"41285","umdNm":"중산동","jibun":"1575-4","apt":"중산마을11(현대)","area":84.36,"floor":9,"built":1995,"date":"2026-11-02","deposit":8000,"rent":110,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"중산동","jibun":"1566-2","apt":"중산마을9단지두산한성","area":134.06,"floor":1,"built":1996,"date":"2026-11-02","deposit":7000,"rent":110,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41285","umdNm":"장항동","jibun":"1761","apt":"킨텍스원시티2블럭","area":84.81,"floor":45,"built":2019,"date":"2026-11-02","deposit":10000,"rent":300,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"장항동","jibun":"1762","apt":"킨텍스원시티3블럭","area":84.5,"floor":37,"built":2019,"date":"2026-11-02","deposit":80000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"중산동","jibun":"1800","apt":"하늘마을 5단지","area":75.94,"floor":6,"built":2007,"date":"2026-11-02","deposit":30000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"중산동","jibun":"1800","apt":"하늘마을 5단지","area":84.67,"floor":1,"built":2007,"date":"2026-11-02","deposit":34000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -118,6 +119,7 @@
 {"lawd":"41285","umdNm":"식사동","jibun":"1504","apt":"위시티일산자이4단지","area":134.89,"floor":20,"built":2010,"date":"2026-11-07","deposit":60000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"풍동","jibun":"174","apt":"은행마을1(동문)","area":72.63,"floor":15,"built":2002,"date":"2026-11-07","deposit":29000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":28000,"preRent":0}
 {"lawd":"41285","umdNm":"풍동","jibun":"1222","apt":"일산풍동5차성원상떼빌","area":84,"floor":7,"built":2003,"date":"2026-11-07","deposit":33500,"rent":0,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41285","umdNm":"중산동","jibun":"1575-4","apt":"중산마을11(현대)","area":74.52,"floor":11,"built":1995,"date":"2026-11-07","deposit":26000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"장항동","jibun":"1753","apt":"킨텍스원시티1블럭","area":84.5,"floor":19,"built":2019,"date":"2026-11-07","deposit":59600,"rent":0,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":55000,"preRent":0}
 {"lawd":"41285","umdNm":"장항동","jibun":"1761","apt":"킨텍스원시티2블럭","area":84.65,"floor":30,"built":2019,"date":"2026-11-07","deposit":74000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"중산동","jibun":"1700","apt":"하늘마을2단지","area":84.72,"floor":8,"built":2007,"date":"2026-11-07","deposit":33600,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":32000,"preRent":0}
@@ -285,6 +287,7 @@
 {"lawd":"41285","umdNm":"마두동","jibun":"717","apt":"백마마을(한성)","area":84.88,"floor":4,"built":1994,"date":"2026-11-21","deposit":43000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"백석동","jibun":"1136","apt":"백송마을(임광)","area":59.34,"floor":9,"built":1994,"date":"2026-11-21","deposit":5000,"rent":87,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"풍동","jibun":"1261","apt":"숲속마을(7단지)","area":84.78,"floor":2,"built":2006,"date":"2026-11-21","deposit":33500,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41285","umdNm":"풍동","jibun":"1283","apt":"숲속마을3단지(요진더포레스트)","area":84.95,"floor":3,"built":2006,"date":"2026-11-21","deposit":34000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":33000,"preRent":0}
 {"lawd":"41285","umdNm":"풍동","jibun":"1258","apt":"숲속마을8단지","area":59.72,"floor":4,"built":2006,"date":"2026-11-21","deposit":29000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"식사동","jibun":"1565","apt":"위시티블루밍5단지","area":101.94,"floor":13,"built":2010,"date":"2026-11-21","deposit":48000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":46000,"preRent":0}
 {"lawd":"41285","umdNm":"식사동","jibun":"1565","apt":"위시티블루밍5단지","area":101.94,"floor":16,"built":2010,"date":"2026-11-21","deposit":10000,"rent":170,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -368,6 +371,7 @@
 {"lawd":"41285","umdNm":"마두동","jibun":"757","apt":"강촌마을(동아)","area":84.87,"floor":12,"built":1992,"date":"2026-11-28","deposit":5000,"rent":150,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"마두동","jibun":"806","apt":"강촌마을(한양6)","area":35.1,"floor":19,"built":1998,"date":"2026-11-28","deposit":16000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"마두동","jibun":"719","apt":"백마마을(벽산)","area":84.9,"floor":9,"built":1994,"date":"2026-11-28","deposit":44000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"41285","umdNm":"사리현동","jibun":"186","apt":"사리현동문디이스트1단지","area":84.62,"floor":8,"built":2004,"date":"2026-11-28","deposit":23000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"풍동","jibun":"551-1","apt":"성원3차","area":59.52,"floor":18,"built":2000,"date":"2026-11-28","deposit":26000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"식사동","jibun":"1510","apt":"위시티블루밍3단지","area":145.34,"floor":5,"built":2010,"date":"2026-11-28","deposit":5000,"rent":240,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"41285","umdNm":"식사동","jibun":"1487","apt":"위시티일산자이1단지","area":133.61,"floor":14,"built":2010,"date":"2026-11-28","deposit":55000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}

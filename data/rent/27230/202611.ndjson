@@ -449,6 +449,7 @@
 {"lawd":"27230","umdNm":"국우동","jibun":"1110","apt":"그린빌1차","area":49.57,"floor":10,"built":1999,"date":"2026-11-29","deposit":600,"rent":50,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27230","umdNm":"고성동1가","jibun":"260","apt":"대구역오페라W","area":84.99,"floor":6,"built":2023,"date":"2026-11-29","deposit":3000,"rent":130,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27230","umdNm":"태전동","jibun":"1066-23","apt":"대백2","area":59.99,"floor":10,"built":1995,"date":"2026-11-29","deposit":1000,"rent":50,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"27230","umdNm":"복현동","jibun":"701","apt":"복현3차서한이다음","area":84.91,"floor":7,"built":2016,"date":"2026-11-29","deposit":2000,"rent":70,"term":"26.11~28.11","type":"갱신","rrr":null,"preDeposit":2000,"preRent":70}
 {"lawd":"27230","umdNm":"읍내동","jibun":"1234-7","apt":"칠곡한서타운","area":59.85,"floor":11,"built":1995,"date":"2026-11-29","deposit":1000,"rent":55,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"27230","umdNm":"국우동","jibun":"1137","apt":"대구도남엘에이치1단지","area":21.02,"floor":10,"built":2022,"date":"2026-11-30","deposit":359,"rent":13,"term":"26.11~29.01","type":"갱신","rrr":null,"preDeposit":1759,"preRent":9}
 {"lawd":"27230","umdNm":"국우동","jibun":"1137","apt":"대구도남엘에이치1단지","area":44.23,"floor":2,"built":2022,"date":"2026-11-30","deposit":937,"rent":29,"term":"26.11~29.01","type":"갱신","rrr":null,"preDeposit":4037,"preRent":20}
