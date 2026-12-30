@@ -7,6 +7,7 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"325","apt":"목동신시가지11","area":66.24,"floor":8,"built":1988,"date":"2026-12-01","deposit":52000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"326","apt":"목동신시가지12","area":71.64,"floor":2,"built":1988,"date":"2026-12-01","deposit":68000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"902","apt":"목동신시가지2","area":95.67,"floor":6,"built":1986,"date":"2026-12-01","deposit":115000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"925","apt":"목동신시가지7","area":66.6,"floor":11,"built":1986,"date":"2026-12-01","deposit":17500,"rent":185,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":17500,"preRent":155}
 {"lawd":"11470","umdNm":"신정동","jibun":"312","apt":"목동신시가지9","area":126.53,"floor":12,"built":1987,"date":"2026-12-01","deposit":80000,"rent":40,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"950","apt":"목동이-편한세상","area":134.77,"floor":3,"built":2006,"date":"2026-12-01","deposit":20000,"rent":320,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"929","apt":"목동청구한신아파트","area":84.77,"floor":6,"built":1997,"date":"2026-12-01","deposit":79000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":74000,"preRent":0}
@@ -28,6 +29,7 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"312","apt":"목동신시가지9","area":71.37,"floor":10,"built":1987,"date":"2026-12-02","deposit":80000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"929","apt":"목동청구한신아파트","area":84.77,"floor":7,"built":1997,"date":"2026-12-02","deposit":65000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":59000,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1279","apt":"목동현대3차","area":84.77,"floor":15,"built":1997,"date":"2026-12-02","deposit":45000,"rent":178,"term":"26.12~29.03","type":"갱신","rrr":"사용","preDeposit":45000,"preRent":160}
+{"lawd":"11470","umdNm":"신월동","jibun":"987-1","apt":"신월시영","area":59.49,"floor":4,"built":1988,"date":"2026-12-02","deposit":3000,"rent":100,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1293","apt":"학마을1단지","area":49.99,"floor":1,"built":2000,"date":"2026-12-02","deposit":34000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1327","apt":"호반써밋목동","area":39,"floor":12,"built":2022,"date":"2026-12-02","deposit":11840,"rent":44,"term":null,"type":null,"rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1327","apt":"호반써밋목동","area":39.94,"floor":12,"built":2022,"date":"2026-12-02","deposit":11840,"rent":44,"term":"26.12~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -99,6 +101,7 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"324-7","apt":"대림아크로빌","area":113.1,"floor":14,"built":2003,"date":"2026-12-05","deposit":77000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":77000,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1198-3","apt":"대성유니드2차","area":84.67,"floor":5,"built":2004,"date":"2026-12-05","deposit":50000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"941","apt":"대원칸타빌2","area":84.98,"floor":8,"built":2003,"date":"2026-12-05","deposit":35000,"rent":97,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"941","apt":"대원칸타빌2","area":84.98,"floor":11,"built":2003,"date":"2026-12-05","deposit":86100,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":82000,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1326","apt":"래미안목동아델리체(101동~118동)","area":84.9,"floor":10,"built":2021,"date":"2026-12-05","deposit":89250,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":85000,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1063","apt":"롯데캐슬","area":59.75,"floor":18,"built":2014,"date":"2026-12-05","deposit":58000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1309","apt":"롯데캐슬","area":84.73,"floor":4,"built":2004,"date":"2026-12-05","deposit":10000,"rent":320,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -162,6 +165,7 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"1326","apt":"래미안목동아델리체(119동~123동)","area":49.22,"floor":8,"built":2021,"date":"2026-12-07","deposit":5595,"rent":25,"term":"26.12~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1295","apt":"목동2삼성래미안","area":59.54,"floor":12,"built":2001,"date":"2026-12-07","deposit":40000,"rent":120,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"965","apt":"목동롯데캐슬마에스트로","area":84.98,"floor":5,"built":2019,"date":"2026-12-07","deposit":84000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":80000,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"1278-1","apt":"목동삼성","area":32.76,"floor":19,"built":1996,"date":"2026-12-07","deposit":908,"rent":12,"term":"26.12~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1075","apt":"목동센트럴아이파크위브1단지","area":84.98,"floor":13,"built":2020,"date":"2026-12-07","deposit":66150,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":63000,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1076","apt":"목동센트럴아이파크위브2단지","area":59.88,"floor":10,"built":2020,"date":"2026-12-07","deposit":5000,"rent":240,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":5000,"preRent":145}
 {"lawd":"11470","umdNm":"목동","jibun":"901","apt":"목동신시가지1","area":65.34,"floor":6,"built":1985,"date":"2026-12-07","deposit":40000,"rent":160,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":36000,"preRent":123}
@@ -196,6 +200,7 @@
 {"lawd":"11470","umdNm":"신월동","jibun":"1063","apt":"롯데캐슬","area":84.98,"floor":9,"built":2014,"date":"2026-12-08","deposit":56000,"rent":0,"term":"27.02~28.02","type":"갱신","rrr":"사용","preDeposit":56000,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"907-5","apt":"목동가든스위트","area":144.16,"floor":16,"built":1999,"date":"2026-12-08","deposit":123000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":120000,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"965","apt":"목동롯데캐슬마에스트로","area":84.98,"floor":3,"built":2019,"date":"2026-12-08","deposit":5000,"rent":310,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":5000,"preRent":300}
+{"lawd":"11470","umdNm":"신정동","jibun":"1278-1","apt":"목동삼성","area":32.76,"floor":10,"built":1996,"date":"2026-12-08","deposit":961,"rent":12,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":874,"preRent":11}
 {"lawd":"11470","umdNm":"신월동","jibun":"1078","apt":"목동센트럴아이파크위브4단지","area":84.97,"floor":12,"built":2020,"date":"2026-12-08","deposit":10000,"rent":240,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":10000,"preRent":230}
 {"lawd":"11470","umdNm":"목동","jibun":"404-13","apt":"목동센트럴푸르지오","area":57.88,"floor":5,"built":2015,"date":"2026-12-08","deposit":60762,"rent":0,"term":"26.12~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"311","apt":"목동신시가지10","area":53.82,"floor":15,"built":1987,"date":"2026-12-08","deposit":30000,"rent":20,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":30000,"preRent":0}
@@ -322,6 +327,7 @@
 {"lawd":"11470","umdNm":"목동","jibun":"934","apt":"금호1","area":59.88,"floor":9,"built":1997,"date":"2026-12-11","deposit":30000,"rent":167,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":30000,"preRent":143}
 {"lawd":"11470","umdNm":"신월동","jibun":"1028","apt":"대주파크빌","area":59.98,"floor":14,"built":2004,"date":"2026-12-11","deposit":15000,"rent":120,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1326","apt":"래미안목동아델리체(119동~123동)","area":59.82,"floor":8,"built":2021,"date":"2026-12-11","deposit":75000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"1278-1","apt":"목동삼성","area":32.76,"floor":12,"built":1996,"date":"2026-12-11","deposit":2430,"rent":9,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":961,"preRent":12}
 {"lawd":"11470","umdNm":"목동","jibun":"926-8","apt":"목동성원(926-8)","area":114.95,"floor":4,"built":1997,"date":"2026-12-11","deposit":60000,"rent":244,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":60000,"preRent":220}
 {"lawd":"11470","umdNm":"신월동","jibun":"1076","apt":"목동센트럴아이파크위브2단지","area":34.24,"floor":6,"built":2020,"date":"2026-12-11","deposit":9348,"rent":25,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":7901,"preRent":29}
 {"lawd":"11470","umdNm":"신월동","jibun":"1078","apt":"목동센트럴아이파크위브4단지","area":34.24,"floor":1,"built":2020,"date":"2026-12-11","deposit":12716,"rent":37,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":10271,"preRent":38}
@@ -509,6 +515,7 @@
 {"lawd":"11470","umdNm":"신월동","jibun":"1075","apt":"목동센트럴아이파크위브1단지","area":84.98,"floor":2,"built":2020,"date":"2026-12-18","deposit":20000,"rent":225,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"311","apt":"목동신시가지10","area":70.2,"floor":9,"built":1987,"date":"2026-12-18","deposit":50000,"rent":55,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":32340,"preRent":70}
 {"lawd":"11470","umdNm":"신정동","jibun":"325","apt":"목동신시가지11","area":51.48,"floor":12,"built":1988,"date":"2026-12-18","deposit":22500,"rent":0,"term":"27.01~28.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"325","apt":"목동신시가지11","area":66.24,"floor":11,"built":1988,"date":"2026-12-18","deposit":58000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"329","apt":"목동신시가지14","area":55.02,"floor":1,"built":1987,"date":"2026-12-18","deposit":53000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"329","apt":"목동신시가지14","area":55.02,"floor":6,"built":1987,"date":"2026-12-18","deposit":36461,"rent":0,"term":"26.12~27.12","type":"갱신","rrr":null,"preDeposit":34725,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"329","apt":"목동신시가지14","area":71.37,"floor":9,"built":1987,"date":"2026-12-18","deposit":65000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":57750,"preRent":0}
@@ -536,6 +543,7 @@
 {"lawd":"11470","umdNm":"신월동","jibun":"1075","apt":"목동센트럴아이파크위브1단지","area":84.97,"floor":1,"built":2020,"date":"2026-12-19","deposit":63000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":60000,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1078","apt":"목동센트럴아이파크위브4단지","area":84.98,"floor":1,"built":2020,"date":"2026-12-19","deposit":63000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":60000,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"901","apt":"목동신시가지1","area":65.34,"floor":12,"built":1985,"date":"2026-12-19","deposit":73000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":57700,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"901","apt":"목동신시가지1","area":83.23,"floor":1,"built":1985,"date":"2026-12-19","deposit":40000,"rent":145,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":40000,"preRent":130}
 {"lawd":"11470","umdNm":"목동","jibun":"901","apt":"목동신시가지1","area":99.15,"floor":2,"built":1985,"date":"2026-12-19","deposit":83000,"rent":40,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":83000,"preRent":34}
 {"lawd":"11470","umdNm":"목동","jibun":"901","apt":"목동신시가지1","area":125.44,"floor":5,"built":1985,"date":"2026-12-19","deposit":100000,"rent":40,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"311","apt":"목동신시가지10","area":53.82,"floor":12,"built":1987,"date":"2026-12-19","deposit":10000,"rent":95,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":10000,"preRent":128}
@@ -552,6 +560,7 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"329","apt":"목동신시가지14","area":55.02,"floor":8,"built":1987,"date":"2026-12-19","deposit":46305,"rent":0,"term":"27.01~28.01","type":"갱신","rrr":"사용","preDeposit":44100,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"329","apt":"목동신시가지14","area":71.4,"floor":15,"built":1987,"date":"2026-12-19","deposit":62500,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":51700,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"329","apt":"목동신시가지14","area":84.87,"floor":5,"built":1987,"date":"2026-12-19","deposit":75000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"329","apt":"목동신시가지14","area":108.28,"floor":10,"built":1987,"date":"2026-12-19","deposit":30000,"rent":227,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":30000,"preRent":210}
 {"lawd":"11470","umdNm":"신정동","jibun":"329","apt":"목동신시가지14","area":108.28,"floor":14,"built":1987,"date":"2026-12-19","deposit":84000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"902","apt":"목동신시가지2","area":95.67,"floor":3,"built":1986,"date":"2026-12-19","deposit":93400,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":89000,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"903","apt":"목동신시가지3","area":64.98,"floor":6,"built":1986,"date":"2026-12-19","deposit":65000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -562,6 +571,7 @@
 {"lawd":"11470","umdNm":"목동","jibun":"911","apt":"목동신시가지6","area":65.1,"floor":14,"built":1986,"date":"2026-12-19","deposit":40000,"rent":60,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":40000,"preRent":85}
 {"lawd":"11470","umdNm":"목동","jibun":"925","apt":"목동신시가지7","area":66.6,"floor":12,"built":1986,"date":"2026-12-19","deposit":15000,"rent":260,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"314","apt":"목동신시가지8","area":54.94,"floor":10,"built":1987,"date":"2026-12-19","deposit":55000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"312","apt":"목동신시가지9","area":106.93,"floor":7,"built":1987,"date":"2026-12-19","deposit":93000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"312","apt":"목동신시가지9","area":106.93,"floor":8,"built":1987,"date":"2026-12-19","deposit":78500,"rent":0,"term":"27.01~28.01","type":"갱신","rrr":null,"preDeposit":77500,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"312","apt":"목동신시가지9","area":106.93,"floor":11,"built":1987,"date":"2026-12-19","deposit":93000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"929","apt":"목동청구한신아파트","area":84.77,"floor":2,"built":1997,"date":"2026-12-19","deposit":93400,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":89000,"preRent":0}
@@ -572,11 +582,13 @@
 {"lawd":"11470","umdNm":"신월동","jibun":"470-26","apt":"양천홈타운3차","area":41.97,"floor":2,"built":2020,"date":"2026-12-19","deposit":5000,"rent":100,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"200","apt":"우성","area":84.63,"floor":2,"built":1992,"date":"2026-12-19","deposit":1000,"rent":150,"term":"27.02~27.06","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"936","apt":"진도2","area":84.75,"floor":18,"built":1999,"date":"2026-12-19","deposit":105000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":100000,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"1300","apt":"명지해드는터","area":84.97,"floor":12,"built":2003,"date":"2026-12-20","deposit":92925,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":88500,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"549","apt":"목동금호베스트빌","area":83.71,"floor":11,"built":2002,"date":"2026-12-20","deposit":53500,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":51000,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"912","apt":"목동신시가지5","area":95.22,"floor":5,"built":1986,"date":"2026-12-20","deposit":55000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":45000,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"965","apt":"목동롯데캐슬마에스트로","area":84.98,"floor":1,"built":2019,"date":"2026-12-21","deposit":85000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"751-4","apt":"목동성원초원","area":84.96,"floor":5,"built":1999,"date":"2026-12-21","deposit":67500,"rent":0,"term":"27.03~29.03","type":"갱신","rrr":"사용","preDeposit":66000,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1075","apt":"목동센트럴아이파크위브1단지","area":84.98,"floor":12,"built":2020,"date":"2026-12-21","deposit":60000,"rent":60,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"901","apt":"목동신시가지1","area":83.23,"floor":1,"built":1985,"date":"2026-12-21","deposit":37000,"rent":196,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":30000,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"901","apt":"목동신시가지1","area":98.08,"floor":2,"built":1985,"date":"2026-12-21","deposit":30000,"rent":337,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"311","apt":"목동신시가지10","area":53.82,"floor":4,"built":1987,"date":"2026-12-21","deposit":14000,"rent":120,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"329","apt":"목동신시가지14","area":55.02,"floor":13,"built":1987,"date":"2026-12-21","deposit":48000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":30000,"preRent":0}
@@ -585,6 +597,7 @@
 {"lawd":"11470","umdNm":"목동","jibun":"912","apt":"목동신시가지5","area":65.08,"floor":6,"built":1986,"date":"2026-12-21","deposit":64000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"912","apt":"목동신시가지5","area":141.1,"floor":1,"built":1986,"date":"2026-12-21","deposit":130000,"rent":15,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":130000,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"911","apt":"목동신시가지6","area":65.1,"floor":4,"built":1986,"date":"2026-12-21","deposit":5000,"rent":190,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"925","apt":"목동신시가지7","area":53.88,"floor":4,"built":1986,"date":"2026-12-21","deposit":40000,"rent":65,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"925","apt":"목동신시가지7","area":66.6,"floor":8,"built":1986,"date":"2026-12-21","deposit":30000,"rent":180,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"925","apt":"목동신시가지7","area":74.12,"floor":5,"built":1986,"date":"2026-12-21","deposit":7000,"rent":200,"term":"26.12~29.02","type":"갱신","rrr":null,"preDeposit":20000,"preRent":180}
 {"lawd":"11470","umdNm":"신정동","jibun":"1323","apt":"목동힐스테이트","area":59.95,"floor":2,"built":2016,"date":"2026-12-21","deposit":81900,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":78000,"preRent":0}
@@ -627,6 +640,8 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"1300","apt":"명지해드는터","area":84.98,"floor":1,"built":2003,"date":"2026-12-23","deposit":81900,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":78000,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1078","apt":"목동센트럴아이파크위브4단지","area":34.24,"floor":3,"built":2020,"date":"2026-12-23","deposit":12247,"rent":44,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":8935,"preRent":29}
 {"lawd":"11470","umdNm":"목동","jibun":"901","apt":"목동신시가지1","area":99.15,"floor":4,"built":1985,"date":"2026-12-23","deposit":100000,"rent":317,"term":"27.04~29.04","type":"갱신","rrr":null,"preDeposit":10000,"preRent":300}
+{"lawd":"11470","umdNm":"신정동","jibun":"311","apt":"목동신시가지10","area":70.2,"floor":2,"built":1987,"date":"2026-12-23","deposit":60000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":59000,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"311","apt":"목동신시가지10","area":70.2,"floor":12,"built":1987,"date":"2026-12-23","deposit":45000,"rent":30,"term":"27.03~29.03","type":"갱신","rrr":null,"preDeposit":45000,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"311","apt":"목동신시가지10","area":70.2,"floor":13,"built":1987,"date":"2026-12-23","deposit":58500,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":52500,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"325","apt":"목동신시가지11","area":51.48,"floor":12,"built":1988,"date":"2026-12-23","deposit":30000,"rent":30,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"326","apt":"목동신시가지12","area":71.64,"floor":9,"built":1988,"date":"2026-12-23","deposit":59000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":58000,"preRent":0}
@@ -641,6 +656,7 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"1325","apt":"목동파크자이(101동~108동)","area":84.98,"floor":7,"built":2019,"date":"2026-12-23","deposit":88200,"rent":0,"term":"27.03~29.03","type":"갱신","rrr":"사용","preDeposit":84000,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"54-10","apt":"미리내아파트","area":55.16,"floor":8,"built":2004,"date":"2026-12-23","deposit":20000,"rent":30,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":20000,"preRent":25}
 {"lawd":"11470","umdNm":"신월동","jibun":"1022","apt":"벽산블루밍1단지","area":84.01,"floor":7,"built":2003,"date":"2026-12-23","deposit":48300,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":46000,"preRent":0}
+{"lawd":"11470","umdNm":"신월동","jibun":"987-1","apt":"신월시영","area":43.2,"floor":1,"built":1988,"date":"2026-12-23","deposit":15000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1259","apt":"신트리1","area":59.73,"floor":9,"built":1999,"date":"2026-12-23","deposit":50000,"rent":0,"term":"27.02~29.08","type":"갱신","rrr":null,"preDeposit":42000,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1320-8","apt":"이든채(101동~104동)","area":39.48,"floor":10,"built":2019,"date":"2026-12-23","deposit":8320,"rent":33,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":7776,"preRent":30}
 {"lawd":"11470","umdNm":"신월동","jibun":"411-6","apt":"조양휴캐슬","area":62.41,"floor":10,"built":2023,"date":"2026-12-23","deposit":5000,"rent":170,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -655,6 +671,7 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"1273","apt":"신정현대5","area":89.36,"floor":5,"built":1999,"date":"2026-12-24","deposit":30000,"rent":140,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":30000,"preRent":90}
 {"lawd":"11470","umdNm":"신정동","jibun":"980-5","apt":"은행","area":73.07,"floor":3,"built":1995,"date":"2026-12-24","deposit":37000,"rent":40,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"337","apt":"목동우성2","area":84.96,"floor":2,"built":2000,"date":"2026-12-25","deposit":55000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"951","apt":"금호어울림","area":120.12,"floor":4,"built":2004,"date":"2026-12-26","deposit":96600,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"405","apt":"목동대림","area":84.82,"floor":3,"built":1994,"date":"2026-12-26","deposit":68250,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":65000,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1075","apt":"목동센트럴아이파크위브1단지","area":59.88,"floor":15,"built":2020,"date":"2026-12-26","deposit":60000,"rent":0,"term":"27.03~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1076","apt":"목동센트럴아이파크위브2단지","area":59.88,"floor":8,"built":2020,"date":"2026-12-26","deposit":65000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -663,6 +680,7 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"325","apt":"목동신시가지11","area":51.48,"floor":2,"built":1988,"date":"2026-12-26","deposit":45000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"902","apt":"목동신시가지2","area":95.76,"floor":5,"built":1986,"date":"2026-12-26","deposit":87750,"rent":42,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":67750,"preRent":42}
 {"lawd":"11470","umdNm":"목동","jibun":"903","apt":"목동신시가지3","area":64.98,"floor":13,"built":1986,"date":"2026-12-26","deposit":20000,"rent":180,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"903","apt":"목동신시가지3","area":95.03,"floor":5,"built":1986,"date":"2026-12-26","deposit":89000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":85000,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"337","apt":"목동우성2","area":84.96,"floor":2,"built":2000,"date":"2026-12-26","deposit":53500,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":51000,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"337","apt":"목동우성2","area":84.96,"floor":2,"built":2000,"date":"2026-12-26","deposit":53500,"rent":0,"term":"26.12~27.12","type":"갱신","rrr":"사용","preDeposit":51000,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"337","apt":"목동우성2","area":113.91,"floor":2,"built":2000,"date":"2026-12-26","deposit":53500,"rent":0,"term":"26.12~27.12","type":"갱신","rrr":"사용","preDeposit":51000,"preRent":0}
@@ -670,6 +688,7 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"1306","apt":"세양청마루","area":84.98,"floor":13,"built":2006,"date":"2026-12-26","deposit":60000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"491-1","apt":"신월대림","area":59.73,"floor":11,"built":2001,"date":"2026-12-26","deposit":38000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1259","apt":"신트리1","area":49.8,"floor":12,"built":1999,"date":"2026-12-26","deposit":38850,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":37000,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"1296","apt":"아이파크","area":84.88,"floor":15,"built":2002,"date":"2026-12-26","deposit":110000,"rent":55,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"753-1","apt":"금강에스쁘아","area":82.62,"floor":16,"built":2002,"date":"2026-12-28","deposit":30000,"rent":185,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":27800,"preRent":150}
 {"lawd":"11470","umdNm":"신월동","jibun":"492-24","apt":"동양브로미(102동)A","area":83.52,"floor":1,"built":2004,"date":"2026-12-28","deposit":10000,"rent":97,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":10000,"preRent":90}
 {"lawd":"11470","umdNm":"신월동","jibun":"492-24","apt":"동양브로미(102동)A","area":83.52,"floor":1,"built":2004,"date":"2026-12-28","deposit":10000,"rent":96,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":10000,"preRent":90}
@@ -690,6 +709,7 @@
 {"lawd":"11470","umdNm":"신정동","jibun":"312","apt":"목동신시가지9","area":53.82,"floor":3,"built":1987,"date":"2026-12-28","deposit":33000,"rent":68,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"312","apt":"목동신시가지9","area":71.37,"floor":8,"built":1987,"date":"2026-12-28","deposit":78000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"929","apt":"목동청구한신아파트","area":84.76,"floor":13,"built":1997,"date":"2026-12-28","deposit":60000,"rent":130,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"1279","apt":"목동현대3차","area":84.77,"floor":17,"built":1997,"date":"2026-12-28","deposit":75000,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":null,"preDeposit":70000,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"987-1","apt":"신월시영","area":50.67,"floor":10,"built":1988,"date":"2026-12-28","deposit":19000,"rent":0,"term":"26.12~28.12","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"150-1","apt":"올림푸스(150-1)","area":84.32,"floor":9,"built":2006,"date":"2026-12-28","deposit":32000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1320-8","apt":"이든채(101동~104동)","area":31.31,"floor":1,"built":2019,"date":"2026-12-28","deposit":5940,"rent":23,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
@@ -702,19 +722,39 @@
 {"lawd":"11470","umdNm":"목동","jibun":"768-5","apt":"금호아파트(768)","area":59.67,"floor":5,"built":1995,"date":"2026-12-29","deposit":45500,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":43500,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1060","apt":"동원데자뷰","area":84.94,"floor":12,"built":2012,"date":"2026-12-29","deposit":51450,"rent":0,"term":"26.12~28.12","type":"갱신","rrr":"사용","preDeposit":49000,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"893-9","apt":"로데오휘버스빌","area":84.99,"floor":2,"built":2003,"date":"2026-12-29","deposit":56800,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"337-2","apt":"목동2차우성(1단지)","area":32.76,"floor":14,"built":2000,"date":"2026-12-29","deposit":855,"rent":12,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":855,"preRent":12}
 {"lawd":"11470","umdNm":"신월동","jibun":"1076","apt":"목동센트럴아이파크위브2단지","area":34.24,"floor":3,"built":2020,"date":"2026-12-29","deposit":9304,"rent":30,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1078","apt":"목동센트럴아이파크위브4단지","area":34.24,"floor":2,"built":2020,"date":"2026-12-29","deposit":9851,"rent":32,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1078","apt":"목동센트럴아이파크위브4단지","area":34.24,"floor":3,"built":2020,"date":"2026-12-29","deposit":9851,"rent":32,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"1078","apt":"목동센트럴아이파크위브4단지","area":34.24,"floor":4,"built":2020,"date":"2026-12-29","deposit":9851,"rent":32,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신월동","jibun":"1078","apt":"목동센트럴아이파크위브4단지","area":34.24,"floor":7,"built":2020,"date":"2026-12-29","deposit":9851,"rent":32,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"901","apt":"목동신시가지1","area":47.52,"floor":10,"built":1985,"date":"2026-12-29","deposit":46225,"rent":0,"term":"27.07~29.07","type":"갱신","rrr":null,"preDeposit":36225,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"901","apt":"목동신시가지1","area":51.48,"floor":2,"built":1985,"date":"2026-12-29","deposit":10000,"rent":180,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"311","apt":"목동신시가지10","area":53.82,"floor":11,"built":1987,"date":"2026-12-29","deposit":50000,"rent":0,"term":"27.01~29.01","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"311","apt":"목동신시가지10","area":105.58,"floor":15,"built":1987,"date":"2026-12-29","deposit":64000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":62000,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"326","apt":"목동신시가지12","area":72.75,"floor":4,"built":1988,"date":"2026-12-29","deposit":30000,"rent":125,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"329","apt":"목동신시가지14","area":108.28,"floor":7,"built":1987,"date":"2026-12-29","deposit":95000,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":85000,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"904","apt":"목동신시가지4","area":65.34,"floor":14,"built":1986,"date":"2026-12-29","deposit":47500,"rent":70,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":47500,"preRent":30}
 {"lawd":"11470","umdNm":"목동","jibun":"912","apt":"목동신시가지5","area":115.47,"floor":7,"built":1986,"date":"2026-12-29","deposit":120000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":null,"preDeposit":118000,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"911","apt":"목동신시가지6","area":115.19,"floor":10,"built":1986,"date":"2026-12-29","deposit":83000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"목동","jibun":"929","apt":"목동청구한신아파트","area":84.77,"floor":6,"built":1997,"date":"2026-12-29","deposit":30000,"rent":260,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신월동","jibun":"429-1","apt":"성우","area":59.97,"floor":11,"built":1998,"date":"2026-12-29","deposit":30000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"1324","apt":"신정숲속마을","area":39.99,"floor":11,"built":2016,"date":"2026-12-29","deposit":2832,"rent":24,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1259","apt":"신트리1","area":49.95,"floor":4,"built":1999,"date":"2026-12-29","deposit":28000,"rent":60,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"276","apt":"양천","area":33.62,"floor":14,"built":1995,"date":"2026-12-29","deposit":2047,"rent":4,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":867,"preRent":11}
 {"lawd":"11470","umdNm":"신정동","jibun":"1320-8","apt":"이든채(101동~104동)","area":44.28,"floor":8,"built":2019,"date":"2026-12-29","deposit":9320,"rent":37,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
 {"lawd":"11470","umdNm":"신정동","jibun":"1320-8","apt":"이든채(101동~104동)","area":44.28,"floor":15,"built":2019,"date":"2026-12-29","deposit":9320,"rent":37,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"721-2","apt":"일신파스텔","area":59.28,"floor":11,"built":1998,"date":"2026-12-29","deposit":35850,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":"사용","preDeposit":34150,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"1291","apt":"학마을3단지아파트","area":84.76,"floor":9,"built":2002,"date":"2026-12-29","deposit":52000,"rent":0,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신월동","jibun":"1076","apt":"목동센트럴아이파크위브2단지","area":34.24,"floor":4,"built":2020,"date":"2026-12-30","deposit":9851,"rent":32,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신월동","jibun":"1076","apt":"목동센트럴아이파크위브2단지","area":34.24,"floor":5,"built":2020,"date":"2026-12-30","deposit":12666,"rent":37,"term":"27.01~28.12","type":"갱신","rrr":null,"preDeposit":7901,"preRent":29}
+{"lawd":"11470","umdNm":"신월동","jibun":"1076","apt":"목동센트럴아이파크위브2단지","area":59.88,"floor":13,"built":2020,"date":"2026-12-30","deposit":40000,"rent":110,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신월동","jibun":"1076","apt":"목동센트럴아이파크위브2단지","area":84.98,"floor":16,"built":2020,"date":"2026-12-30","deposit":60000,"rent":45,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신월동","jibun":"1077","apt":"목동센트럴아이파크위브3단지","area":78.87,"floor":5,"built":2020,"date":"2026-12-30","deposit":35000,"rent":120,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신월동","jibun":"1078","apt":"목동센트럴아이파크위브4단지","area":34.24,"floor":5,"built":2020,"date":"2026-12-30","deposit":9851,"rent":32,"term":"27.01~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"311","apt":"목동신시가지10","area":105.58,"floor":2,"built":1987,"date":"2026-12-30","deposit":84000,"rent":0,"term":"27.02~29.02","type":"갱신","rrr":"사용","preDeposit":80000,"preRent":0}
+{"lawd":"11470","umdNm":"신월동","jibun":"1045","apt":"신성미소지움3차아파트","area":84.8,"floor":2,"built":2007,"date":"2026-12-30","deposit":51000,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"1276","apt":"신트리3","area":84.25,"floor":8,"built":2000,"date":"2026-12-30","deposit":58000,"rent":0,"term":"27.01~29.07","type":"갱신","rrr":null,"preDeposit":55000,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"980-5","apt":"은행","area":73.07,"floor":3,"built":1995,"date":"2026-12-30","deposit":35000,"rent":40,"term":"27.02~29.02","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
+{"lawd":"11470","umdNm":"목동","jibun":"721-2","apt":"일신파스텔","area":59.28,"floor":12,"built":1998,"date":"2026-12-30","deposit":36380,"rent":0,"term":"27.01~29.01","type":"갱신","rrr":null,"preDeposit":34650,"preRent":0}
+{"lawd":"11470","umdNm":"신정동","jibun":"1285","apt":"푸른마을4","area":84.81,"floor":11,"built":2002,"date":"2026-12-30","deposit":57500,"rent":0,"term":"27.03~29.03","type":"신규","rrr":null,"preDeposit":0,"preRent":0}
